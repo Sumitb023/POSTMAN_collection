@@ -1,0 +1,58 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/SpecificationVersionProductAssignments"
+  method: POST
+  headers:
+    Content-Type: application/json
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "product_displayId": "string",
+        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "id": "01234567-89ab-cdef-0123-456789abcdef"
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "product": {
+          "displayId": "string",
+          "description": "string",
+          "specificationVersionProductAssignments": [
+            {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersionProductAssignments detected>"
+            },
+            {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersionProductAssignments detected>"
+            }
+          ],
+          "specificationVersionProductAssignments@count": 3241.077361776008,
+          "texts": [
+            {
+              "locale": "string",
+              "displayId": "string",
+              "description": "string"
+            },
+            {
+              "locale": "string",
+              "displayId": "string",
+              "description": "string"
+            }
+          ],
+          "texts@count": 9032.417009503766
+        },
+        "product_displayId": "string",
+        "specificationVersion": {
+          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+        },
+        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef"
+      }
+order: 1000

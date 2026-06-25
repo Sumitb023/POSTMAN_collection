@@ -1,0 +1,45 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/RecipeAlternativeVersions({{ID}})/texts"
+  method: POST
+  headers:
+    Content-Type: application/json
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "locale": "string",
+        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+        "ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "recipeName": "string"
+      }
+response:
+  statusCode: 400
+  statusText: Bad Request
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "error": {
+          "code": "string",
+          "message": "string",
+          "target": "string",
+          "details": [
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            },
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            }
+          ],
+          "innererror": {}
+        }
+      }
+order: 2000

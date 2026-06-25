@@ -1,0 +1,22 @@
+$kind: collection
+description: Access the core data objects used in formulation processes. This API enables you to read, create, and maintain recipe data to support a wide range of business scenarios. You can retrieve recipe header and formula data, create new recipes or add formula data to existing ones, and manage recipe alternatives and versions. It also allows you to update existing recipe headers, formulas, and recipe status, as well as create and maintain descriptive texts for recipes, formula items, products, and other related entities.
+variables:
+  baseUrl: https://sap-epd-p-prd-rf-{{region}}-main-frm-srv.cfapps.{{cf-region}}.hana.ondemand.com/odata/v4/api/v1/recipe
+  locale: string
+  ID: 01234567-89ab-cdef-0123-456789abcdef
+  group_ID: 01234567-89ab-cdef-0123-456789abcdef
+  code: "05"
+  displayId: stri
+  ID_texts: 01234567-89ab-cdef-0123-456789abcdef
+auth:
+  - id: c4aad71c-87f9-4b57-9e3e-5f14bd64c8a0
+    type: oauth2
+    name: oauth2 auth
+    credentials:
+      accessTokenUrl: "{{IPD-tokenUrl}}"
+      grant_type: client_credentials
+      tokenName: IPD-Recipe_Token
+      refreshTokenUrl: "{{IPD-tokenUrl}}"
+      clientId: "{{IPD-RECP-Client_ID}}"
+      clientSecret: "{{IPD-RECP-Client_secret}}"
+      addTokenTo: header

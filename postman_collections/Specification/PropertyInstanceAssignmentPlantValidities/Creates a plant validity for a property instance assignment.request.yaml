@@ -1,0 +1,21 @@
+$kind: http-request
+description: For a property instance assignment, you can create plant validity information. The specification ID, property ID, instance assignment position, and plant ID are mandatory parameters.
+url: "{{baseUrl}}/PropertyInstanceAssignmentPlantValidities"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "instanceAssignmentPosition": 0,
+      "plant_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "id": "01234567-89ab-cdef-0123-456789abcdef",
+      "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "sortOrder": 0
+    }
+examples: ./.resources/Creates a plant validity for a property instance assignment.resources/examples
+order: 2000

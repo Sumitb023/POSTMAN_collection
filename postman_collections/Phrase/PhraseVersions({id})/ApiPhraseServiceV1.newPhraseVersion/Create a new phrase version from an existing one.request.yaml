@@ -1,0 +1,8 @@
+$kind: http-request
+description: By calling this action, you can create a phrase version from an existing phrase version. The version number of the newly created phrase version is the existing highest version number, incremented by one.
+url: "{{baseUrl}}/PhraseVersions({{id}})/ApiPhraseServiceV1.newPhraseVersion"
+method: POST
+headers:
+  Accept: application/json
+examples: ./.resources/Create a new phrase version from an existing one.resources/examples
+order: 1000

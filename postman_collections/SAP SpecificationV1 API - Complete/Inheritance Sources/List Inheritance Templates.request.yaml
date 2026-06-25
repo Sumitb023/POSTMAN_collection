@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/InheritanceTemplates?$top=20"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $top: "20"
+order: 6000

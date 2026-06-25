@@ -1,0 +1,86 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/PropertyInstanceAssignments"
+  method: POST
+  headers:
+    Content-Type: application/json
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "instanceAssignmentPosition": 0,
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "propertyInstance_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "plantValidities": [
+          {
+            "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "instanceAssignmentPosition": 0,
+            "plant_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "sortOrder": 0
+          },
+          {
+            "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "instanceAssignmentPosition": 0,
+            "plant_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "sortOrder": 0
+          }
+        ],
+        "countryValidities": [
+          {
+            "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "instanceAssignmentPosition": 0,
+            "country_code": "st",
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "sortOrder": 0
+          },
+          {
+            "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "instanceAssignmentPosition": 0,
+            "country_code": "st",
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "sortOrder": 0
+          }
+        ]
+      }
+response:
+  statusCode: 400
+  statusText: Bad Request
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "error": {
+          "code": "string",
+          "message": "string",
+          "target": "string",
+          "details": [
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            },
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            }
+          ],
+          "innererror": {}
+        }
+      }
+order: 2000

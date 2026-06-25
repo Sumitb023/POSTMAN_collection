@@ -1,0 +1,252 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/PropertyCompositionItems"
+  method: POST
+  headers:
+    Content-Type: application/json
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "instanceAssignmentPosition": 0,
+        "compositionItemPosition": 0,
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "specification_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "compositionItem_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "minimumValue": 0,
+        "minimumScale": 7669,
+        "isMinimumBoundaryExclusive": true,
+        "targetValue": 0,
+        "targetScale": 9070,
+        "value": 0,
+        "scale": 9406,
+        "maximumValue": "string",
+        "maximumScale": 1966,
+        "isMaximumBoundaryExclusive": true,
+        "unitOfMeasure_code": "str",
+        "role_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "qualitativeStatement_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "valueQualifier_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "propertyInstance_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "compositionItemEnhancementRow": {
+          "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "instanceAssignmentPosition": 0,
+          "attributeRowPosition": 0,
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "propertyInstance_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "propertyCompositionItem_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "compositionKeyFigureValues": [
+            {
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "instanceAssignmentPosition": 0,
+              "attributeRowPosition": 0,
+              "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "value": "string",
+              "minimumValue": "string",
+              "targetValue": 0,
+              "maximumValue": "string",
+              "scale": 3379,
+              "minimumScale": 5451,
+              "targetScale": 6164,
+              "maximumScale": 1349,
+              "unitOfMeasure_code": "str",
+              "isMinimumBoundaryExclusive": true,
+              "isMaximumBoundaryExclusive": false,
+              "keyFigureAsExpression": "string",
+              "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+            },
+            {
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "instanceAssignmentPosition": 0,
+              "attributeRowPosition": 0,
+              "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "value": 0,
+              "minimumValue": "string",
+              "targetValue": 0,
+              "maximumValue": "string",
+              "scale": 4605,
+              "minimumScale": 2152,
+              "targetScale": 1477,
+              "maximumScale": 7545,
+              "unitOfMeasure_code": "str",
+              "isMinimumBoundaryExclusive": true,
+              "isMaximumBoundaryExclusive": false,
+              "keyFigureAsExpression": "string",
+              "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          ],
+          "compositionCharacterValues": [
+            {
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "instanceAssignmentPosition": 0,
+              "attributeRowPosition": 0,
+              "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "value": "string",
+              "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+            },
+            {
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "instanceAssignmentPosition": 0,
+              "attributeRowPosition": 0,
+              "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "value": "string",
+              "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          ],
+          "compositionCountryValues": [
+            {
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "instanceAssignmentPosition": 0,
+              "attributeRowPosition": 0,
+              "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "country_code": "st",
+              "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+            },
+            {
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "instanceAssignmentPosition": 0,
+              "attributeRowPosition": 0,
+              "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "country_code": "st",
+              "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          ],
+          "compositionPhraseValues": [
+            {
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "instanceAssignmentPosition": 0,
+              "attributeRowPosition": 0,
+              "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+            },
+            {
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "instanceAssignmentPosition": 0,
+              "attributeRowPosition": 0,
+              "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          ],
+          "compositionBooleanValues": [
+            {
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "instanceAssignmentPosition": 0,
+              "attributeRowPosition": 0,
+              "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "value": false,
+              "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+            },
+            {
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "instanceAssignmentPosition": 0,
+              "attributeRowPosition": 0,
+              "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "value": true,
+              "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          ],
+          "compositionUtcDateTimeValues": [
+            {
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "instanceAssignmentPosition": 0,
+              "attributeRowPosition": 0,
+              "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "value": "2017-04-13T15:51:04.0000000Z",
+              "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+            },
+            {
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "instanceAssignmentPosition": 0,
+              "attributeRowPosition": 0,
+              "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "value": "2017-04-13T15:51:04.0000000Z",
+              "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          ],
+          "compositionUrlValues": [
+            {
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "instanceAssignmentPosition": 0,
+              "attributeRowPosition": 0,
+              "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string",
+              "value": "string",
+              "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+            },
+            {
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "instanceAssignmentPosition": 0,
+              "attributeRowPosition": 0,
+              "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string",
+              "value": "string",
+              "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          ]
+        },
+        "valueAsExpression": "string",
+        "comment": "string"
+      }
+response:
+  statusCode: 400
+  statusText: Bad Request
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "error": {
+          "code": "string",
+          "message": "string",
+          "target": "string",
+          "details": [
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            },
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            }
+          ],
+          "innererror": {}
+        }
+      }
+order: 2000

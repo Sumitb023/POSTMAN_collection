@@ -1,0 +1,13 @@
+$kind: http-request
+name: Retrieves the details of a specific text entry for a product using its display ID and locale.
+description: This operation returns detailed information for a specific text entry for a product using its display ID and locale.
+url: "{{baseUrl}}/ProductTexts(locale='{{locale}}',displayId='{{displayId}}')?$select=locale,displayId"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: $select
+    value: locale,displayId
+    description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+examples: ./.resources/Retrieves the details of a specific text entry for a product usi.resources/examples
+order: 1000

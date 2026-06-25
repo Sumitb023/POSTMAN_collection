@@ -1,0 +1,18 @@
+$kind: http-request
+name: Updates a single country/region value
+description: Country/region values can be used to standardize texts for your product. You can update a country/region value with the information provided.
+url: "{{baseUrl}}/CountryValues(specificationVersion_id={{specificationVersion_id}},property_id={{property_id}},instanceAssignmentPosition={{instanceAssignmentPosition}},attributeRowPosition={{attributeRowPosition}},attributeField_id={{attributeField_id}})"
+method: PATCH
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "id": "01234567-89ab-cdef-0123-456789abcdef",
+      "country_code": "st",
+      "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+    }
+examples: ./.resources/Updates a single country-region value.resources/examples
+order: 2000

@@ -1,0 +1,3 @@
+$kind: collection
+name: ComponentTypeTexts(locale='{locale}',ID={ID},group_ID={group_ID})
+order: 3000

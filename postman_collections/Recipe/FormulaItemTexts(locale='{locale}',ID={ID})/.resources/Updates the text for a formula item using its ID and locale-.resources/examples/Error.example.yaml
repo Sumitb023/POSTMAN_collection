@@ -1,0 +1,42 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/FormulaItemTexts(locale='{{locale}}',ID={{ID}})"
+  method: PATCH
+  headers:
+    Content-Type: application/json
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "description": "string"
+      }
+response:
+  statusCode: 400
+  statusText: Bad Request
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "error": {
+          "code": "string",
+          "message": "string",
+          "target": "string",
+          "details": [
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            },
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            }
+          ],
+          "innererror": {}
+        }
+      }
+order: 2000

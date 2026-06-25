@@ -1,0 +1,47 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/PropertyInstanceAssignmentCountryValidities"
+  method: POST
+  headers:
+    Content-Type: application/json
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "instanceAssignmentPosition": 0,
+        "country_code": "st",
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "sortOrder": 0
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "instanceAssignmentPosition": 0,
+        "country": {
+          "code": "st",
+          "name": "string"
+        },
+        "country_code": "st",
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "specificationVersion": {
+          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+        },
+        "propertyInstanceAssignment": {
+          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstanceAssignments detected>"
+        },
+        "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "sortOrder": 0
+      }
+order: 1000

@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/ProductCategoryNodes?$top=20"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $top: "20"
+order: 1000

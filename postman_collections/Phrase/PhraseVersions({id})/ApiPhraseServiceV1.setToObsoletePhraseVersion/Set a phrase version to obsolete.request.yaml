@@ -1,0 +1,8 @@
+$kind: http-request
+description: By calling this action, you can set a phrase version to obsolete.
+url: "{{baseUrl}}/PhraseVersions({{id}})/ApiPhraseServiceV1.setToObsoletePhraseVersion"
+method: POST
+headers:
+  Accept: application/json
+examples: ./.resources/Set a phrase version to obsolete.resources/examples
+order: 1000

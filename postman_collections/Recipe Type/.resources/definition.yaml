@@ -1,0 +1,13 @@
+$kind: collection
+description: Recipe types serve to differentiate recipes based on business purposes and control recipe behavior. With this API, you can retrieve available recipe types, roles in composition groups, recipe type texts, and their related details.
+variables:
+  baseUrl: https://sap-epd-p-prd-rf-{{region}}-main-frm-srv.cfapps.{{cf-region}}.hana.ondemand.com/odata/v4/api/v1/recipeType
+  ID: 01234567-89ab-cdef-0123-456789abcdef
+  ID_texts: 01234567-89ab-cdef-0123-456789abcdef
+  locale: string
+auth:
+  - id: 9257f01e-7a7e-4f73-8c3f-9f9abe8235a0
+    type: oauth2
+    name: oauth2 auth
+    credentials:
+      addTokenTo: header

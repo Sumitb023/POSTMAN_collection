@@ -1,0 +1,78 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/PhraseVersionTexts({{ID_texts}})?$select=locale,ID_texts&$expand=language,*"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $select
+      value: locale,ID_texts
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: language,*
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+        "locale": "string",
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "text": "string",
+        "language": {
+          "code": "string",
+          "name": "string"
+        },
+        "phraseVersion": {
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "displayId": "string",
+          "version": 5894,
+          "code": "string",
+          "groupName": "string",
+          "note": "string",
+          "createdAt": "2017-04-13T15:51:04.0000000Z",
+          "createdBy": "string",
+          "modifiedAt": "2017-04-13T15:51:04.0000000Z",
+          "modifiedBy": "string",
+          "text": "string",
+          "sourceLanguage": {
+            "code": "string",
+            "name": "string"
+          },
+          "sourceLanguage_code": "string",
+          "status": {
+            "code": "RELEASED",
+            "name": "string"
+          },
+          "status_code": "RELEASED",
+          "phrase": {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "displayId": "string",
+            "versions": [
+              {
+                "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersions detected>"
+              },
+              {
+                "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersions detected>"
+              }
+            ],
+            "versions@count": 3362.2869421727764
+          },
+          "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "texts": [
+            {
+              "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersionTexts detected>"
+            },
+            {
+              "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersionTexts detected>"
+            }
+          ],
+          "texts@count": 9235.167107058418
+        }
+      }
+order: 1000

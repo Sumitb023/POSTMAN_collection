@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{baseUrl}}/UnitOfMeasureValues"
+method: POST
+headers:
+  Accept: "{{accept_header}}"
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "specificationVersion_id": "{{specVersionId}}",
+      "property_id": "{{propertyId}}",
+      "instanceAssignmentPosition": 0,
+      "attributeRowPosition": 0,
+      "attributeField_id": "{{attributeFieldId}}",
+      "unitOfMeasure_code": "KG"
+    }
+order: 24000

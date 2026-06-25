@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersionProductAssignments"
+method: POST
+headers:
+  Accept: "{{accept_header}}"
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "specificationVersion_id": "{{specVersionId}}",
+      "product_displayId": "<product-display-id>"
+    }
+order: 4000

@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersionInheritanceSources"
+method: POST
+headers:
+  Accept: "{{accept_header}}"
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "specificationVersion_id": "{{specVersionId}}",
+      "sourceSpecificationVersion_id": "<source-spec-version-uuid>",
+      "inheritanceTemplate_id": "<inheritance-template-uuid>"
+    }
+order: 4000

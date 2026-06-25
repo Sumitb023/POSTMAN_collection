@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{baseUrl}}/URLValues"
+method: POST
+headers:
+  Accept: "{{accept_header}}"
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "specificationVersion_id": "{{specVersionId}}",
+      "property_id": "{{propertyId}}",
+      "instanceAssignmentPosition": 0,
+      "attributeRowPosition": 0,
+      "attributeField_id": "{{attributeFieldId}}",
+      "name": "Reference Link",
+      "value": "https://example.com"
+    }
+order: 15000

@@ -1,0 +1,117 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/SpecificationTypeAllowedProductCategoryAssignments({{id}})/specificationType?$select=isAutomaticNumberingActivated,isReasonForNewVersionMandatory&$expand=businessStatusProfile,allowedProductCategoryAssignments"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $select
+      value: isAutomaticNumberingActivated,isReasonForNewVersionMandatory
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: businessStatusProfile,allowedProductCategoryAssignments
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "displayId": "string",
+        "name": "string",
+        "statusCode": "RELEASED",
+        "isProductMasterLinkEnabled": false,
+        "isLockedForUsers": false,
+        "isHeaderLockedForUsers": false,
+        "isProductCategoryAssignmentMandatory": false,
+        "isReasonForNewVersionEnabled": false,
+        "isReasonForNewVersionMandatory": false,
+        "isAlternativeUnitsEnabled": false,
+        "isAutomaticNumberingActivated": false,
+        "businessStatusProfile": {
+          "displayId": "string",
+          "objectTypeCode": "SPEC",
+          "description": "string"
+        },
+        "businessStatusProfile_displayId": "string",
+        "businessStatusProfile_objectTypeCode": "SPEC",
+        "texts": [
+          {
+            "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+            "locale": "string",
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "name": "string"
+          },
+          {
+            "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+            "locale": "string",
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "name": "string"
+          }
+        ],
+        "texts@count": 7211.287326599813,
+        "allowedProductCategoryAssignments": [
+          {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "specificationType": {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationTypes detected>"
+            },
+            "specificationType_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "productCategoryNode": {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "displayId": "string",
+              "name": "string",
+              "texts": [
+                {
+                  "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                  "locale": "string",
+                  "id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "name": "string"
+                },
+                {
+                  "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                  "locale": "string",
+                  "id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "name": "string"
+                }
+              ],
+              "texts@count": 535.1053709676956
+            },
+            "productCategoryNode_id": "01234567-89ab-cdef-0123-456789abcdef"
+          },
+          {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "specificationType": {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationTypes detected>"
+            },
+            "specificationType_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "productCategoryNode": {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "displayId": "string",
+              "name": "string",
+              "texts": [
+                {
+                  "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                  "locale": "string",
+                  "id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "name": "string"
+                },
+                {
+                  "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                  "locale": "string",
+                  "id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "name": "string"
+                }
+              ],
+              "texts@count": 6344.7583129044915
+            },
+            "productCategoryNode_id": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        ],
+        "allowedProductCategoryAssignments@count": 9392.829847875077
+      }
+order: 1000

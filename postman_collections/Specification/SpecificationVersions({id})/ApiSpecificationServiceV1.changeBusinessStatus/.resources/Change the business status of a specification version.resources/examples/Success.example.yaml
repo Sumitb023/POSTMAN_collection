@@ -1,0 +1,19 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/SpecificationVersions({{id}})/ApiSpecificationServiceV1.changeBusinessStatus"
+  method: POST
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "newBusinessStatusId": "01234567-89ab-cdef-0123-456789abcdef"
+      }
+response:
+  statusCode: 204
+  statusText: No Content
+  body:
+    type: text
+    content: ""
+order: 1000

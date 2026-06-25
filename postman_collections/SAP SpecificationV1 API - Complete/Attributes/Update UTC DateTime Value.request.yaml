@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/UTCDateTimeValues(specificationVersion_id={{specVersionId}},property_id={{propertyId}},instanceAssignmentPosition={{instanceAssignmentPosition}},attributeRowPosition={{attributeRowPosition}},attributeField_id={{attributeFieldId}})"
+method: PATCH
+headers:
+  Accept: "{{accept_header}}"
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "value": "2025-06-01T00:00:00Z"
+    }
+order: 13000

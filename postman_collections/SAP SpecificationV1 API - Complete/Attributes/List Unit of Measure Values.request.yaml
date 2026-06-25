@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{baseUrl}}/UnitOfMeasureValues?$filter=specificationVersion_id eq {{specVersionId}}&$expand=attributeField,unitOfMeasure&$top=50"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $filter: specificationVersion_id eq {{specVersionId}}
+  $expand: attributeField,unitOfMeasure
+  $top: "50"
+order: 23000

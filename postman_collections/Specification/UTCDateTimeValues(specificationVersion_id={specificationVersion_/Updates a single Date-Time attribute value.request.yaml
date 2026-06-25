@@ -1,0 +1,18 @@
+$kind: http-request
+name: Updates a single Date/Time attribute value
+description: Date/Time is one attribute field type. You can update a Date/Time attribute value with the information provided.
+url: "{{baseUrl}}/UTCDateTimeValues(specificationVersion_id={{specificationVersion_id}},property_id={{property_id}},instanceAssignmentPosition={{instanceAssignmentPosition}},attributeRowPosition={{attributeRowPosition}},attributeField_id={{attributeField_id}})"
+method: PATCH
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "id": "01234567-89ab-cdef-0123-456789abcdef",
+      "value": "2017-04-13T15:51:04.0000000Z",
+      "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+    }
+examples: ./.resources/Updates a single Date-Time attribute value.resources/examples
+order: 2000

@@ -1,0 +1,29 @@
+$kind: http-request
+name: Creates country/region validities for a recipe alternative version, identified by its ID.
+description: This operation creates country/region validities for a recipe alternative version, identified by its ID.
+url: "{{baseUrl}}/RecipeAlternativeVersions({{ID}})/countryValidities"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "ID": "01234567-89ab-cdef-0123-456789abcdef",
+      "countryAssignments": [
+        {
+          "ID": "01234567-89ab-cdef-0123-456789abcdef",
+          "countryCode": "str",
+          "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+        },
+        {
+          "ID": "01234567-89ab-cdef-0123-456789abcdef",
+          "countryCode": "str",
+          "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+        }
+      ],
+      "recipeAlternativeVersion_ID": "01234567-89ab-cdef-0123-456789abcdef"
+    }
+examples: ./.resources/Creates country-region validities for a recipe alternative versi.resources/examples
+order: 2000

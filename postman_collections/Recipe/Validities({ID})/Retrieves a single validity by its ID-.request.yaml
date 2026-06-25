@@ -1,0 +1,16 @@
+$kind: http-request
+name: Retrieves a single validity by its ID.
+description: This operation returns detailed information for a single validity by its ID.
+url: "{{baseUrl}}/Validities({{ID}})?$select=recipeAlternativeVersion_ID,ID&$expand=recipeAlternativeVersion,*"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: $select
+    value: recipeAlternativeVersion_ID,ID
+    description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+  - key: $expand
+    value: recipeAlternativeVersion,*
+    description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+examples: ./.resources/Retrieves a single validity by its ID-.resources/examples
+order: 2000

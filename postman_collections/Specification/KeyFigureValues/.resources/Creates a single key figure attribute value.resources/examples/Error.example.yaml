@@ -1,0 +1,60 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/KeyFigureValues"
+  method: POST
+  headers:
+    Content-Type: application/json
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "instanceAssignmentPosition": 0,
+        "attributeRowPosition": 0,
+        "attributeField_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "value": 0,
+        "minimumValue": 0,
+        "targetValue": 0,
+        "maximumValue": "string",
+        "scale": 215,
+        "minimumScale": 4801,
+        "targetScale": 3504,
+        "maximumScale": 22,
+        "unitOfMeasure_code": "str",
+        "isMinimumBoundaryExclusive": false,
+        "isMaximumBoundaryExclusive": true,
+        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "keyFigureAsExpression": "string"
+      }
+response:
+  statusCode: 400
+  statusText: Bad Request
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "error": {
+          "code": "string",
+          "message": "string",
+          "target": "string",
+          "details": [
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            },
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            }
+          ],
+          "innererror": {}
+        }
+      }
+order: 2000

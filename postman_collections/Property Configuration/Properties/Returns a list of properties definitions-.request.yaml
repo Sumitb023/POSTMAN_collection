@@ -1,0 +1,38 @@
+$kind: http-request
+name: Returns a list of properties definitions.
+description: With the configuration of properties, you define the structure of the content of your specifications. This API allows to get a list of properties configured in your system. The property type can be identified in the boolean values of the fields "isAttribute", "isComposition", and "isInformation".
+url: "{{baseUrl}}/Properties?$top=50&$expand=assignedUsageTypes,attributeSetting&$filter=id eq 3876987f-7f61-471c-a80d-0fa0de0cc8e4"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: $top
+    value: "50"
+    description: Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)
+  - key: $skip
+    value: "858"
+    disabled: true
+    description: Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)
+  - key: $search
+    value: string
+    disabled: true
+    description: Search items by search phrases, see [Searching](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionsearch)
+  - key: $count
+    value: "true"
+    disabled: true
+    description: Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)
+  - key: $orderby
+    value: isNoDataAvailableAllowed,modifiedBy desc
+    disabled: true
+    description: Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)
+  - key: $select
+    value: name,description
+    disabled: true
+    description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+  - key: $expand
+    value: assignedUsageTypes,attributeSetting
+    description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+  - key: $filter
+    value: id eq 3876987f-7f61-471c-a80d-0fa0de0cc8e4
+examples: ./.resources/Returns a list of properties definitions-.resources/examples
+order: 1000

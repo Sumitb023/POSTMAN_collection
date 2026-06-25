@@ -1,0 +1,39 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/ItemTypes('{{code}}')?$select=description,code&$expand=*,texts"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $select
+      value: description,code
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: "*,texts"
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "code": "09",
+        "description": "string",
+        "texts": [
+          {
+            "locale": "string",
+            "code": "02",
+            "description": "string"
+          },
+          {
+            "locale": "string",
+            "code": "05",
+            "description": "string"
+          }
+        ],
+        "texts@count": 5575.5918531003435
+      }
+order: 1000

@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersions({{specVersionId}})?$expand=thumbnail,copiedFromVersion,baseUnitOfMeasure,alternativeUnitsOfMeasure,businessStatus,specificationType,productCategoryNode,propertyInstanceAssignments,productAssignments,plmProductVersionAssignments,defaultPlmProductVersionAssignment,inheritanceSources"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $expand: thumbnail,copiedFromVersion,baseUnitOfMeasure,alternativeUnitsOfMeasure,businessStatus,specificationType,productCategoryNode,propertyInstanceAssignments,productAssignments,plmProductVersionAssignments,defaultPlmProductVersionAssignment,inheritanceSources
+order: 3000

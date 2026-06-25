@@ -1,0 +1,3 @@
+$kind: collection
+name: PropertyInstances(specificationVersion_id={specificationVersion_id},property_id={property_id},instanceAssignmentPosition={instanceAssignmentPosition})
+order: 41000

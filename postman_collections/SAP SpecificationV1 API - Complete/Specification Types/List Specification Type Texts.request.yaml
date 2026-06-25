@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationTypeTexts?$filter=id eq {{specificationTypeId}}&$top=20"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $filter: id eq {{specificationTypeId}}
+  $top: "20"
+order: 5000

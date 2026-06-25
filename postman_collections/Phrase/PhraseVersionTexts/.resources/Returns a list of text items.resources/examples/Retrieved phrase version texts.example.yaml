@@ -1,0 +1,157 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/PhraseVersionTexts?$top=50&$skip=2617&$search=string&$filter=string&$count=true&$orderby=id desc,text desc&$select=locale,ID_texts&$expand=language,*"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $top
+      value: "50"
+      description: Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)
+    - key: $skip
+      value: "2617"
+      description: Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)
+    - key: $search
+      value: string
+      description: Search items by search phrases, see [Searching](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionsearch)
+    - key: $filter
+      value: string
+      description: Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)
+    - key: $count
+      value: "true"
+      description: Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)
+    - key: $orderby
+      value: id desc,text desc
+      description: Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)
+    - key: $select
+      value: locale,ID_texts
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: language,*
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "@count": 4106.642799231088,
+        "value": [
+          {
+            "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+            "locale": "string",
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "text": "string",
+            "language": {
+              "code": "string",
+              "name": "string"
+            },
+            "phraseVersion": {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "displayId": "string",
+              "version": 9561,
+              "code": "string",
+              "groupName": "string",
+              "note": "string",
+              "createdAt": "2017-04-13T15:51:04.0000000Z",
+              "createdBy": "string",
+              "modifiedAt": "2017-04-13T15:51:04.0000000Z",
+              "modifiedBy": "string",
+              "text": "string",
+              "sourceLanguage": {
+                "code": "string",
+                "name": "string"
+              },
+              "sourceLanguage_code": "string",
+              "status": {
+                "code": "RELEASED",
+                "name": "string"
+              },
+              "status_code": "RELEASED",
+              "phrase": {
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "displayId": "string",
+                "versions": [
+                  {
+                    "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersions detected>"
+                  },
+                  {
+                    "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersions detected>"
+                  }
+                ],
+                "versions@count": 5805.950160407801
+              },
+              "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "texts": [
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersionTexts detected>"
+                },
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersionTexts detected>"
+                }
+              ],
+              "texts@count": 4702.433787423988
+            }
+          },
+          {
+            "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+            "locale": "string",
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "text": "string",
+            "language": {
+              "code": "string",
+              "name": "string"
+            },
+            "phraseVersion": {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "displayId": "string",
+              "version": 7529,
+              "code": "string",
+              "groupName": "string",
+              "note": "string",
+              "createdAt": "2017-04-13T15:51:04.0000000Z",
+              "createdBy": "string",
+              "modifiedAt": "2017-04-13T15:51:04.0000000Z",
+              "modifiedBy": "string",
+              "text": "string",
+              "sourceLanguage": {
+                "code": "string",
+                "name": "string"
+              },
+              "sourceLanguage_code": "string",
+              "status": {
+                "code": "RELEASED",
+                "name": "string"
+              },
+              "status_code": "RELEASED",
+              "phrase": {
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "displayId": "string",
+                "versions": [
+                  {
+                    "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersions detected>"
+                  },
+                  {
+                    "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersions detected>"
+                  }
+                ],
+                "versions@count": 9755.232293007079
+              },
+              "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "texts": [
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersionTexts detected>"
+                },
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersionTexts detected>"
+                }
+              ],
+              "texts@count": 1155.4253786653135
+            }
+          }
+        ]
+      }
+order: 1000

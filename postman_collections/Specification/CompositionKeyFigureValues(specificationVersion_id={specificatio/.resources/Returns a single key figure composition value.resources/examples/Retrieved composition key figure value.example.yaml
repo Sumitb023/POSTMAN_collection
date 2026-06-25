@@ -1,0 +1,66 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/CompositionKeyFigureValues(specificationVersion_id={{specificationVersion_id}},property_id={{property_id}},instanceAssignmentPosition={{instanceAssignmentPosition}},attributeRowPosition={{attributeRowPosition}},compositionField_id={{compositionField_id}})?$select=targetValue,scale&$expand=attributePropertyRow,compositionField"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $select
+      value: targetValue,scale
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: attributePropertyRow,compositionField
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "instanceAssignmentPosition": 0,
+        "attributeRowPosition": 0,
+        "compositionField": {
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "name": "string",
+          "displayId": "string",
+          "sequence": 941
+        },
+        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "specificationVersion": {
+          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+        },
+        "value": 641.9933014235557,
+        "minimumValue": 7950.81115775534,
+        "targetValue": 5383.956604990691,
+        "maximumValue": 5509.4777524849005,
+        "scale": 8511,
+        "minimumScale": 4546,
+        "targetScale": 6261,
+        "maximumScale": 3484,
+        "unitOfMeasure": {
+          "code": "str",
+          "name": "string",
+          "descr": "string",
+          "dimension": {
+            "code": "string",
+            "name": "string",
+            "descr": "string"
+          },
+          "dimension_code": "string"
+        },
+        "unitOfMeasure_code": "str",
+        "isMinimumBoundaryExclusive": true,
+        "isMaximumBoundaryExclusive": false,
+        "keyFigureAsExpression": "string",
+        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "attributePropertyRow": {
+          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+        }
+      }
+order: 1000

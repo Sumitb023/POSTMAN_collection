@@ -1,0 +1,18 @@
+$kind: http-request
+description: URL is one attribute field type. You can update a URL attribute value with the information provided.
+url: "{{baseUrl}}/URLValues(specificationVersion_id={{specificationVersion_id}},property_id={{property_id}},instanceAssignmentPosition={{instanceAssignmentPosition}},attributeRowPosition={{attributeRowPosition}},attributeField_id={{attributeField_id}})"
+method: PATCH
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "id": "01234567-89ab-cdef-0123-456789abcdef",
+      "name": "string",
+      "value": "string",
+      "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+    }
+examples: ./.resources/Updates a single URL attribute value.resources/examples
+order: 2000

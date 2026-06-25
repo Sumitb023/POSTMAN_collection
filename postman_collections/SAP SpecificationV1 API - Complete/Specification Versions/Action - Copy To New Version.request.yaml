@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersions({{specVersionId}})/ApiSpecificationServiceV1.copyToNewVersion"
+method: POST
+headers:
+  Accept: "{{accept_header}}"
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "reasonForNewVersion": "Updated for new production cycle"
+    }
+order: 9000

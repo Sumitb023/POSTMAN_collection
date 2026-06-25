@@ -1,0 +1,113 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/SpecificationVersionProductAssignments?$top=50&$skip=663&$search=string&$filter=string&$count=true&$orderby=specificationVersion_id,product_displayId&$select=id,product_displayId&$expand=specificationVersion,product"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $top
+      value: "50"
+      description: Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)
+    - key: $skip
+      value: "663"
+      description: Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)
+    - key: $search
+      value: string
+      description: Search items by search phrases, see [Searching](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionsearch)
+    - key: $filter
+      value: string
+      description: Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)
+    - key: $count
+      value: "true"
+      description: Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)
+    - key: $orderby
+      value: specificationVersion_id,product_displayId
+      description: Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)
+    - key: $select
+      value: id,product_displayId
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: specificationVersion,product
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "@count": 1372.713356962797,
+        "value": [
+          {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "product": {
+              "displayId": "string",
+              "description": "string",
+              "specificationVersionProductAssignments": [
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersionProductAssignments detected>"
+                },
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersionProductAssignments detected>"
+                }
+              ],
+              "specificationVersionProductAssignments@count": 8999.671606752921,
+              "texts": [
+                {
+                  "locale": "string",
+                  "displayId": "string",
+                  "description": "string"
+                },
+                {
+                  "locale": "string",
+                  "displayId": "string",
+                  "description": "string"
+                }
+              ],
+              "texts@count": 8773.267897420395
+            },
+            "product_displayId": "string",
+            "specificationVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+            },
+            "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef"
+          },
+          {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "product": {
+              "displayId": "string",
+              "description": "string",
+              "specificationVersionProductAssignments": [
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersionProductAssignments detected>"
+                },
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersionProductAssignments detected>"
+                }
+              ],
+              "specificationVersionProductAssignments@count": 1049.3065055095863,
+              "texts": [
+                {
+                  "locale": "string",
+                  "displayId": "string",
+                  "description": "string"
+                },
+                {
+                  "locale": "string",
+                  "displayId": "string",
+                  "description": "string"
+                }
+              ],
+              "texts@count": 2150.1434597143852
+            },
+            "product_displayId": "string",
+            "specificationVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+            },
+            "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        ]
+      }
+order: 1000

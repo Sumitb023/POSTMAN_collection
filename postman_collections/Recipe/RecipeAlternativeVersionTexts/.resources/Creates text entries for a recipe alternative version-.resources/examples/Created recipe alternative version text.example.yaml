@@ -1,0 +1,31 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/RecipeAlternativeVersionTexts"
+  method: POST
+  headers:
+    Content-Type: application/json
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "locale": "string",
+        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+        "ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "recipeName": "string"
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+        "locale": "string",
+        "ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "recipeName": "string"
+      }
+order: 1000

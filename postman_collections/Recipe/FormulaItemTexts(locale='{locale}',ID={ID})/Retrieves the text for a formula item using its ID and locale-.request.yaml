@@ -1,0 +1,13 @@
+$kind: http-request
+name: Retrieves the text for a formula item using its ID and locale.
+description: This operation returns detailed information for a specific text entry for a formula item using its ID and locale.
+url: "{{baseUrl}}/FormulaItemTexts(locale='{{locale}}',ID={{ID}})?$select=ID,locale"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: $select
+    value: ID,locale
+    description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+examples: ./.resources/Retrieves the text for a formula item using its ID and locale-.resources/examples
+order: 1000

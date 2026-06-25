@@ -1,0 +1,59 @@
+$kind: http-request
+description: A property instance assignment connects a specification version with a property definition that is provided as part of the configuration of your specification management system. Before providing a value of a property for a specification version, you first have to create a property instance assignment. This will create a property instance, and assign it to the corresponding specification version. The specification ID, property ID, and instance assignment position are mandatory parameters. If the property is validity related, you must provide the validity information, i.e., a country code or plant.
+url: "{{baseUrl}}/PropertyInstanceAssignments"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "instanceAssignmentPosition": 0,
+      "id": "01234567-89ab-cdef-0123-456789abcdef",
+      "propertyInstance_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "plantValidities": [
+        {
+          "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "instanceAssignmentPosition": 0,
+          "plant_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "sortOrder": 0
+        },
+        {
+          "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "instanceAssignmentPosition": 0,
+          "plant_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "sortOrder": 0
+        }
+      ],
+      "countryValidities": [
+        {
+          "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "instanceAssignmentPosition": 0,
+          "country_code": "st",
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "sortOrder": 0
+        },
+        {
+          "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "instanceAssignmentPosition": 0,
+          "country_code": "st",
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "sortOrder": 0
+        }
+      ]
+    }
+examples: ./.resources/Creates a single property instance assignment.resources/examples
+order: 2000

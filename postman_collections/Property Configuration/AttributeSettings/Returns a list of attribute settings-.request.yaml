@@ -1,0 +1,39 @@
+$kind: http-request
+name: Returns a list of attribute settings.
+description: Attribute settings define the detailed configuration of the attributes for properties that are configured as attribute properties. Depending on the choice of attribute field types, attribute settings contain settings for key figures, for character-based fields, and for date/time fields.
+url: "{{baseUrl}}/AttributeSettings?$top=50&$filter=isMultipleRowEnabled eq true and property/displayId eq 'MULTI_ROW'&$expand=property,attributeFields"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: $top
+    value: "50"
+    description: Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)
+  - key: $skip
+    value: "858"
+    disabled: true
+    description: Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)
+  - key: $search
+    value: string
+    disabled: true
+    description: Search items by search phrases, see [Searching](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionsearch)
+  - key: $filter
+    value: isMultipleRowEnabled eq true and property/displayId eq 'MULTI_ROW'
+    description: Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)
+  - key: $count
+    value: "false"
+    disabled: true
+    description: Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)
+  - key: $orderby
+    value: property_id desc,isMultipleRowEnabled
+    disabled: true
+    description: Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)
+  - key: $select
+    value: property_id,isMultipleRowEnabled
+    disabled: true
+    description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+  - key: $expand
+    value: property,attributeFields
+    description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+examples: ./.resources/Returns a list of attribute settings-.resources/examples
+order: 1000

@@ -1,0 +1,14 @@
+$kind: collection
+description: In a recipe, various calculations can be performed. This API allows you to retrieve calculation results based on the formula data defined in a recipe and the calculation configurations maintained in the system. These results may include analytical compositions, ingredient values, and substance-related data such, for example, nutrients or allergens. The service also provides access to related information, including component types, units of measure, validity assignments, and descriptive texts.
+variables:
+  baseUrl: https://sap-epd-p-prd-rf-{{region}}-main-frm-srv.cfapps.{{cf-region}}.hana.ondemand.com/odata/v4/api/v1/calculation
+  ID: 01234567-89ab-cdef-0123-456789abcdef
+  locale: string
+  group_ID: 01234567-89ab-cdef-0123-456789abcdef
+  code: str
+auth:
+  - id: 41d2ebe3-91ed-4ab0-8892-c6f282bb9911
+    type: oauth2
+    name: oauth2 auth
+    credentials:
+      addTokenTo: header

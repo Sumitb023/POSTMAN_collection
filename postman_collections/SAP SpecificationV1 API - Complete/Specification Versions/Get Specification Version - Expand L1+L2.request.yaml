@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersions({{specVersionId}})?$expand=thumbnail,copiedFromVersion,baseUnitOfMeasure($expand=dimension),alternativeUnitsOfMeasure($expand=targetUnitOfMeasure),businessStatus,specificationType($expand=businessStatusProfile,texts,allowedProductCategoryAssignments),productCategoryNode($expand=texts),propertyInstanceAssignments($expand=propertyInstance,plantValidities,countryValidities),productAssignments($expand=product),plmProductVersionAssignments($expand=plmProductVersion),defaultPlmProductVersionAssignment($expand=plmProductVersion),inheritanceSources($expand=sourceSpecificationVersion,inheritanceTemplate)"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $expand: thumbnail,copiedFromVersion,baseUnitOfMeasure($expand=dimension),alternativeUnitsOfMeasure($expand=targetUnitOfMeasure),businessStatus,specificationType($expand=businessStatusProfile,texts,allowedProductCategoryAssignments),productCategoryNode($expand=texts),propertyInstanceAssignments($expand=propertyInstance,plantValidities,countryValidities),productAssignments($expand=product),plmProductVersionAssignments($expand=plmProductVersion),defaultPlmProductVersionAssignment($expand=plmProductVersion),inheritanceSources($expand=sourceSpecificationVersion,inheritanceTemplate)
+order: 4000

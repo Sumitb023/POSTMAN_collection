@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersionProductAssignments?$filter=specificationVersion_id eq {{specVersionId}}&$expand=product($expand=texts)"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $filter: specificationVersion_id eq {{specVersionId}}
+  $expand: product($expand=texts)
+order: 3000

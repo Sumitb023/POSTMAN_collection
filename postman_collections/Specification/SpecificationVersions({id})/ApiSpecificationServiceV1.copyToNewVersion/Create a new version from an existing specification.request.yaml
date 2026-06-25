@@ -1,0 +1,15 @@
+$kind: http-request
+description: "By calling this action, you can create a new version from an existing specification version. The version number will automatically be incremented to the next available number. Note: The reasonForNewVersion attribute of the copyToNewVersion action is functionally available only in the preview plan. The test or production plan will not provide or accept information via this attribute."
+url: "{{baseUrl}}/SpecificationVersions({{id}})/ApiSpecificationServiceV1.copyToNewVersion"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "reasonForNewVersion": "string"
+    }
+examples: ./.resources/Create a new version from an existing specification.resources/examples
+order: 1000

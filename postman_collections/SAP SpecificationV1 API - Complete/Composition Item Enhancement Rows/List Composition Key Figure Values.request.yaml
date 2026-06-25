@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{baseUrl}}/CompositionKeyFigureValues?$filter=specificationVersion_id eq {{specVersionId}}&$expand=compositionField,unitOfMeasure,currency&$top=50"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $filter: specificationVersion_id eq {{specVersionId}}
+  $expand: compositionField,unitOfMeasure,currency
+  $top: "50"
+order: 6000

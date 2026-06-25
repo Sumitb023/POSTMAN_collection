@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationTypes({{specificationTypeId}})?$expand=texts,allowedProductCategoryAssignments($expand=productCategoryNode($expand=texts)),businessStatusProfile"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $expand: texts,allowedProductCategoryAssignments($expand=productCategoryNode($expand=texts)),businessStatusProfile
+order: 3000

@@ -1,0 +1,8 @@
+$kind: http-request
+description: By calling this action, you can release a phrase version.
+url: "{{baseUrl}}/PhraseVersions({{id}})/ApiPhraseServiceV1.releasePhraseVersion"
+method: POST
+headers:
+  Accept: application/json
+examples: ./.resources/Release a phrase version.resources/examples
+order: 1000

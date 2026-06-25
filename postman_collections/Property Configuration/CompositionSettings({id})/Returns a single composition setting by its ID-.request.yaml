@@ -1,0 +1,16 @@
+$kind: http-request
+name: Returns a single composition setting by its ID.
+description: Composition settings define the detailed configuration of the composition items for properties that are configured as composition properties.
+url: "{{baseUrl}}/CompositionSettings({{id}})?$select=isMaximumEnabled,isSourceEnabled&$expand=*,compositionConstraint"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: $select
+    value: isMaximumEnabled,isSourceEnabled
+    description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+  - key: $expand
+    value: "*,compositionConstraint"
+    description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+examples: ./.resources/Returns a single composition setting by its ID-.resources/examples
+order: 1000

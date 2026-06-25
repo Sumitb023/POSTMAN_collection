@@ -1,0 +1,39 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/SpecificationVersionInheritanceSources({{id}})?$select=specificationVersion_id,id&$expand=specificationVersion,inheritanceTemplate"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $select
+      value: specificationVersion_id,id
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: specificationVersion,inheritanceTemplate
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "specificationVersion": {
+          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+        },
+        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "sourceSpecificationVersion": {
+          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+        },
+        "sourceSpecificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "inheritanceTemplate": {
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "name": "string",
+          "displayId": "string"
+        },
+        "inheritanceTemplate_id": "01234567-89ab-cdef-0123-456789abcdef"
+      }
+order: 1000

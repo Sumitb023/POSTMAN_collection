@@ -1,0 +1,13 @@
+$kind: http-request
+name: Retrieves a text entry for a recipe alternative version using ID_texts, locale and ID.
+description: This operation returns detailed information for a specific text entry for a recipe alternative version using ID_texts, locale and ID.
+url: "{{baseUrl}}/RecipeAlternativeVersionTexts(ID_texts={{ID_texts}},locale='{{locale}}',ID={{ID}})?$select=recipeName,ID_texts"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: $select
+    value: recipeName,ID_texts
+    description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+examples: ./.resources/Retrieves a text entry for a recipe alternative version using ID.resources/examples
+order: 1000

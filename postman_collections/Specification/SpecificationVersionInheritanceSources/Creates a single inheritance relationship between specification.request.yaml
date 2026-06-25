@@ -1,0 +1,19 @@
+$kind: http-request
+name: Creates a single inheritance relationship between specification versions
+description: A specification version can inherit properties from another specification version through an inheritance template. With this API, you can create a new inheritance relationship between two specification versions. The target specification ID, source specification ID, and inheritance template ID are mandatory parameters.
+url: "{{baseUrl}}/SpecificationVersionInheritanceSources"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "id": "01234567-89ab-cdef-0123-456789abcdef",
+      "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "sourceSpecificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "inheritanceTemplate_id": "01234567-89ab-cdef-0123-456789abcdef"
+    }
+examples: ./.resources/Creates a single inheritance relationship between specification.resources/examples
+order: 2000

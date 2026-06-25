@@ -1,0 +1,25 @@
+$kind: http-request
+name: Creates a new alternative based on the provided recipe ID.
+description: This action creates a new alternative of a recipe alternative by the recipe ID.
+url: "{{baseUrl}}/RecipeAlternativeVersions({{ID}})/ApiRecipeServiceV1.newAlternative"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "recipeName": "string",
+      "recipeNote": "string",
+      "recipeType_ID": "string",
+      "recipeTypeDisplayID": "string",
+      "primaryOutputID": "string",
+      "primaryOutputDisplayID": "string",
+      "primaryOutputName": "string",
+      "primaryOutputVersion": "string",
+      "productDisplayID": "string",
+      "productAssignmentID": "string"
+    }
+examples: ./.resources/Creates a new alternative based on the provided recipe ID-.resources/examples
+order: 1000

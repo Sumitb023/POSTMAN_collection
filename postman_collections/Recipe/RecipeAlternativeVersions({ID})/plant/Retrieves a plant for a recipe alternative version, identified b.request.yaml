@@ -1,0 +1,13 @@
+$kind: http-request
+name: Retrieves a plant for a recipe alternative version, identified by its ID.
+description: This operation returns detailed information of a plant for a recipe alternative version, identified by its ID.
+url: "{{baseUrl}}/RecipeAlternativeVersions({{ID}})/plant?$select=name,displayId"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: $select
+    value: name,displayId
+    description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+examples: ./.resources/Retrieves a plant for a recipe alternative version, identified b.resources/examples
+order: 1000

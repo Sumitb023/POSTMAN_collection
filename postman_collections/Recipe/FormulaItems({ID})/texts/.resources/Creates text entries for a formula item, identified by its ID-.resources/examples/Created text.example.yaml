@@ -1,0 +1,29 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/FormulaItems({{ID}})/texts"
+  method: POST
+  headers:
+    Content-Type: application/json
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "locale": "string",
+        "ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "description": "string"
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "locale": "string",
+        "ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "description": "string"
+      }
+order: 1000

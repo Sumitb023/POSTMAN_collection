@@ -1,0 +1,16 @@
+$kind: http-request
+url: "{{baseUrl}}/CompositionItemEnhancementRows"
+method: POST
+headers:
+  Accept: "{{accept_header}}"
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "specificationVersion_id": "{{specVersionId}}",
+      "property_id": "{{propertyId}}",
+      "instanceAssignmentPosition": 0,
+      "attributeRowPosition": 0
+    }
+order: 5000

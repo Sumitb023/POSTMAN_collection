@@ -1,0 +1,179 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/CompositionItemLegalDescriptions({{id}})?$select=id,legalDescription&$expand=compositionItem,*"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $select
+      value: id,legalDescription
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: compositionItem,*
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "language_code": "string",
+        "legalDescription": "string",
+        "compositionItem": {
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "displayId": "string",
+          "name": "string",
+          "defaultUom": {
+            "code": "str",
+            "name": "string",
+            "description": "string",
+            "texts": [
+              {
+                "code": "str",
+                "locale": "string",
+                "name": "string",
+                "description": "string"
+              },
+              {
+                "code": "str",
+                "locale": "string",
+                "name": "string",
+                "description": "string"
+              }
+            ],
+            "texts@count": 373.0683879761587
+          },
+          "defaultUom_code": "str",
+          "status": {
+            "code": "RELEASED",
+            "texts": [
+              {
+                "code": "RELEASED",
+                "locale": "string",
+                "name": "string"
+              },
+              {
+                "code": "RELEASED",
+                "locale": "string",
+                "name": "string"
+              }
+            ],
+            "texts@count": 5087.904118828912
+          },
+          "status_code": "RELEASED",
+          "texts": [
+            {
+              "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "locale": "string",
+              "name": "string"
+            },
+            {
+              "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "locale": "string",
+              "name": "string"
+            }
+          ],
+          "texts@count": 8020.187363823079,
+          "type": {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "displayId": "string",
+            "name": "string",
+            "texts": [
+              {
+                "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "locale": "string",
+                "name": "string"
+              },
+              {
+                "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "locale": "string",
+                "name": "string"
+              }
+            ],
+            "texts@count": 272.117260217154
+          },
+          "type_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "legalDescriptions": [
+            {
+              "value": "<Circular reference to #/components/schemas/ApiCompositionItemConfigurationServiceV1.CompositionItemLegalDescriptions detected>"
+            },
+            {
+              "value": "<Circular reference to #/components/schemas/ApiCompositionItemConfigurationServiceV1.CompositionItemLegalDescriptions detected>"
+            }
+          ],
+          "legalDescriptions@count": 4466.812380290599,
+          "restrictedUom": [
+            {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "UoM": {
+                "code": "str",
+                "name": "string",
+                "description": "string",
+                "texts": [
+                  {
+                    "code": "str",
+                    "locale": "string",
+                    "name": "string",
+                    "description": "string"
+                  },
+                  {
+                    "code": "str",
+                    "locale": "string",
+                    "name": "string",
+                    "description": "string"
+                  }
+                ],
+                "texts@count": 3348.4084194117845
+              },
+              "UoM_code": "str",
+              "compositionItem": {
+                "value": "<Circular reference to #/components/schemas/ApiCompositionItemConfigurationServiceV1.CompositionItems detected>"
+              },
+              "compositionItem_id": "01234567-89ab-cdef-0123-456789abcdef"
+            },
+            {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "UoM": {
+                "code": "str",
+                "name": "string",
+                "description": "string",
+                "texts": [
+                  {
+                    "code": "str",
+                    "locale": "string",
+                    "name": "string",
+                    "description": "string"
+                  },
+                  {
+                    "code": "str",
+                    "locale": "string",
+                    "name": "string",
+                    "description": "string"
+                  }
+                ],
+                "texts@count": 200.04513186735906
+              },
+              "UoM_code": "str",
+              "compositionItem": {
+                "value": "<Circular reference to #/components/schemas/ApiCompositionItemConfigurationServiceV1.CompositionItems detected>"
+              },
+              "compositionItem_id": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          ],
+          "restrictedUom@count": 5637.403350935955,
+          "createdBy": "string",
+          "createdAt": "2017-04-13T15:51:04.0000000Z",
+          "modifiedBy": "string",
+          "modifiedAt": "2017-04-13T15:51:04.0000000Z"
+        },
+        "compositionItem_id": "01234567-89ab-cdef-0123-456789abcdef"
+      }
+order: 1000

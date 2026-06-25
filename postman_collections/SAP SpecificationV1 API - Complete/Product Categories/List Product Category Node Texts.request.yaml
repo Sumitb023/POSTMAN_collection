@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{baseUrl}}/ProductCategoryNodeTexts?$filter=id eq {{productCategoryNodeId}}&$top=20"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $filter: id eq {{productCategoryNodeId}}
+  $top: "20"
+order: 4000

@@ -1,0 +1,8 @@
+$kind: http-request
+description: A composition item value can be either a specification version or a composition item of a configured composition item type. You can use this API to delete a single composition property item.
+url: "{{baseUrl}}/PropertyCompositionItems(specificationVersion_id={{specificationVersion_id}},property_id={{property_id}},instanceAssignmentPosition={{instanceAssignmentPosition}},compositionItemPosition={{compositionItemPosition}})"
+method: DELETE
+headers:
+  Accept: application/json
+examples: ./.resources/Deletes a single composition property item.resources/examples
+order: 3000

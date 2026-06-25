@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersions"
+method: POST
+headers:
+  Accept: "{{accept_header}}"
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "displayId": "SPEC-001",
+      "name": "My Specification",
+      "specificationType_id": "{{specificationTypeId}}"
+    }
+order: 8000

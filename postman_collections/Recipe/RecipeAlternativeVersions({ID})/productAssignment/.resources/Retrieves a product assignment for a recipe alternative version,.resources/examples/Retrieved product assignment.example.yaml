@@ -1,0 +1,44 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/RecipeAlternativeVersions({{ID}})/productAssignment?$select=specificationVersionID,ID&$expand=product,*"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $select
+      value: specificationVersionID,ID
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: product,*
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "specificationVersionID": "01234567-89ab-cdef-0123-456789abcdef",
+        "product": {
+          "displayId": "string",
+          "description": "string",
+          "texts": [
+            {
+              "locale": "string",
+              "displayId": "string",
+              "description": "string"
+            },
+            {
+              "locale": "string",
+              "displayId": "string",
+              "description": "string"
+            }
+          ],
+          "texts@count": 3638.702905348932
+        },
+        "product_displayId": "string"
+      }
+order: 1000

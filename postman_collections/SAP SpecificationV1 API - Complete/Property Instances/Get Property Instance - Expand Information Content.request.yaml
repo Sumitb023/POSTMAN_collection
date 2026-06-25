@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/PropertyInstances(specificationVersion_id={{specVersionId}},property_id={{propertyId}},instanceAssignmentPosition={{instanceAssignmentPosition}})?$expand=informationPropertyContent"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $expand: informationPropertyContent
+order: 6000

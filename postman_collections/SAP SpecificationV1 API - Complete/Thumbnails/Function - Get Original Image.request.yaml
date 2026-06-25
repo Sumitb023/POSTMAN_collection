@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersionThumbnails({{thumbnailId}})/ApiSpecificationServiceV1.getOriginalImage()"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+order: 4000

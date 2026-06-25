@@ -1,0 +1,18 @@
+$kind: http-request
+description: Creates a new phrase text item representing a translation for a specific phrase version and language.
+url: "{{baseUrl}}/PhraseVersions({{id}})/texts"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "locale": "string",
+      "text": "string",
+      "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+      "id": "01234567-89ab-cdef-0123-456789abcdef"
+    }
+examples: ./.resources/Creates a phrase text item.resources/examples
+order: 2000

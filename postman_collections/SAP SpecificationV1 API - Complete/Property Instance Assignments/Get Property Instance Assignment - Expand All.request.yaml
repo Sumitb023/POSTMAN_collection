@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/PropertyInstanceAssignments(specificationVersion_id={{specVersionId}},property_id={{propertyId}},instanceAssignmentPosition={{instanceAssignmentPosition}})?$expand=propertyInstance,plantValidities,countryValidities($expand=country)"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $expand: propertyInstance,plantValidities,countryValidities($expand=country)
+order: 4000

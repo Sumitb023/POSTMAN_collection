@@ -1,0 +1,17 @@
+$kind: http-request
+description: A phrase is an object that standardizes text for your product. You can update a phrase value with the information provided.
+url: "{{baseUrl}}/PhraseValues(specificationVersion_id={{specificationVersion_id}},property_id={{property_id}},instanceAssignmentPosition={{instanceAssignmentPosition}},attributeRowPosition={{attributeRowPosition}},attributeField_id={{attributeField_id}})"
+method: PATCH
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "id": "01234567-89ab-cdef-0123-456789abcdef",
+      "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+    }
+examples: ./.resources/Updates a single phrase value.resources/examples
+order: 2000

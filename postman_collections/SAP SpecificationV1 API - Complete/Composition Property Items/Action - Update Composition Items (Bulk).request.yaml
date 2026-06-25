@@ -1,0 +1,24 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersions({{specVersionId}})/ApiSpecificationServiceV1.updatePropertyCompositionItems"
+method: POST
+headers:
+  Accept: "{{accept_header}}"
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "propertyInstanceAssignmentsToCreate": [],
+      "propertyCompositionItemsToDelete": [],
+      "propertyCompositionItemsToUpsert": [
+        {
+          "property_id": "{{propertyId}}",
+          "instanceAssignmentPosition": 0,
+          "compositionItemPosition": 0,
+          "compositionItem_id": "<composition-item-uuid>",
+          "value": 10.00,
+          "unitOfMeasure_code": "KG"
+        }
+      ]
+    }
+order: 8000

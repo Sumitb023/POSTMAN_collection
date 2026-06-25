@@ -1,0 +1,3 @@
+$kind: collection
+name: PropertyInstanceAssignmentPlantValidities(specificationVersion_id={specificationVersion_id},property_id={property_id},instanceAssignmentPosition={instanceAssignmentPosition},plant_id={plant_id})
+order: 39000

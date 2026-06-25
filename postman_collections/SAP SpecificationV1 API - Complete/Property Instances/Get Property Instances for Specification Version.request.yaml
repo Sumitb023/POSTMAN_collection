@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{baseUrl}}/PropertyInstances?$filter=specificationVersion_id eq {{specVersionId}}&$top=50"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $filter: specificationVersion_id eq {{specVersionId}}
+  $top: "50"
+order: 3000

@@ -1,0 +1,55 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/RecipeAlternativeVersions({{ID}})/countryValidities"
+  method: POST
+  headers:
+    Content-Type: application/json
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "countryAssignments": [
+          {
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "countryCode": "str",
+            "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+          },
+          {
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "countryCode": "str",
+            "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        ],
+        "recipeAlternativeVersion_ID": "01234567-89ab-cdef-0123-456789abcdef"
+      }
+response:
+  statusCode: 400
+  statusText: Bad Request
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "error": {
+          "code": "string",
+          "message": "string",
+          "target": "string",
+          "details": [
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            },
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            }
+          ],
+          "innererror": {}
+        }
+      }
+order: 2000

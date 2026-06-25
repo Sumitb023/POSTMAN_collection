@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationTypeAllowedProductCategoryAssignments?$filter=specificationType_id eq {{specificationTypeId}}&$expand=productCategoryNode($expand=texts)&$top=20"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $filter: specificationType_id eq {{specificationTypeId}}
+  $expand: productCategoryNode($expand=texts)
+  $top: "20"
+order: 3000

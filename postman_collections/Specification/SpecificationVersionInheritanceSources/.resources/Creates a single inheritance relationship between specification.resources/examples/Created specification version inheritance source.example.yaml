@@ -1,0 +1,42 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/SpecificationVersionInheritanceSources"
+  method: POST
+  headers:
+    Content-Type: application/json
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "sourceSpecificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "inheritanceTemplate_id": "01234567-89ab-cdef-0123-456789abcdef"
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "specificationVersion": {
+          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+        },
+        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "sourceSpecificationVersion": {
+          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+        },
+        "sourceSpecificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "inheritanceTemplate": {
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "name": "string",
+          "displayId": "string"
+        },
+        "inheritanceTemplate_id": "01234567-89ab-cdef-0123-456789abcdef"
+      }
+order: 1000

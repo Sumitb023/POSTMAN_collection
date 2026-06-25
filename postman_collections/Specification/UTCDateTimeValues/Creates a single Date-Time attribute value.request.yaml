@@ -1,0 +1,23 @@
+$kind: http-request
+name: Creates a single Date/Time attribute value
+description: Date/Time value is one attribute field type. For providing the value of a Date/Time field of an attribute property of a specification version, a matching property instance assignment is required. Furthermore, an attribute property row has to be prepared, containing the corresponding Date/Time field. With this data in place, you can use this API to create a new Date/Time attribute value.
+url: "{{baseUrl}}/UTCDateTimeValues"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "instanceAssignmentPosition": 0,
+      "attributeRowPosition": 0,
+      "attributeField_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "id": "01234567-89ab-cdef-0123-456789abcdef",
+      "value": "2017-04-13T15:51:04.0000000Z",
+      "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+    }
+examples: ./.resources/Creates a single Date-Time attribute value.resources/examples
+order: 2000

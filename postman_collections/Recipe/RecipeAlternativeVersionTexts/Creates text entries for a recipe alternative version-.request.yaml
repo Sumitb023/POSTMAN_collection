@@ -1,0 +1,19 @@
+$kind: http-request
+name: Creates text entries for a recipe alternative version.
+description: This operation creates text entries for a recipe alternative version.
+url: "{{baseUrl}}/RecipeAlternativeVersionTexts"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "locale": "string",
+      "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+      "ID": "01234567-89ab-cdef-0123-456789abcdef",
+      "recipeName": "string"
+    }
+examples: ./.resources/Creates text entries for a recipe alternative version-.resources/examples
+order: 2000

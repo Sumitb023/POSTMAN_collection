@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/ProductCategoryNodes({{productCategoryNodeId}})?$expand=texts"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $expand: texts
+order: 2000

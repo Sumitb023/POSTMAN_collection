@@ -1,0 +1,81 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/PhraseVersionTexts"
+  method: POST
+  headers:
+    Content-Type: application/json
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "locale": "string",
+        "text": "string",
+        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+        "id": "01234567-89ab-cdef-0123-456789abcdef"
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+        "locale": "string",
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "text": "string",
+        "language": {
+          "code": "string",
+          "name": "string"
+        },
+        "phraseVersion": {
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "displayId": "string",
+          "version": 5894,
+          "code": "string",
+          "groupName": "string",
+          "note": "string",
+          "createdAt": "2017-04-13T15:51:04.0000000Z",
+          "createdBy": "string",
+          "modifiedAt": "2017-04-13T15:51:04.0000000Z",
+          "modifiedBy": "string",
+          "text": "string",
+          "sourceLanguage": {
+            "code": "string",
+            "name": "string"
+          },
+          "sourceLanguage_code": "string",
+          "status": {
+            "code": "RELEASED",
+            "name": "string"
+          },
+          "status_code": "RELEASED",
+          "phrase": {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "displayId": "string",
+            "versions": [
+              {
+                "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersions detected>"
+              },
+              {
+                "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersions detected>"
+              }
+            ],
+            "versions@count": 3362.2869421727764
+          },
+          "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "texts": [
+            {
+              "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersionTexts detected>"
+            },
+            {
+              "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersionTexts detected>"
+            }
+          ],
+          "texts@count": 9235.167107058418
+        }
+      }
+order: 1000

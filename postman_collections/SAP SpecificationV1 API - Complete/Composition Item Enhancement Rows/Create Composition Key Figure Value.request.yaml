@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{baseUrl}}/CompositionKeyFigureValues"
+method: POST
+headers:
+  Accept: "{{accept_header}}"
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "specificationVersion_id": "{{specVersionId}}",
+      "property_id": "{{propertyId}}",
+      "instanceAssignmentPosition": 0,
+      "attributeRowPosition": 0,
+      "compositionField_id": "{{compositionFieldId}}",
+      "value": 50.00,
+      "unitOfMeasure_code": "KG"
+    }
+order: 7000

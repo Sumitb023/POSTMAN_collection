@@ -1,0 +1,16 @@
+$kind: http-request
+description: By calling this action, you can create a specification from an existing specification version. The version number of the newly created specification will be set to initial.
+url: "{{baseUrl}}/SpecificationVersions({{id}})/ApiSpecificationServiceV1.copyToNewSpecification"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "displayId": "string",
+      "name": "string"
+    }
+examples: ./.resources/Create a new specification from an existing specification.resources/examples
+order: 1000

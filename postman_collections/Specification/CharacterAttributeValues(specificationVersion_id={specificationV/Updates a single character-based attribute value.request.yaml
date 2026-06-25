@@ -1,0 +1,17 @@
+$kind: http-request
+description: Character-based attribute is one attribute field type. You can update a character-based attribute value with the information provided.
+url: "{{baseUrl}}/CharacterAttributeValues(specificationVersion_id={{specificationVersion_id}},property_id={{property_id}},instanceAssignmentPosition={{instanceAssignmentPosition}},attributeRowPosition={{attributeRowPosition}},attributeField_id={{attributeField_id}})"
+method: PATCH
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "id": "01234567-89ab-cdef-0123-456789abcdef",
+      "value": "string",
+      "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+    }
+examples: ./.resources/Updates a single character-based attribute value.resources/examples
+order: 2000

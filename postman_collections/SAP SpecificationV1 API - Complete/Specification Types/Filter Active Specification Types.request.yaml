@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationTypes?$filter=statusCode eq 'RELEASED'&$top=20"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $filter: statusCode eq 'RELEASED'
+  $top: "20"
+order: 4000

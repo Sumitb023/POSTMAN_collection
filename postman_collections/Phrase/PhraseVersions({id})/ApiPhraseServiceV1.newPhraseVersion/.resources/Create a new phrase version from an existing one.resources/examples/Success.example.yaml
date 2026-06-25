@@ -1,0 +1,61 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/PhraseVersions({{id}})/ApiPhraseServiceV1.newPhraseVersion"
+  method: POST
+  headers:
+    Accept: application/json
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "displayId": "string",
+        "version": 9813,
+        "code": "string",
+        "groupName": "string",
+        "note": "string",
+        "createdAt": "2017-04-13T15:51:04.0000000Z",
+        "createdBy": "string",
+        "modifiedAt": "2017-04-13T15:51:04.0000000Z",
+        "modifiedBy": "string",
+        "text": "string",
+        "sourceLanguage": {
+          "code": "string",
+          "name": "string"
+        },
+        "sourceLanguage_code": "string",
+        "status": {
+          "code": "RELEASED",
+          "name": "string"
+        },
+        "status_code": "RELEASED",
+        "phrase": {
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "displayId": "string",
+          "versions": [
+            {
+              "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersions detected>"
+            },
+            {
+              "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersions detected>"
+            }
+          ],
+          "versions@count": 7921.423182589045
+        },
+        "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "texts": [
+          {
+            "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersionTexts detected>"
+          },
+          {
+            "value": "<Circular reference to #/components/schemas/ApiPhraseServiceV1.PhraseVersionTexts detected>"
+          }
+        ],
+        "texts@count": 908.1620456555139
+      }
+order: 1000

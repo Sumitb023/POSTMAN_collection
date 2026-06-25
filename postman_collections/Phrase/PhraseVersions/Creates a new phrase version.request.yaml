@@ -1,0 +1,35 @@
+$kind: http-request
+description: Creates a new phrase version and a new phrase.
+url: "{{baseUrl}}/PhraseVersions"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "sourceLanguage_code": "string",
+      "id": "01234567-89ab-cdef-0123-456789abcdef",
+      "displayId": "string",
+      "code": "string",
+      "groupName": "string",
+      "note": "string",
+      "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "texts": [
+        {
+          "locale": "string",
+          "text": "string",
+          "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+          "id": "01234567-89ab-cdef-0123-456789abcdef"
+        },
+        {
+          "locale": "string",
+          "text": "string",
+          "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+          "id": "01234567-89ab-cdef-0123-456789abcdef"
+        }
+      ]
+    }
+examples: ./.resources/Creates a new phrase version.resources/examples
+order: 2000

@@ -1,0 +1,13 @@
+$kind: http-request
+name: Retrieves a component type for an ingredient sum, identified by its ID.
+description: This operation returns detailed information of a component type for an ingredient sum, identified by its ID.
+url: "{{baseUrl}}/IngredientSums({{ID}})/componentType?$select=name,displayId"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: $select
+    value: name,displayId
+    description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+examples: ./.resources/Retrieves a component type for an ingredient sum, identified by.resources/examples
+order: 1000

@@ -1,0 +1,27 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/Calculations({{ID}})?$select=statusCode,ID"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $select
+      value: statusCode,ID
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "recipeID": "01234567-89ab-cdef-0123-456789abcdef",
+        "displayID": "string",
+        "name": "string",
+        "calculationTypeCode": "COSTS",
+        "statusCode": "01"
+      }
+order: 1000

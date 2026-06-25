@@ -1,0 +1,209 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/RecipeTypes?$top=50&$skip=593&$search=string&$filter=string&$count=true&$orderby=roleInCompositionGroup_ID,roleInCompositionGroupDisplayID desc&$select=defaultSpecificationType_ID,hasPrimaryOutput&$expand=defaultSpecificationType,*"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $top
+      value: "50"
+      description: Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)
+    - key: $skip
+      value: "593"
+      description: Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)
+    - key: $search
+      value: string
+      description: Search items by search phrases, see [Searching](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionsearch)
+    - key: $filter
+      value: string
+      description: Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)
+    - key: $count
+      value: "true"
+      description: Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)
+    - key: $orderby
+      value: roleInCompositionGroup_ID,roleInCompositionGroupDisplayID desc
+      description: Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)
+    - key: $select
+      value: defaultSpecificationType_ID,hasPrimaryOutput
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: defaultSpecificationType,*
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "@count": 6819.526794406174,
+        "value": [
+          {
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "recipeType": "string",
+            "name": "string",
+            "description": "string",
+            "statusCode": "01",
+            "statusDescription": "string",
+            "roleInCompositionGroupDisplayID": "string",
+            "isRecipeTypeUsed": false,
+            "hasPrimaryOutput": false,
+            "hasPlant": false,
+            "roleInCompositionGroup": {
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "displayId": "string",
+              "name": "string"
+            },
+            "roleInCompositionGroup_ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "texts": [
+              {
+                "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                "locale": "string",
+                "ID": "01234567-89ab-cdef-0123-456789abcdef",
+                "name": "string",
+                "description": "string"
+              },
+              {
+                "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                "locale": "string",
+                "ID": "01234567-89ab-cdef-0123-456789abcdef",
+                "name": "string",
+                "description": "string"
+              }
+            ],
+            "texts@count": 1002.2675532839264,
+            "defaultSpecificationType": {
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string",
+              "displayId": "string"
+            },
+            "defaultSpecificationType_ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "defaultBalancingSpecificationVersion": {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string",
+              "displayId": "string",
+              "version": "string"
+            },
+            "defaultBalancingSpecificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "defaultBalancingProductAssignment": {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "specificationVersion": {
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "name": "string",
+                "displayId": "string",
+                "version": "string"
+              },
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "product": {
+                "displayId": "string",
+                "description": "string",
+                "texts": [
+                  {
+                    "locale": "string",
+                    "displayId": "string",
+                    "description": "string"
+                  },
+                  {
+                    "locale": "string",
+                    "displayId": "string",
+                    "description": "string"
+                  }
+                ],
+                "texts@count": 537.333383841756
+              },
+              "product_displayId": "string"
+            },
+            "defaultBalancingProductAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "statusProfile": {
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "businessKey": "string"
+            },
+            "statusProfile_ID": "01234567-89ab-cdef-0123-456789abcdef"
+          },
+          {
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "recipeType": "string",
+            "name": "string",
+            "description": "string",
+            "statusCode": "01",
+            "statusDescription": "string",
+            "roleInCompositionGroupDisplayID": "string",
+            "isRecipeTypeUsed": false,
+            "hasPrimaryOutput": false,
+            "hasPlant": false,
+            "roleInCompositionGroup": {
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "displayId": "string",
+              "name": "string"
+            },
+            "roleInCompositionGroup_ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "texts": [
+              {
+                "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                "locale": "string",
+                "ID": "01234567-89ab-cdef-0123-456789abcdef",
+                "name": "string",
+                "description": "string"
+              },
+              {
+                "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                "locale": "string",
+                "ID": "01234567-89ab-cdef-0123-456789abcdef",
+                "name": "string",
+                "description": "string"
+              }
+            ],
+            "texts@count": 2784.027448917664,
+            "defaultSpecificationType": {
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string",
+              "displayId": "string"
+            },
+            "defaultSpecificationType_ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "defaultBalancingSpecificationVersion": {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string",
+              "displayId": "string",
+              "version": "string"
+            },
+            "defaultBalancingSpecificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "defaultBalancingProductAssignment": {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "specificationVersion": {
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "name": "string",
+                "displayId": "string",
+                "version": "string"
+              },
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "product": {
+                "displayId": "string",
+                "description": "string",
+                "texts": [
+                  {
+                    "locale": "string",
+                    "displayId": "string",
+                    "description": "string"
+                  },
+                  {
+                    "locale": "string",
+                    "displayId": "string",
+                    "description": "string"
+                  }
+                ],
+                "texts@count": 3965.2037378385717
+              },
+              "product_displayId": "string"
+            },
+            "defaultBalancingProductAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "statusProfile": {
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "businessKey": "string"
+            },
+            "statusProfile_ID": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        ]
+      }
+order: 1000

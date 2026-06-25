@@ -1,0 +1,15 @@
+$kind: http-request
+description: A specification can have several versions. With this API, you can retrieve one specification version by its ID.
+url: "{{baseUrl}}/SpecificationVersions({{id}})?$select=productCategoryNode_id,displayId&$expand=businessStatus,copiedFromVersion"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: $select
+    value: productCategoryNode_id,displayId
+    description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+  - key: $expand
+    value: businessStatus,copiedFromVersion
+    description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+examples: ./.resources/Returns a single specification version by its ID.resources/examples
+order: 6000

@@ -1,0 +1,141 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/Substancies({{ID}})?$select=ID,qualitativeStatementDisplayID&$expand=compositionItemQualitativeStatement,recipeAlternativeVersion"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $select
+      value: ID,qualitativeStatementDisplayID
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: compositionItemQualitativeStatement,recipeAlternativeVersion
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "calculationID": "01234567-89ab-cdef-0123-456789abcdef",
+        "compositionItemID": "01234567-89ab-cdef-0123-456789abcdef",
+        "compositioinItemDisplayID": "string",
+        "compositionItemName": "string",
+        "quantity": 5944.215681231117,
+        "quantityInPo": 3152.850336663219,
+        "qualitativeStatementDisplayID": "string",
+        "qualitativeStatementInPoDisplayID": "string",
+        "recipeID": "string",
+        "recipeAlternative": "001",
+        "recipeVersion": "000001",
+        "recipeAlternativeVersion": {
+          "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.RecipeAlternativeVersions detected>"
+        },
+        "recipeAlternativeVersion_ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "substanceUoM": {
+          "code": "str",
+          "shortDescription": "string",
+          "texts": [
+            {
+              "locale": "string",
+              "code": "str",
+              "shortDescription": "string"
+            },
+            {
+              "locale": "string",
+              "code": "str",
+              "shortDescription": "string"
+            }
+          ],
+          "texts@count": 9273.235915362146
+        },
+        "substanceUoM_code": "str",
+        "substanceUoMInPO": {
+          "code": "str",
+          "shortDescription": "string",
+          "texts": [
+            {
+              "locale": "string",
+              "code": "str",
+              "shortDescription": "string"
+            },
+            {
+              "locale": "string",
+              "code": "str",
+              "shortDescription": "string"
+            }
+          ],
+          "texts@count": 8557.561890623097
+        },
+        "substanceUoMInPO_code": "str",
+        "compositionItemQualitativeStatement": {
+          "ID": "01234567-89ab-cdef-0123-456789abcdef",
+          "displayId": "string",
+          "name": "string",
+          "texts": [
+            {
+              "locale": "string",
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string"
+            },
+            {
+              "locale": "string",
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string"
+            }
+          ],
+          "texts@count": 6122.933836428385
+        },
+        "compositionItemQualitativeStatement_ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "compositionItemQualitativeStatementInPO": {
+          "ID": "01234567-89ab-cdef-0123-456789abcdef",
+          "displayId": "string",
+          "name": "string",
+          "texts": [
+            {
+              "locale": "string",
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string"
+            },
+            {
+              "locale": "string",
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string"
+            }
+          ],
+          "texts@count": 8641.173260624426
+        },
+        "compositionItemQualitativeStatementInPO_ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "countryValidity": {
+          "ID": "01234567-89ab-cdef-0123-456789abcdef",
+          "countryAssignments": [
+            {
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "countryCode": "str",
+              "validity": {
+                "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.Validities detected>"
+              },
+              "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+            },
+            {
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "countryCode": "str",
+              "validity": {
+                "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.Validities detected>"
+              },
+              "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          ],
+          "countryAssignments@count": 3417.9949443582045,
+          "recipeAlternativeVersion": {
+            "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.RecipeAlternativeVersions detected>"
+          },
+          "recipeAlternativeVersion_ID": "01234567-89ab-cdef-0123-456789abcdef"
+        },
+        "countryValidity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+      }
+order: 1000

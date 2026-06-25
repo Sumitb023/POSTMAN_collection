@@ -1,0 +1,9 @@
+$kind: http-request
+name: Deletes a single inheritance relationship between specification versions
+description: A specification version can inherit properties from another specification version through an inheritance template. With this API, you can delete an inheritance relationship between two specification versions.
+url: "{{baseUrl}}/SpecificationVersionInheritanceSources({{id}})"
+method: DELETE
+headers:
+  Accept: application/json
+examples: ./.resources/Deletes a single inheritance relationship between specification.resources/examples
+order: 2000

@@ -1,0 +1,48 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/$batch"
+  method: POST
+  headers:
+    Content-Type: multipart/mixed;boundary=request-separator
+    Accept: application/json
+  body:
+    type: text
+    content: |-
+      --request-separator
+      Content-Type: application/http
+      Content-Transfer-Encoding: binary
+
+      GET CompositionItems HTTP/1.1
+      Accept: application/json
+
+
+      --request-separator--
+response:
+  statusCode: 400
+  statusText: Bad Request
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "error": {
+          "code": "string",
+          "message": "string",
+          "target": "string",
+          "details": [
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            },
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            }
+          ],
+          "innererror": {}
+        }
+      }
+order: 2000

@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersions({{specVersionId}})/ApiSpecificationServiceV1.copyToNewSpecification"
+method: POST
+headers:
+  Accept: "{{accept_header}}"
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "displayId": "SPEC-NEW-001",
+      "name": "New Specification Copy"
+    }
+order: 10000

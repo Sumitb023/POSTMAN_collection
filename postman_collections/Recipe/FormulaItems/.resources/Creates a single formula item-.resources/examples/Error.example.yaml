@@ -1,0 +1,81 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/FormulaItems"
+  method: POST
+  headers:
+    Content-Type: application/json
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "parentID": "01234567-89ab-cdef-0123-456789abcdef",
+        "quantity": "string",
+        "description": "string",
+        "itemIndex": 1,
+        "itemNumber": 1,
+        "relatedItemID": "01234567-89ab-cdef-0123-456789abcdef",
+        "itemSpecificationVersionID": "01234567-89ab-cdef-0123-456789abcdef",
+        "itemSpecificationDisplayID": "string",
+        "itemSpecificationVersion": "string",
+        "itemSpecificationName": "string",
+        "itemRecipeID": "string",
+        "itemRecipeVersion": "string",
+        "componentTypeDisplayID": "string",
+        "productDisplayID": "string",
+        "recipeID": "string",
+        "recipeAlternative": "001",
+        "recipeVersion": "000001",
+        "isCalculated": false,
+        "itemType_code": "st",
+        "componentType_ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "componentType_group_ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "formulaUoM_code": "str",
+        "recipeAlternativeVersion_ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "productAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "texts": [
+          {
+            "locale": "string",
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "description": "string"
+          },
+          {
+            "locale": "string",
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "description": "string"
+          }
+        ],
+        "recipeAlternativeItemID": "01234567-89ab-cdef-0123-456789abcdef",
+        "itemPosition": "string",
+        "note": "string"
+      }
+response:
+  statusCode: 400
+  statusText: Bad Request
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "error": {
+          "code": "string",
+          "message": "string",
+          "target": "string",
+          "details": [
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            },
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            }
+          ],
+          "innererror": {}
+        }
+      }
+order: 2000

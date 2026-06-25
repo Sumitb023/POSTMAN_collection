@@ -1,0 +1,16 @@
+$kind: http-request
+name: Updates the text for a formula item using its ID and locale.
+description: This operation updates a single text entry for a formula item using its ID and locale.
+url: "{{baseUrl}}/FormulaItemTexts(locale='{{locale}}',ID={{ID}})"
+method: PATCH
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "description": "string"
+    }
+examples: ./.resources/Updates the text for a formula item using its ID and locale-.resources/examples
+order: 2000

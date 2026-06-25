@@ -1,0 +1,38 @@
+$kind: collection
+description: Complete OData API collection for SAP Specification Management V1
+variables:
+  baseUrl: https://<your-host>/odata/v4/ApiSpecificationServiceV1
+  accept_header: application/json;odata.metadata=none
+  specVersionId: <spec-version-uuid>
+  thumbnailId: <thumbnail-uuid>
+  productAssignmentId: <product-assignment-uuid>
+  propertyId: <property-uuid>
+  instanceAssignmentPosition: "0"
+  attributeRowPosition: "0"
+  attributeFieldId: <attribute-field-uuid>
+  compositionItemPosition: "0"
+  compositionFieldId: <composition-field-uuid>
+  inheritanceSourceId: <inheritance-source-uuid>
+  specificationTypeId: <specification-type-uuid>
+  productCategoryNodeId: <product-category-node-uuid>
+  allowedProductCategoryId: <allowed-product-category-uuid>
+  alternativeUomId: <alternative-uom-uuid>
+  plantValidityId: <plant-validity-uuid>
+  countryCode: DE
+  plantId: <plant-uuid>
+auth:
+  - id: 641265b3-06b6-425f-a10c-56e246215292
+    type: oauth2
+    name: oauth2 auth
+    credentials:
+      accessTokenUrl: "{{IPD-tokenUrl}}"
+      tokenName: IPD-Token
+      tokenType: bearer
+      accessToken: "{{vault:IPD_Token_VAL}}"
+      tokenRequestParams: []
+      refreshTokenUrl: "{{IPD-tokenUrl}}"
+      clientSecret: "{{IPD-clientsecret}}"
+      clientId: "{{IPD-clientid}}"
+      scope: ""
+      grant_type: client_credentials
+      addTokenTo: header

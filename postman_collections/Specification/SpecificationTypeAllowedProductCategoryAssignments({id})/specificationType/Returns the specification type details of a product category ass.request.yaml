@@ -1,0 +1,16 @@
+$kind: http-request
+name: Returns the specification type details of a product category assignment allowed for the specification type
+description: Returns the specification type details of a product category assignment allowed for the specification type.
+url: "{{baseUrl}}/SpecificationTypeAllowedProductCategoryAssignments({{id}})/specificationType?$select=isAutomaticNumberingActivated,isReasonForNewVersionMandatory&$expand=businessStatusProfile,allowedProductCategoryAssignments"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: $select
+    value: isAutomaticNumberingActivated,isReasonForNewVersionMandatory
+    description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+  - key: $expand
+    value: businessStatusProfile,allowedProductCategoryAssignments
+    description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+examples: ./.resources/Returns the specification type details of a product category ass.resources/examples
+order: 1000

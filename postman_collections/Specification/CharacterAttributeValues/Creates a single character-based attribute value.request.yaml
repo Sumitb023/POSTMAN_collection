@@ -1,0 +1,22 @@
+$kind: http-request
+description: Character-based value is one attribute field type. For providing the value of a character-based field of an attribute property of a specification version, a matching property instance assignment is required. Furthermore, an attribute property row has to be prepared, containing the corresponding character-based field. With this data in place, you can use this API to create a new character-based attribute value.
+url: "{{baseUrl}}/CharacterAttributeValues"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "instanceAssignmentPosition": 0,
+      "attributeRowPosition": 0,
+      "attributeField_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "id": "01234567-89ab-cdef-0123-456789abcdef",
+      "value": "string",
+      "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+    }
+examples: ./.resources/Creates a single character-based attribute value.resources/examples
+order: 2000

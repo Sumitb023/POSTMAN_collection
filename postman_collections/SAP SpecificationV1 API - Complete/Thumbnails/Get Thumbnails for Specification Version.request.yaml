@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersionThumbnails?$filter=id eq {{thumbnailId}}"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $filter: id eq {{thumbnailId}}
+order: 3000

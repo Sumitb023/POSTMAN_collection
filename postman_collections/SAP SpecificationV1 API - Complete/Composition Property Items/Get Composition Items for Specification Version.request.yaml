@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/PropertyCompositionItems?$filter=specificationVersion_id eq {{specVersionId}}&$expand=compositionItem($expand=texts,defaultUom),unitOfMeasure,role($expand=texts),qualitativeStatement($expand=texts),valueQualifier($expand=texts)"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  - key: $filter
+    value: specificationVersion_id eq {{specVersionId}}
+  - key: $top
+    value: "50"
+    disabled: true
+  - key: $expand
+    value: compositionItem($expand=texts,defaultUom),unitOfMeasure,role($expand=texts),qualitativeStatement($expand=texts),valueQualifier($expand=texts)
+order: 3000

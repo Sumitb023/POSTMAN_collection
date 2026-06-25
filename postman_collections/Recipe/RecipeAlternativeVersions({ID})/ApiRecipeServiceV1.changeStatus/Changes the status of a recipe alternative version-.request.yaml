@@ -1,0 +1,16 @@
+$kind: http-request
+name: Changes the status of a recipe alternative version.
+description: This action changes the status of a recipe alternative version.
+url: "{{baseUrl}}/RecipeAlternativeVersions({{ID}})/ApiRecipeServiceV1.changeStatus"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "recipeStatusDisplayID": "string"
+    }
+examples: ./.resources/Changes the status of a recipe alternative version-.resources/examples
+order: 1000

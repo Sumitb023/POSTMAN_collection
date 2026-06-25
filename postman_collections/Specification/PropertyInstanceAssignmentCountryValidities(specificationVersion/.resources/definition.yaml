@@ -1,0 +1,3 @@
+$kind: collection
+name: PropertyInstanceAssignmentCountryValidities(specificationVersion_id={specificationVersion_id},property_id={property_id},instanceAssignmentPosition={instanceAssignmentPosition},country_code='{country_code}')
+order: 37000

@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/PropertyInstances(specificationVersion_id={{specVersionId}},property_id={{propertyId}},instanceAssignmentPosition={{instanceAssignmentPosition}})?$expand=propertyCompositionItems($expand=compositionItem($expand=texts,defaultUom),unitOfMeasure,role($expand=texts),qualitativeStatement($expand=texts),valueQualifier($expand=texts),currentReleasedSpecificationVersions($expand=businessStatus),fixedSpecificationVersion($expand=businessStatus))"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $expand: propertyCompositionItems($expand=compositionItem($expand=texts,defaultUom),unitOfMeasure,role($expand=texts),qualitativeStatement($expand=texts),valueQualifier($expand=texts),currentReleasedSpecificationVersions($expand=businessStatus),fixedSpecificationVersion($expand=businessStatus))
+order: 5000

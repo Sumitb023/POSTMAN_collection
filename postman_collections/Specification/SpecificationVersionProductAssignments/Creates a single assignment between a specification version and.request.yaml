@@ -1,0 +1,18 @@
+$kind: http-request
+name: Creates a single assignment between a specification version and a product
+description: A specification version can be assigned to one or more products. With this API, you can create a new assignment between a product and a specification version. The specification ID, product ID are mandatory parameters.
+url: "{{baseUrl}}/SpecificationVersionProductAssignments"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "product_displayId": "string",
+      "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "id": "01234567-89ab-cdef-0123-456789abcdef"
+    }
+examples: ./.resources/Creates a single assignment between a specification version and.resources/examples
+order: 2000

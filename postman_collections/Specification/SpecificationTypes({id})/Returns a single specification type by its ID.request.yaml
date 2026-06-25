@@ -1,0 +1,15 @@
+$kind: http-request
+description: Returns a single specification type by its ID. A specification type determines the properties of a specification. Additional texts, as well as information about status and assigned property trees, can be obtained by expanding corresponding sub-entities.
+url: "{{baseUrl}}/SpecificationTypes({{id}})?$select=isAutomaticNumberingActivated,isReasonForNewVersionMandatory&$expand=businessStatusProfile,texts"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: $select
+    value: isAutomaticNumberingActivated,isReasonForNewVersionMandatory
+    description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+  - key: $expand
+    value: businessStatusProfile,texts
+    description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+examples: ./.resources/Returns a single specification type by its ID.resources/examples
+order: 1000

@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersions({{specVersionId}})/ApiSpecificationServiceV1.changeBusinessStatus"
+method: POST
+headers:
+  Accept: "{{accept_header}}"
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "newBusinessStatusId": "<business-status-uuid>"
+    }
+order: 11000

@@ -1,0 +1,15 @@
+$kind: http-request
+description: Returns a phrase text item based on its phrase ID. Phrases are standard texts used in Specification Management. A phrase can have several versions, and can group the same text in several languages. A phrase text item is an object where you can specify translations of a phrase. Each text item is used for a translation.
+url: "{{baseUrl}}/PhraseVersionTexts({{ID_texts}})?$select=locale,ID_texts&$expand=language,*"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: $select
+    value: locale,ID_texts
+    description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+  - key: $expand
+    value: language,*
+    description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+examples: ./.resources/Returns a text item by phrase ID.resources/examples
+order: 2000

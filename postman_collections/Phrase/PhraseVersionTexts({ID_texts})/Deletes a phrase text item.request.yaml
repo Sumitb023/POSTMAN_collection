@@ -1,0 +1,8 @@
+$kind: http-request
+description: Deletes a phrase text item of a phrase version.
+url: "{{baseUrl}}/PhraseVersionTexts({{ID_texts}})"
+method: DELETE
+headers:
+  Accept: application/json
+examples: ./.resources/Deletes a phrase text item.resources/examples
+order: 4000

@@ -1,0 +1,143 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/RecipeAlternativeVersions({{ID}})/formulaItems?$top=50&$skip=1187&$search=string&$filter=string&$count=true&$orderby=recipeAlternative,recipeAlternativeItemID&$select=quantity,recipeID&$expand=formulaCalculations,recipeAlternativeVersion"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $top
+      value: "50"
+      description: Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)
+    - key: $skip
+      value: "1187"
+      description: Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)
+    - key: $search
+      value: string
+      description: Search items by search phrases, see [Searching](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionsearch)
+    - key: $filter
+      value: string
+      description: Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)
+    - key: $count
+      value: "true"
+      description: Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)
+    - key: $orderby
+      value: recipeAlternative,recipeAlternativeItemID
+      description: Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)
+    - key: $select
+      value: quantity,recipeID
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: formulaCalculations,recipeAlternativeVersion
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "@count": 6381.563588265073,
+        "value": [
+          {
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "recipeID": "string",
+            "recipeAlternative": "001",
+            "recipeVersion": "000001",
+            "quantity": 9339.627057,
+            "recipeAlternativeVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.RecipeAlternativeVersions detected>"
+            },
+            "recipeAlternativeVersion_ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "formulaCalculations": [
+              {
+                "ID": "01234567-89ab-cdef-0123-456789abcdef",
+                "quantity": 3494.3239879999996,
+                "uom": "str",
+                "recipeID": "01234567-89ab-cdef-0123-456789abcdef",
+                "recipeDisplayID": "string",
+                "recipeVersion": "000001",
+                "recipeAlternative": "001",
+                "formulaCalculationConfigID": "01234567-89ab-cdef-0123-456789abcdef",
+                "formulaCalculationConfigDisplayID": "string",
+                "formulaCalculationConfigName": "string",
+                "formulaCalculationConfigType": "AttributeBased",
+                "formula": {
+                  "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.FormulaItems detected>"
+                },
+                "formula_ID": "01234567-89ab-cdef-0123-456789abcdef"
+              },
+              {
+                "ID": "01234567-89ab-cdef-0123-456789abcdef",
+                "quantity": 8685.684134,
+                "uom": "str",
+                "recipeID": "01234567-89ab-cdef-0123-456789abcdef",
+                "recipeDisplayID": "string",
+                "recipeVersion": "000001",
+                "recipeAlternative": "001",
+                "formulaCalculationConfigID": "01234567-89ab-cdef-0123-456789abcdef",
+                "formulaCalculationConfigDisplayID": "string",
+                "formulaCalculationConfigName": "string",
+                "formulaCalculationConfigType": "MassPerOutput",
+                "formula": {
+                  "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.FormulaItems detected>"
+                },
+                "formula_ID": "01234567-89ab-cdef-0123-456789abcdef"
+              }
+            ],
+            "formulaCalculations@count": 7613.08579859563,
+            "recipeAlternativeItemID": "01234567-89ab-cdef-0123-456789abcdef"
+          },
+          {
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "recipeID": "string",
+            "recipeAlternative": "001",
+            "recipeVersion": "000001",
+            "quantity": 9790.89891,
+            "recipeAlternativeVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.RecipeAlternativeVersions detected>"
+            },
+            "recipeAlternativeVersion_ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "formulaCalculations": [
+              {
+                "ID": "01234567-89ab-cdef-0123-456789abcdef",
+                "quantity": 820.490476,
+                "uom": "str",
+                "recipeID": "01234567-89ab-cdef-0123-456789abcdef",
+                "recipeDisplayID": "string",
+                "recipeVersion": "000001",
+                "recipeAlternative": "001",
+                "formulaCalculationConfigID": "01234567-89ab-cdef-0123-456789abcdef",
+                "formulaCalculationConfigDisplayID": "string",
+                "formulaCalculationConfigName": "string",
+                "formulaCalculationConfigType": "MassPerOutput",
+                "formula": {
+                  "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.FormulaItems detected>"
+                },
+                "formula_ID": "01234567-89ab-cdef-0123-456789abcdef"
+              },
+              {
+                "ID": "01234567-89ab-cdef-0123-456789abcdef",
+                "quantity": 363.798887,
+                "uom": "str",
+                "recipeID": "01234567-89ab-cdef-0123-456789abcdef",
+                "recipeDisplayID": "string",
+                "recipeVersion": "000001",
+                "recipeAlternative": "001",
+                "formulaCalculationConfigID": "01234567-89ab-cdef-0123-456789abcdef",
+                "formulaCalculationConfigDisplayID": "string",
+                "formulaCalculationConfigName": "string",
+                "formulaCalculationConfigType": "AttributeBased",
+                "formula": {
+                  "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.FormulaItems detected>"
+                },
+                "formula_ID": "01234567-89ab-cdef-0123-456789abcdef"
+              }
+            ],
+            "formulaCalculations@count": 5970.524122313626,
+            "recipeAlternativeItemID": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        ]
+      }
+order: 1000

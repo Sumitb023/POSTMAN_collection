@@ -1,0 +1,61 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/RecipeAlternativeVersions({{ID}})/countryValidities"
+  method: POST
+  headers:
+    Content-Type: application/json
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "countryAssignments": [
+          {
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "countryCode": "str",
+            "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+          },
+          {
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "countryCode": "str",
+            "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        ],
+        "recipeAlternativeVersion_ID": "01234567-89ab-cdef-0123-456789abcdef"
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "countryAssignments": [
+          {
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "countryCode": "str",
+            "validity": {
+              "value": "<Circular reference to #/components/schemas/ApiRecipeServiceV1.Validities detected>"
+            },
+            "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+          },
+          {
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "countryCode": "str",
+            "validity": {
+              "value": "<Circular reference to #/components/schemas/ApiRecipeServiceV1.Validities detected>"
+            },
+            "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        ],
+        "countryAssignments@count": 4396.392670810599,
+        "recipeAlternativeVersion": {
+          "value": "<Circular reference to #/components/schemas/ApiRecipeServiceV1.RecipeAlternativeVersions detected>"
+        },
+        "recipeAlternativeVersion_ID": "01234567-89ab-cdef-0123-456789abcdef"
+      }
+order: 1000

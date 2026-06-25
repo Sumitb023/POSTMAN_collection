@@ -1,0 +1,104 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/RecipeTypes({{ID}})?$select=defaultSpecificationType_ID,hasPrimaryOutput&$expand=defaultSpecificationType,*"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $select
+      value: defaultSpecificationType_ID,hasPrimaryOutput
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: defaultSpecificationType,*
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "recipeType": "string",
+        "name": "string",
+        "description": "string",
+        "statusCode": "01",
+        "statusDescription": "string",
+        "roleInCompositionGroupDisplayID": "string",
+        "isRecipeTypeUsed": false,
+        "hasPrimaryOutput": false,
+        "hasPlant": false,
+        "roleInCompositionGroup": {
+          "ID": "01234567-89ab-cdef-0123-456789abcdef",
+          "displayId": "string",
+          "name": "string"
+        },
+        "roleInCompositionGroup_ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "texts": [
+          {
+            "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+            "locale": "string",
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "name": "string",
+            "description": "string"
+          },
+          {
+            "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+            "locale": "string",
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "name": "string",
+            "description": "string"
+          }
+        ],
+        "texts@count": 5603.539209644183,
+        "defaultSpecificationType": {
+          "ID": "01234567-89ab-cdef-0123-456789abcdef",
+          "name": "string",
+          "displayId": "string"
+        },
+        "defaultSpecificationType_ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "defaultBalancingSpecificationVersion": {
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "name": "string",
+          "displayId": "string",
+          "version": "string"
+        },
+        "defaultBalancingSpecificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "defaultBalancingProductAssignment": {
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "specificationVersion": {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "name": "string",
+            "displayId": "string",
+            "version": "string"
+          },
+          "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "product": {
+            "displayId": "string",
+            "description": "string",
+            "texts": [
+              {
+                "locale": "string",
+                "displayId": "string",
+                "description": "string"
+              },
+              {
+                "locale": "string",
+                "displayId": "string",
+                "description": "string"
+              }
+            ],
+            "texts@count": 4909.131532109775
+          },
+          "product_displayId": "string"
+        },
+        "defaultBalancingProductAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "statusProfile": {
+          "ID": "01234567-89ab-cdef-0123-456789abcdef",
+          "businessKey": "string"
+        },
+        "statusProfile_ID": "01234567-89ab-cdef-0123-456789abcdef"
+      }
+order: 1000

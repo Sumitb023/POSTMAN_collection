@@ -1,0 +1,8 @@
+$kind: http-request
+description: By calling this action, you can read the original image of a specification version thumbnail.
+url: "{{baseUrl}}/SpecificationVersionThumbnails({{id}})/ApiSpecificationServiceV1.getOriginalImage"
+method: GET
+headers:
+  Accept: application/json
+examples: ./.resources/Read the original image of a specification version thumbnail.resources/examples
+order: 1000

@@ -1,0 +1,3 @@
+$kind: collection
+name: CompositionPhraseValues(specificationVersion_id={specificationVersion_id},property_id={property_id},instanceAssignmentPosition={instanceAssignmentPosition},attributeRowPosition={attributeRowPosition},compositionField_id={compositionField_id})
+order: 19000

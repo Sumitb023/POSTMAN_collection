@@ -1,0 +1,22 @@
+$kind: http-request
+description: Phrases can be used to fill character-based attribute fields. For providing the value of a phrase field of an attribute property of a specification version, a matching property instance assignment is required. Furthermore, an attribute property row has to be prepared, containing the corresponding phrase field. With this data in place, you can use this API to create a phrase value for a character-based attribute field.
+url: "{{baseUrl}}/PhraseValues"
+method: POST
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "instanceAssignmentPosition": 0,
+      "attributeRowPosition": 0,
+      "attributeField_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "id": "01234567-89ab-cdef-0123-456789abcdef",
+      "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef"
+    }
+examples: ./.resources/Creates a single phrase value.resources/examples
+order: 2000

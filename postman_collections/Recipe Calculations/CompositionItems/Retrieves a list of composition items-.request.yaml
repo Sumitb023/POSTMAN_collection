@@ -1,0 +1,34 @@
+$kind: http-request
+name: Retrieves a list of composition items.
+description: This operation returns detailed information for a list of composition items.
+url: "{{baseUrl}}/CompositionItems?$top=50&$skip=1187&$search=string&$filter=string&$count=true&$orderby=percentage,componentType_ID&$select=ID,recipeVersion&$expand=*,recipeAlternativeVersion"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: $top
+    value: "50"
+    description: Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)
+  - key: $skip
+    value: "1187"
+    description: Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)
+  - key: $search
+    value: string
+    description: Search items by search phrases, see [Searching](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionsearch)
+  - key: $filter
+    value: string
+    description: Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)
+  - key: $count
+    value: "true"
+    description: Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)
+  - key: $orderby
+    value: percentage,componentType_ID
+    description: Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)
+  - key: $select
+    value: ID,recipeVersion
+    description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+  - key: $expand
+    value: "*,recipeAlternativeVersion"
+    description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+examples: ./.resources/Retrieves a list of composition items-.resources/examples
+order: 1000

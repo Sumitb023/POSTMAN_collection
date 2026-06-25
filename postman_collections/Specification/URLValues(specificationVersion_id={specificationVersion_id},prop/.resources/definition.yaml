@@ -1,0 +1,3 @@
+$kind: collection
+name: URLValues(specificationVersion_id={specificationVersion_id},property_id={property_id},instanceAssignmentPosition={instanceAssignmentPosition},attributeRowPosition={attributeRowPosition},attributeField_id={attributeField_id})
+order: 55000

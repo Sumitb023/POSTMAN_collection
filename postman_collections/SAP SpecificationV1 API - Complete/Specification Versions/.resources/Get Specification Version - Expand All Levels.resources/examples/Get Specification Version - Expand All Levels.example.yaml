@@ -1,0 +1,986 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/SpecificationVersions({{specVersionId}})?$expand=thumbnail,copiedFromVersion,baseUnitOfMeasure($expand=dimension),alternativeUnitsOfMeasure($expand=targetUnitOfMeasure($expand=dimension)),businessStatus,specificationType($expand=businessStatusProfile,texts,allowedProductCategoryAssignments($expand=specificationType,productCategoryNode($expand=texts))),productCategoryNode($expand=texts),propertyInstanceAssignments($expand=propertyInstance($expand=attributePropertyRows($expand=keyFigureValues($expand=attributeField,unitOfMeasure($expand=dimension),currency),characterAttributeValues($expand=attributeField),booleanValues($expand=attributeField),UtcDateTimeValues($expand=attributeField),urlValues($expand=attributeField),phraseValues($expand=attributeField),countryValues($expand=attributeField,country),unitOfMeasureValues($expand=attributeField,unitOfMeasure($expand=dimension))),propertyCompositionItems($expand=compositionItem($expand=texts,defaultUom($expand=dimension)),unitOfMeasure($expand=dimension),role($expand=texts),qualitativeStatement($expand=texts),valueQualifier($expand=texts),compositionItemEnhancementRow($expand=compositionKeyFigureValues($expand=compositionField,unitOfMeasure($expand=dimension),currency),compositionCharacterValues($expand=compositionField),compositionBooleanValues($expand=compositionField),compositionUtcDateTimeValues($expand=compositionField),compositionUrlValues($expand=compositionField),compositionPhraseValues($expand=compositionField),compositionCountryValues($expand=compositionField,country),compositionUnitOfMeasureValues($expand=compositionField,unitOfMeasure($expand=dimension))),currentReleasedSpecificationVersions($expand=businessStatus),fixedSpecificationVersion($expand=businessStatus)),informationPropertyContent),plantValidities,countryValidities($expand=country)),productAssignments($expand=product($expand=texts)),plmProductVersionAssignments($expand=plmProductVersion),defaultPlmProductVersionAssignment($expand=plmProductVersion),inheritanceSources($expand=sourceSpecificationVersion,inheritanceTemplate)&="
+  method: GET
+  headers:
+    Accept: "{{accept_header}}"
+  queryParams:
+    $expand: thumbnail,copiedFromVersion,baseUnitOfMeasure($expand=dimension),alternativeUnitsOfMeasure($expand=targetUnitOfMeasure($expand=dimension)),businessStatus,specificationType($expand=businessStatusProfile,texts,allowedProductCategoryAssignments($expand=specificationType,productCategoryNode($expand=texts))),productCategoryNode($expand=texts),propertyInstanceAssignments($expand=propertyInstance($expand=attributePropertyRows($expand=keyFigureValues($expand=attributeField,unitOfMeasure($expand=dimension),currency),characterAttributeValues($expand=attributeField),booleanValues($expand=attributeField),UtcDateTimeValues($expand=attributeField),urlValues($expand=attributeField),phraseValues($expand=attributeField),countryValues($expand=attributeField,country),unitOfMeasureValues($expand=attributeField,unitOfMeasure($expand=dimension))),propertyCompositionItems($expand=compositionItem($expand=texts,defaultUom($expand=dimension)),unitOfMeasure($expand=dimension),role($expand=texts),qualitativeStatement($expand=texts),valueQualifier($expand=texts),compositionItemEnhancementRow($expand=compositionKeyFigureValues($expand=compositionField,unitOfMeasure($expand=dimension),currency),compositionCharacterValues($expand=compositionField),compositionBooleanValues($expand=compositionField),compositionUtcDateTimeValues($expand=compositionField),compositionUrlValues($expand=compositionField),compositionPhraseValues($expand=compositionField),compositionCountryValues($expand=compositionField,country),compositionUnitOfMeasureValues($expand=compositionField,unitOfMeasure($expand=dimension))),currentReleasedSpecificationVersions($expand=businessStatus),fixedSpecificationVersion($expand=businessStatus)),informationPropertyContent),plantValidities,countryValidities($expand=country)),productAssignments($expand=product($expand=texts)),plmProductVersionAssignments($expand=plmProductVersion),defaultPlmProductVersionAssignment($expand=plmProductVersion),inheritanceSources($expand=sourceSpecificationVersion,inheritanceTemplate)
+    "": ""
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    cache-control: no-cache, no-store, max-age=0, must-revalidate
+    content-type: application/json;odata.metadata=none
+    date: Wed, 17 Jun 2026 07:22:25 GMT
+    expires: "0"
+    odata-version: "4.01"
+    pragma: no-cache
+    x-content-type-options: nosniff
+    x-correlationid: 35b3a7b2-1fae-4679-79b5-2cfe1c4d2689
+    x-frame-options: DENY
+    x-vcap-request-id: 35b3a7b2-1fae-4679-79b5-2cfe1c4d2689
+    x-xss-protection: "0"
+    transfer-encoding: chunked
+    strict-transport-security: max-age=31536000; includeSubDomains; preload;
+  body:
+    type: text
+    content: |-
+      {
+          "id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+          "displayId": "REPORT TESTING",
+          "version": "000001",
+          "specification_id": "f1d51ba3-369a-42fc-9cda-1116d25efbc3",
+          "name": "Report Testing",
+          "copiedFromVersion_id": null,
+          "createdAt": "2026-06-05T12:03:39.036187900Z",
+          "createdBy": "benedicte.agbeme-attila@Gramont.ch",
+          "modifiedAt": "2026-06-16T12:00:54.391251600Z",
+          "modifiedBy": "sumit.bongulwar@gramont.ch",
+          "dataLoadedFromS4SpecificationDisplayId": null,
+          "reasonForNewVersion": null,
+          "baseUnitOfMeasure_code": null,
+          "businessStatus_id": "613041bf-8e32-4abc-9fb5-96577740e0d7",
+          "specificationType_id": "b6eb26ee-02b1-4ecc-8370-89d26eff6954",
+          "productCategoryNode_id": null,
+          "defaultPlmProductVersionAssignment_id": null,
+          "thumbnail": null,
+          "copiedFromVersion": null,
+          "baseUnitOfMeasure": null,
+          "alternativeUnitsOfMeasure": [],
+          "businessStatus": {
+              "id": "613041bf-8e32-4abc-9fb5-96577740e0d7",
+              "displayId": "INIT",
+              "description": "Initial",
+              "statusType": "INIT"
+          },
+          "specificationType": {
+              "id": "b6eb26ee-02b1-4ecc-8370-89d26eff6954",
+              "displayId": "ST_SEMI_FINISHED",
+              "name": "Semi Finished",
+              "statusCode": "RELEASED",
+              "isProductMasterLinkEnabled": true,
+              "isLockedForUsers": false,
+              "isHeaderLockedForUsers": false,
+              "isProductCategoryAssignmentMandatory": false,
+              "isReasonForNewVersionEnabled": false,
+              "isReasonForNewVersionMandatory": false,
+              "isAlternativeUnitsEnabled": false,
+              "isAutomaticNumberingActivated": false,
+              "businessStatusProfile_displayId": "Standard Status",
+              "businessStatusProfile_objectTypeCode": "SPEC",
+              "businessStatusProfile": {
+                  "displayId": "Standard Status",
+                  "objectTypeCode": "SPEC",
+                  "description": "Standard Status"
+              },
+              "texts": [
+                  {
+                      "ID_texts": "35433d64-2e74-4618-b636-5e7ed35073cd",
+                      "locale": "en",
+                      "id": "b6eb26ee-02b1-4ecc-8370-89d26eff6954",
+                      "name": "Semi Finished"
+                  },
+                  {
+                      "ID_texts": "ba0247d6-1b5b-4e15-8160-eded12d1e934",
+                      "locale": "de",
+                      "id": "b6eb26ee-02b1-4ecc-8370-89d26eff6954",
+                      "name": "Halbfertig"
+                  }
+              ],
+              "allowedProductCategoryAssignments": []
+          },
+          "productCategoryNode": null,
+          "propertyInstanceAssignments": [
+              {
+                  "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                  "property_id": "1e6b3fd5-1eae-4473-a593-ece1d0983d46",
+                  "instanceAssignmentPosition": 0,
+                  "id": "595c962b-06e0-453d-958e-5f83dba94c7d",
+                  "propertyInstance_id": "1656c01e-e769-472e-a8ce-8db1504de029",
+                  "isNotApplicable": false,
+                  "isNoDataAvailable": false,
+                  "propertyInstance": {
+                      "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                      "property_id": "1e6b3fd5-1eae-4473-a593-ece1d0983d46",
+                      "instanceAssignmentPosition": 0,
+                      "id": "1656c01e-e769-472e-a8ce-8db1504de029",
+                      "isNotApplicable": false,
+                      "isNoDataAvailable": false,
+                      "attributePropertyRows": [
+                          {
+                              "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                              "property_id": "1e6b3fd5-1eae-4473-a593-ece1d0983d46",
+                              "instanceAssignmentPosition": 0,
+                              "attributeRowPosition": 0,
+                              "id": "7b483b36-231b-42e7-8a6e-16db591e1729",
+                              "propertyInstance_id": "1656c01e-e769-472e-a8ce-8db1504de029",
+                              "keyFigureValues": [],
+                              "characterAttributeValues": [
+                                  {
+                                      "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                                      "property_id": "1e6b3fd5-1eae-4473-a593-ece1d0983d46",
+                                      "instanceAssignmentPosition": 0,
+                                      "attributeRowPosition": 0,
+                                      "attributeField_id": "809cd7e3-5395-4993-b06a-f8208abfd52e",
+                                      "id": "fcb74959-8777-4f10-839c-04696441eca9",
+                                      "value": "Product Description Value",
+                                      "attributePropertyRow_id": "7b483b36-231b-42e7-8a6e-16db591e1729",
+                                      "attributeField": {
+                                          "id": "809cd7e3-5395-4993-b06a-f8208abfd52e",
+                                          "name": "Product Description",
+                                          "displayId": "PRODUCT DESCRIPTION_PRODUCT DESCRIPTION",
+                                          "sequence": 1
+                                      }
+                                  },
+                                  {
+                                      "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                                      "property_id": "1e6b3fd5-1eae-4473-a593-ece1d0983d46",
+                                      "instanceAssignmentPosition": 0,
+                                      "attributeRowPosition": 0,
+                                      "attributeField_id": "2eff4f77-578c-43a1-89ba-69e1965ac37c",
+                                      "id": "e8486c85-77c6-4e57-ad06-d2026666f567",
+                                      "value": "Purpose Value",
+                                      "attributePropertyRow_id": "7b483b36-231b-42e7-8a6e-16db591e1729",
+                                      "attributeField": {
+                                          "id": "2eff4f77-578c-43a1-89ba-69e1965ac37c",
+                                          "name": "Purpose",
+                                          "displayId": "PRODUCT DESCRIPTION_VERWENDUNGSZWECK",
+                                          "sequence": 2
+                                      }
+                                  },
+                                  {
+                                      "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                                      "property_id": "1e6b3fd5-1eae-4473-a593-ece1d0983d46",
+                                      "instanceAssignmentPosition": 0,
+                                      "attributeRowPosition": 0,
+                                      "attributeField_id": "31b98a53-d549-42b6-ae38-6220435ae1e4",
+                                      "id": "f814888d-0eb1-4e07-ae45-0b8996c39cc3",
+                                      "value": "Material Number Value",
+                                      "attributePropertyRow_id": "7b483b36-231b-42e7-8a6e-16db591e1729",
+                                      "attributeField": {
+                                          "id": "31b98a53-d549-42b6-ae38-6220435ae1e4",
+                                          "name": "Material Number",
+                                          "displayId": "PRODUCT DESCRIPTION_MATERIALNUMMER",
+                                          "sequence": 3
+                                      }
+                                  }
+                              ],
+                              "booleanValues": [],
+                              "UtcDateTimeValues": [],
+                              "urlValues": [],
+                              "phraseValues": [
+                                  {
+                                      "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                                      "property_id": "1e6b3fd5-1eae-4473-a593-ece1d0983d46",
+                                      "instanceAssignmentPosition": 0,
+                                      "attributeRowPosition": 0,
+                                      "attributeField_id": "331d9d0e-bf46-467f-bb1b-7b81be50780b",
+                                      "id": "80a985cb-41ca-41f7-b7f2-2761f8e970c5",
+                                      "phrase_id": "2cdcae64-e7e8-413c-8030-23cdfe145615",
+                                      "attributePropertyRow_id": "7b483b36-231b-42e7-8a6e-16db591e1729",
+                                      "attributeField": {
+                                          "id": "331d9d0e-bf46-467f-bb1b-7b81be50780b",
+                                          "name": "Country Of Origin",
+                                          "displayId": "PRODUCT DESCRIPTION_COUNTRY OF ORIGIN",
+                                          "sequence": 4
+                                      }
+                                  }
+                              ],
+                              "countryValues": [],
+                              "unitOfMeasureValues": []
+                          }
+                      ],
+                      "propertyCompositionItems": [],
+                      "informationPropertyContent": null
+                  },
+                  "plantValidities": [],
+                  "countryValidities": []
+              },
+              {
+                  "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                  "property_id": "435a4adb-5753-4134-ba9c-42c5187d7239",
+                  "instanceAssignmentPosition": 0,
+                  "id": "31091443-695f-428e-9044-97d352848a25",
+                  "propertyInstance_id": "0bcc49c0-23f9-4e1e-abda-df194ed4ab7f",
+                  "isNotApplicable": false,
+                  "isNoDataAvailable": false,
+                  "propertyInstance": {
+                      "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                      "property_id": "435a4adb-5753-4134-ba9c-42c5187d7239",
+                      "instanceAssignmentPosition": 0,
+                      "id": "0bcc49c0-23f9-4e1e-abda-df194ed4ab7f",
+                      "isNotApplicable": false,
+                      "isNoDataAvailable": false,
+                      "attributePropertyRows": [],
+                      "propertyCompositionItems": [
+                          {
+                              "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                              "property_id": "435a4adb-5753-4134-ba9c-42c5187d7239",
+                              "instanceAssignmentPosition": 0,
+                              "compositionItemPosition": 2,
+                              "id": "4f2ea1cc-0689-4fdf-9af9-20d40a54d4ba",
+                              "specification_id": null,
+                              "compositionItem_id": "08ea464e-e14e-42f6-99a2-d97bf1e1cecb",
+                              "minimumValue": null,
+                              "minimumScale": null,
+                              "isMinimumBoundaryExclusive": false,
+                              "targetValue": null,
+                              "targetScale": null,
+                              "value": null,
+                              "scale": null,
+                              "maximumValue": null,
+                              "maximumScale": null,
+                              "isMaximumBoundaryExclusive": false,
+                              "unitOfMeasure_code": "G",
+                              "role_id": null,
+                              "qualitativeStatement_id": null,
+                              "valueQualifier_id": null,
+                              "propertyInstance_id": "0bcc49c0-23f9-4e1e-abda-df194ed4ab7f",
+                              "valueAsExpression": null,
+                              "comment": null,
+                              "parent_id": null,
+                              "compositionItem": {
+                                  "id": "08ea464e-e14e-42f6-99a2-d97bf1e1cecb",
+                                  "displayId": "N_FAT",
+                                  "name": "Fat",
+                                  "defaultUom_code": "G",
+                                  "defaultUom": {
+                                      "code": "G",
+                                      "name": "g",
+                                      "descr": "Gram",
+                                      "dimension_code": "MASS",
+                                      "dimension": {
+                                          "code": "MASS",
+                                          "name": "Mass",
+                                          "descr": "Mass"
+                                      }
+                                  },
+                                  "texts": [
+                                      {
+                                          "ID_texts": "65057d34-f34e-42f5-b8fd-f4603606d8d3",
+                                          "id": "08ea464e-e14e-42f6-99a2-d97bf1e1cecb",
+                                          "locale": "de",
+                                          "name": "3. Fett"
+                                      },
+                                      {
+                                          "ID_texts": "bb897198-34b9-4904-bfb4-8ac6fb95f6d0",
+                                          "id": "08ea464e-e14e-42f6-99a2-d97bf1e1cecb",
+                                          "locale": "en",
+                                          "name": "3. Fat"
+                                      }
+                                  ]
+                              },
+                              "unitOfMeasure": {
+                                  "code": "G",
+                                  "name": "g",
+                                  "descr": "Gram",
+                                  "dimension_code": "MASS",
+                                  "dimension": {
+                                      "code": "MASS",
+                                      "name": "Mass",
+                                      "descr": "Mass"
+                                  }
+                              },
+                              "role": null,
+                              "qualitativeStatement": null,
+                              "valueQualifier": null,
+                              "compositionItemEnhancementRow": null,
+                              "currentReleasedSpecificationVersions": [],
+                              "fixedSpecificationVersion": null
+                          },
+                          {
+                              "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                              "property_id": "435a4adb-5753-4134-ba9c-42c5187d7239",
+                              "instanceAssignmentPosition": 0,
+                              "compositionItemPosition": 0,
+                              "id": "4b802f87-eed2-4040-a92d-27a72b0edf7e",
+                              "specification_id": null,
+                              "compositionItem_id": "00d19fda-9145-406f-a6fb-a424485a38d8",
+                              "minimumValue": 1,
+                              "minimumScale": 0,
+                              "isMinimumBoundaryExclusive": false,
+                              "targetValue": null,
+                              "targetScale": null,
+                              "value": null,
+                              "scale": null,
+                              "maximumValue": 2,
+                              "maximumScale": 0,
+                              "isMaximumBoundaryExclusive": false,
+                              "unitOfMeasure_code": "G",
+                              "role_id": null,
+                              "qualitativeStatement_id": null,
+                              "valueQualifier_id": null,
+                              "propertyInstance_id": "0bcc49c0-23f9-4e1e-abda-df194ed4ab7f",
+                              "valueAsExpression": ">= 1 - <= 2",
+                              "comment": "Test comment",
+                              "parent_id": null,
+                              "compositionItem": {
+                                  "id": "00d19fda-9145-406f-a6fb-a424485a38d8",
+                                  "displayId": "N_ALC",
+                                  "name": "9.1 Alcohol",
+                                  "defaultUom_code": "G",
+                                  "defaultUom": {
+                                      "code": "G",
+                                      "name": "g",
+                                      "descr": "Gram",
+                                      "dimension_code": "MASS",
+                                      "dimension": {
+                                          "code": "MASS",
+                                          "name": "Mass",
+                                          "descr": "Mass"
+                                      }
+                                  },
+                                  "texts": []
+                              },
+                              "unitOfMeasure": {
+                                  "code": "G",
+                                  "name": "g",
+                                  "descr": "Gram",
+                                  "dimension_code": "MASS",
+                                  "dimension": {
+                                      "code": "MASS",
+                                      "name": "Mass",
+                                      "descr": "Mass"
+                                  }
+                              },
+                              "role": null,
+                              "qualitativeStatement": null,
+                              "valueQualifier": null,
+                              "compositionItemEnhancementRow": null,
+                              "currentReleasedSpecificationVersions": [],
+                              "fixedSpecificationVersion": null
+                          },
+                          {
+                              "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                              "property_id": "435a4adb-5753-4134-ba9c-42c5187d7239",
+                              "instanceAssignmentPosition": 0,
+                              "compositionItemPosition": 1,
+                              "id": "b6049728-0331-4f25-a0de-f9fbff20c0f4",
+                              "specification_id": null,
+                              "compositionItem_id": "e0f5f9d2-7e68-4ec5-a524-d45f5f1d3d60",
+                              "minimumValue": 3,
+                              "minimumScale": 0,
+                              "isMinimumBoundaryExclusive": false,
+                              "targetValue": null,
+                              "targetScale": null,
+                              "value": null,
+                              "scale": null,
+                              "maximumValue": 4,
+                              "maximumScale": 0,
+                              "isMaximumBoundaryExclusive": false,
+                              "unitOfMeasure_code": "KCL",
+                              "role_id": null,
+                              "qualitativeStatement_id": null,
+                              "valueQualifier_id": null,
+                              "propertyInstance_id": "0bcc49c0-23f9-4e1e-abda-df194ed4ab7f",
+                              "valueAsExpression": ">= 3 - <= 4",
+                              "comment": null,
+                              "parent_id": null,
+                              "compositionItem": {
+                                  "id": "e0f5f9d2-7e68-4ec5-a524-d45f5f1d3d60",
+                                  "displayId": "N_KCAL",
+                                  "name": "2. Energy (Kilocalories)",
+                                  "defaultUom_code": "KCL",
+                                  "defaultUom": {
+                                      "code": "KCL",
+                                      "name": "KCal",
+                                      "descr": "KCal",
+                                      "dimension_code": "MASSBD",
+                                      "dimension": {
+                                          "code": "MASSBD",
+                                          "name": "Mass coverage",
+                                          "descr": "Mass coverage"
+                                      }
+                                  },
+                                  "texts": [
+                                      {
+                                          "ID_texts": "76b818f2-4dbf-4836-b86c-944b86269b4d",
+                                          "id": "e0f5f9d2-7e68-4ec5-a524-d45f5f1d3d60",
+                                          "locale": "de",
+                                          "name": "2. Energie (Kilokalorien)"
+                                      },
+                                      {
+                                          "ID_texts": "7e9c51d2-e81c-48d6-a6c1-c4b2a471dd5b",
+                                          "id": "e0f5f9d2-7e68-4ec5-a524-d45f5f1d3d60",
+                                          "locale": "en",
+                                          "name": "2. Energy (Kilocalories)"
+                                      }
+                                  ]
+                              },
+                              "unitOfMeasure": {
+                                  "code": "KCL",
+                                  "name": "KCal",
+                                  "descr": "KCal",
+                                  "dimension_code": "MASSBD",
+                                  "dimension": {
+                                      "code": "MASSBD",
+                                      "name": "Mass coverage",
+                                      "descr": "Mass coverage"
+                                  }
+                              },
+                              "role": null,
+                              "qualitativeStatement": null,
+                              "valueQualifier": null,
+                              "compositionItemEnhancementRow": null,
+                              "currentReleasedSpecificationVersions": [],
+                              "fixedSpecificationVersion": null
+                          },
+                          {
+                              "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                              "property_id": "435a4adb-5753-4134-ba9c-42c5187d7239",
+                              "instanceAssignmentPosition": 0,
+                              "compositionItemPosition": 7,
+                              "id": "b5e8c3e3-a06e-46ad-b2ca-fcf5132c33b1",
+                              "specification_id": null,
+                              "compositionItem_id": "4793f7a5-91ba-4e51-9009-f79eb8ee3155",
+                              "minimumValue": null,
+                              "minimumScale": null,
+                              "isMinimumBoundaryExclusive": false,
+                              "targetValue": null,
+                              "targetScale": null,
+                              "value": null,
+                              "scale": null,
+                              "maximumValue": null,
+                              "maximumScale": null,
+                              "isMaximumBoundaryExclusive": false,
+                              "unitOfMeasure_code": "G",
+                              "role_id": null,
+                              "qualitativeStatement_id": null,
+                              "valueQualifier_id": null,
+                              "propertyInstance_id": "0bcc49c0-23f9-4e1e-abda-df194ed4ab7f",
+                              "valueAsExpression": null,
+                              "comment": null,
+                              "parent_id": null,
+                              "compositionItem": {
+                                  "id": "4793f7a5-91ba-4e51-9009-f79eb8ee3155",
+                                  "displayId": "N_PROTEIN",
+                                  "name": "8. Protein",
+                                  "defaultUom_code": "G",
+                                  "defaultUom": {
+                                      "code": "G",
+                                      "name": "g",
+                                      "descr": "Gram",
+                                      "dimension_code": "MASS",
+                                      "dimension": {
+                                          "code": "MASS",
+                                          "name": "Mass",
+                                          "descr": "Mass"
+                                      }
+                                  },
+                                  "texts": []
+                              },
+                              "unitOfMeasure": {
+                                  "code": "G",
+                                  "name": "g",
+                                  "descr": "Gram",
+                                  "dimension_code": "MASS",
+                                  "dimension": {
+                                      "code": "MASS",
+                                      "name": "Mass",
+                                      "descr": "Mass"
+                                  }
+                              },
+                              "role": null,
+                              "qualitativeStatement": null,
+                              "valueQualifier": null,
+                              "compositionItemEnhancementRow": null,
+                              "currentReleasedSpecificationVersions": [],
+                              "fixedSpecificationVersion": null
+                          },
+                          {
+                              "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                              "property_id": "435a4adb-5753-4134-ba9c-42c5187d7239",
+                              "instanceAssignmentPosition": 0,
+                              "compositionItemPosition": 6,
+                              "id": "57e07286-87d2-4c61-ac29-589499d28f30",
+                              "specification_id": null,
+                              "compositionItem_id": "944dc801-4ab3-443c-9b1f-a38376689130",
+                              "minimumValue": null,
+                              "minimumScale": null,
+                              "isMinimumBoundaryExclusive": false,
+                              "targetValue": null,
+                              "targetScale": null,
+                              "value": null,
+                              "scale": null,
+                              "maximumValue": null,
+                              "maximumScale": null,
+                              "isMaximumBoundaryExclusive": false,
+                              "unitOfMeasure_code": "G",
+                              "role_id": null,
+                              "qualitativeStatement_id": null,
+                              "valueQualifier_id": null,
+                              "propertyInstance_id": "0bcc49c0-23f9-4e1e-abda-df194ed4ab7f",
+                              "valueAsExpression": null,
+                              "comment": null,
+                              "parent_id": null,
+                              "compositionItem": {
+                                  "id": "944dc801-4ab3-443c-9b1f-a38376689130",
+                                  "displayId": "N_FIBERS",
+                                  "name": "Fibers",
+                                  "defaultUom_code": "G",
+                                  "defaultUom": {
+                                      "code": "G",
+                                      "name": "g",
+                                      "descr": "Gram",
+                                      "dimension_code": "MASS",
+                                      "dimension": {
+                                          "code": "MASS",
+                                          "name": "Mass",
+                                          "descr": "Mass"
+                                      }
+                                  },
+                                  "texts": [
+                                      {
+                                          "ID_texts": "159c5b07-d9a2-4672-8328-4cdd773485be",
+                                          "id": "944dc801-4ab3-443c-9b1f-a38376689130",
+                                          "locale": "de",
+                                          "name": "7. Ballaststoffe"
+                                      },
+                                      {
+                                          "ID_texts": "786a9008-a5ca-4392-b078-10c8f88580ec",
+                                          "id": "944dc801-4ab3-443c-9b1f-a38376689130",
+                                          "locale": "en",
+                                          "name": "7. Fibers"
+                                      }
+                                  ]
+                              },
+                              "unitOfMeasure": {
+                                  "code": "G",
+                                  "name": "g",
+                                  "descr": "Gram",
+                                  "dimension_code": "MASS",
+                                  "dimension": {
+                                      "code": "MASS",
+                                      "name": "Mass",
+                                      "descr": "Mass"
+                                  }
+                              },
+                              "role": null,
+                              "qualitativeStatement": null,
+                              "valueQualifier": null,
+                              "compositionItemEnhancementRow": null,
+                              "currentReleasedSpecificationVersions": [],
+                              "fixedSpecificationVersion": null
+                          },
+                          {
+                              "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                              "property_id": "435a4adb-5753-4134-ba9c-42c5187d7239",
+                              "instanceAssignmentPosition": 0,
+                              "compositionItemPosition": 5,
+                              "id": "1ef5f11b-e8b1-459d-9d0c-b4d00f61d929",
+                              "specification_id": null,
+                              "compositionItem_id": "3baf60b3-ecd6-4990-a034-e42abdf91178",
+                              "minimumValue": null,
+                              "minimumScale": null,
+                              "isMinimumBoundaryExclusive": false,
+                              "targetValue": null,
+                              "targetScale": null,
+                              "value": null,
+                              "scale": null,
+                              "maximumValue": null,
+                              "maximumScale": null,
+                              "isMaximumBoundaryExclusive": false,
+                              "unitOfMeasure_code": "G",
+                              "role_id": null,
+                              "qualitativeStatement_id": null,
+                              "valueQualifier_id": null,
+                              "propertyInstance_id": "0bcc49c0-23f9-4e1e-abda-df194ed4ab7f",
+                              "valueAsExpression": null,
+                              "comment": null,
+                              "parent_id": null,
+                              "compositionItem": {
+                                  "id": "3baf60b3-ecd6-4990-a034-e42abdf91178",
+                                  "displayId": "N_CARB_SUGAR",
+                                  "name": "Sugar",
+                                  "defaultUom_code": "G",
+                                  "defaultUom": {
+                                      "code": "G",
+                                      "name": "g",
+                                      "descr": "Gram",
+                                      "dimension_code": "MASS",
+                                      "dimension": {
+                                          "code": "MASS",
+                                          "name": "Mass",
+                                          "descr": "Mass"
+                                      }
+                                  },
+                                  "texts": [
+                                      {
+                                          "ID_texts": "60150361-5b05-4c09-ad2c-62415e1a2376",
+                                          "id": "3baf60b3-ecd6-4990-a034-e42abdf91178",
+                                          "locale": "de",
+                                          "name": "6. Zucker"
+                                      },
+                                      {
+                                          "ID_texts": "8ce880ae-5e19-45d2-a6c1-df5b83b3897f",
+                                          "id": "3baf60b3-ecd6-4990-a034-e42abdf91178",
+                                          "locale": "en",
+                                          "name": "6. Sugar"
+                                      }
+                                  ]
+                              },
+                              "unitOfMeasure": {
+                                  "code": "G",
+                                  "name": "g",
+                                  "descr": "Gram",
+                                  "dimension_code": "MASS",
+                                  "dimension": {
+                                      "code": "MASS",
+                                      "name": "Mass",
+                                      "descr": "Mass"
+                                  }
+                              },
+                              "role": null,
+                              "qualitativeStatement": null,
+                              "valueQualifier": null,
+                              "compositionItemEnhancementRow": null,
+                              "currentReleasedSpecificationVersions": [],
+                              "fixedSpecificationVersion": null
+                          },
+                          {
+                              "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                              "property_id": "435a4adb-5753-4134-ba9c-42c5187d7239",
+                              "instanceAssignmentPosition": 0,
+                              "compositionItemPosition": 4,
+                              "id": "e33e91f5-8db9-4ed6-a09f-8947f53f9195",
+                              "specification_id": null,
+                              "compositionItem_id": "ae7f9224-1df6-4f89-8a22-26e0a7009cfb",
+                              "minimumValue": null,
+                              "minimumScale": null,
+                              "isMinimumBoundaryExclusive": false,
+                              "targetValue": null,
+                              "targetScale": null,
+                              "value": null,
+                              "scale": null,
+                              "maximumValue": null,
+                              "maximumScale": null,
+                              "isMaximumBoundaryExclusive": false,
+                              "unitOfMeasure_code": "G",
+                              "role_id": null,
+                              "qualitativeStatement_id": null,
+                              "valueQualifier_id": null,
+                              "propertyInstance_id": "0bcc49c0-23f9-4e1e-abda-df194ed4ab7f",
+                              "valueAsExpression": null,
+                              "comment": null,
+                              "parent_id": null,
+                              "compositionItem": {
+                                  "id": "ae7f9224-1df6-4f89-8a22-26e0a7009cfb",
+                                  "displayId": "N_CARB",
+                                  "name": "Carbohydrate",
+                                  "defaultUom_code": "G",
+                                  "defaultUom": {
+                                      "code": "G",
+                                      "name": "g",
+                                      "descr": "Gram",
+                                      "dimension_code": "MASS",
+                                      "dimension": {
+                                          "code": "MASS",
+                                          "name": "Mass",
+                                          "descr": "Mass"
+                                      }
+                                  },
+                                  "texts": [
+                                      {
+                                          "ID_texts": "d1096ca6-c274-4205-9711-5fa0db1bc10f",
+                                          "id": "ae7f9224-1df6-4f89-8a22-26e0a7009cfb",
+                                          "locale": "de",
+                                          "name": "5. Kohlenhydrate"
+                                      },
+                                      {
+                                          "ID_texts": "d3776ad3-cb30-4de8-aa16-58039a1542ab",
+                                          "id": "ae7f9224-1df6-4f89-8a22-26e0a7009cfb",
+                                          "locale": "en",
+                                          "name": "5. Carbohydrate "
+                                      }
+                                  ]
+                              },
+                              "unitOfMeasure": {
+                                  "code": "G",
+                                  "name": "g",
+                                  "descr": "Gram",
+                                  "dimension_code": "MASS",
+                                  "dimension": {
+                                      "code": "MASS",
+                                      "name": "Mass",
+                                      "descr": "Mass"
+                                  }
+                              },
+                              "role": null,
+                              "qualitativeStatement": null,
+                              "valueQualifier": null,
+                              "compositionItemEnhancementRow": null,
+                              "currentReleasedSpecificationVersions": [],
+                              "fixedSpecificationVersion": null
+                          },
+                          {
+                              "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                              "property_id": "435a4adb-5753-4134-ba9c-42c5187d7239",
+                              "instanceAssignmentPosition": 0,
+                              "compositionItemPosition": 3,
+                              "id": "1a2a25ed-9e11-4af8-9f99-d5581dc2d2a6",
+                              "specification_id": null,
+                              "compositionItem_id": "1980146b-f4fa-498b-8dc4-d2e9835f89cd",
+                              "minimumValue": null,
+                              "minimumScale": null,
+                              "isMinimumBoundaryExclusive": false,
+                              "targetValue": null,
+                              "targetScale": null,
+                              "value": null,
+                              "scale": null,
+                              "maximumValue": null,
+                              "maximumScale": null,
+                              "isMaximumBoundaryExclusive": false,
+                              "unitOfMeasure_code": "G",
+                              "role_id": null,
+                              "qualitativeStatement_id": null,
+                              "valueQualifier_id": null,
+                              "propertyInstance_id": "0bcc49c0-23f9-4e1e-abda-df194ed4ab7f",
+                              "valueAsExpression": null,
+                              "comment": null,
+                              "parent_id": null,
+                              "compositionItem": {
+                                  "id": "1980146b-f4fa-498b-8dc4-d2e9835f89cd",
+                                  "displayId": "N_SAT_FAT",
+                                  "name": "Saturated fatty acids ",
+                                  "defaultUom_code": "G",
+                                  "defaultUom": {
+                                      "code": "G",
+                                      "name": "g",
+                                      "descr": "Gram",
+                                      "dimension_code": "MASS",
+                                      "dimension": {
+                                          "code": "MASS",
+                                          "name": "Mass",
+                                          "descr": "Mass"
+                                      }
+                                  },
+                                  "texts": [
+                                      {
+                                          "ID_texts": "0bdc1342-ad4a-4cbb-b054-32591cd49235",
+                                          "id": "1980146b-f4fa-498b-8dc4-d2e9835f89cd",
+                                          "locale": "de",
+                                          "name": "4. gesättigte fettsäuren "
+                                      },
+                                      {
+                                          "ID_texts": "7551948e-5ed4-49b7-b6f8-d6d4a565632c",
+                                          "id": "1980146b-f4fa-498b-8dc4-d2e9835f89cd",
+                                          "locale": "en",
+                                          "name": "4. Saturated fatty acids "
+                                      }
+                                  ]
+                              },
+                              "unitOfMeasure": {
+                                  "code": "G",
+                                  "name": "g",
+                                  "descr": "Gram",
+                                  "dimension_code": "MASS",
+                                  "dimension": {
+                                      "code": "MASS",
+                                      "name": "Mass",
+                                      "descr": "Mass"
+                                  }
+                              },
+                              "role": null,
+                              "qualitativeStatement": null,
+                              "valueQualifier": null,
+                              "compositionItemEnhancementRow": null,
+                              "currentReleasedSpecificationVersions": [],
+                              "fixedSpecificationVersion": null
+                          }
+                      ],
+                      "informationPropertyContent": null
+                  },
+                  "plantValidities": [],
+                  "countryValidities": []
+              },
+              {
+                  "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                  "property_id": "18ab5cb4-f2cd-4b7a-bfd3-a21901b0ed84",
+                  "instanceAssignmentPosition": 0,
+                  "id": "4b85f471-b785-4998-8d1c-27b5d771c0fe",
+                  "propertyInstance_id": "283e300b-23d8-4524-b146-05da5694ba6d",
+                  "isNotApplicable": false,
+                  "isNoDataAvailable": false,
+                  "propertyInstance": {
+                      "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                      "property_id": "18ab5cb4-f2cd-4b7a-bfd3-a21901b0ed84",
+                      "instanceAssignmentPosition": 0,
+                      "id": "283e300b-23d8-4524-b146-05da5694ba6d",
+                      "isNotApplicable": false,
+                      "isNoDataAvailable": false,
+                      "attributePropertyRows": [],
+                      "propertyCompositionItems": [
+                          {
+                              "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                              "property_id": "18ab5cb4-f2cd-4b7a-bfd3-a21901b0ed84",
+                              "instanceAssignmentPosition": 0,
+                              "compositionItemPosition": 0,
+                              "id": "5a8e68af-a993-4518-a479-2c5b5f4d28f6",
+                              "specification_id": "0057e2f3-e395-48c5-a21c-34ea590b7b8f",
+                              "compositionItem_id": null,
+                              "minimumValue": null,
+                              "minimumScale": null,
+                              "isMinimumBoundaryExclusive": false,
+                              "targetValue": null,
+                              "targetScale": null,
+                              "value": null,
+                              "scale": null,
+                              "maximumValue": null,
+                              "maximumScale": null,
+                              "isMaximumBoundaryExclusive": false,
+                              "unitOfMeasure_code": null,
+                              "role_id": null,
+                              "qualitativeStatement_id": null,
+                              "valueQualifier_id": null,
+                              "propertyInstance_id": "283e300b-23d8-4524-b146-05da5694ba6d",
+                              "valueAsExpression": null,
+                              "comment": null,
+                              "parent_id": null,
+                              "compositionItem": null,
+                              "unitOfMeasure": null,
+                              "role": null,
+                              "qualitativeStatement": null,
+                              "valueQualifier": null,
+                              "compositionItemEnhancementRow": null,
+                              "currentReleasedSpecificationVersions": [
+                                  {
+                                      "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                                      "property_id": "18ab5cb4-f2cd-4b7a-bfd3-a21901b0ed84",
+                                      "instanceAssignmentPosition": 0,
+                                      "compositionItemPosition": 0,
+                                      "compositionItemSpecificationVersionId": "5744c755-2b9b-4283-83d7-5d447bc7200d",
+                                      "displayId": "100000000264",
+                                      "version": "000001",
+                                      "name": "mikrobiell løpe",
+                                      "businessStatus_id": "0b0bd092-b615-4fcc-86e4-3bba11cd696f",
+                                      "businessStatus": {
+                                          "id": "0b0bd092-b615-4fcc-86e4-3bba11cd696f",
+                                          "displayId": "RELE",
+                                          "description": "Released",
+                                          "statusType": "RELD"
+                                      }
+                                  }
+                              ],
+                              "fixedSpecificationVersion": null
+                          },
+                          {
+                              "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                              "property_id": "18ab5cb4-f2cd-4b7a-bfd3-a21901b0ed84",
+                              "instanceAssignmentPosition": 0,
+                              "compositionItemPosition": 2,
+                              "id": "fc4d1f6d-39a3-4653-90ea-067d78139e1f",
+                              "specification_id": "018564fe-8351-4f51-bbf4-7949584b6bf0",
+                              "compositionItem_id": null,
+                              "minimumValue": null,
+                              "minimumScale": null,
+                              "isMinimumBoundaryExclusive": false,
+                              "targetValue": null,
+                              "targetScale": null,
+                              "value": null,
+                              "scale": null,
+                              "maximumValue": null,
+                              "maximumScale": null,
+                              "isMaximumBoundaryExclusive": false,
+                              "unitOfMeasure_code": null,
+                              "role_id": null,
+                              "qualitativeStatement_id": null,
+                              "valueQualifier_id": null,
+                              "propertyInstance_id": "283e300b-23d8-4524-b146-05da5694ba6d",
+                              "valueAsExpression": null,
+                              "comment": null,
+                              "parent_id": null,
+                              "compositionItem": null,
+                              "unitOfMeasure": null,
+                              "role": null,
+                              "qualitativeStatement": null,
+                              "valueQualifier": null,
+                              "compositionItemEnhancementRow": null,
+                              "currentReleasedSpecificationVersions": [
+                                  {
+                                      "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                                      "property_id": "18ab5cb4-f2cd-4b7a-bfd3-a21901b0ed84",
+                                      "instanceAssignmentPosition": 0,
+                                      "compositionItemPosition": 2,
+                                      "compositionItemSpecificationVersionId": "8c428542-2b10-4cce-8c96-03da35ac75be",
+                                      "displayId": "300000000027",
+                                      "version": "000001",
+                                      "name": "Lime Extract/ Flavor FTNF",
+                                      "businessStatus_id": "090c5202-57f3-4d1a-99b3-658ed1d43a2e",
+                                      "businessStatus": {
+                                          "id": "090c5202-57f3-4d1a-99b3-658ed1d43a2e",
+                                          "displayId": "3000",
+                                          "description": "Released",
+                                          "statusType": "RELD"
+                                      }
+                                  }
+                              ],
+                              "fixedSpecificationVersion": null
+                          },
+                          {
+                              "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                              "property_id": "18ab5cb4-f2cd-4b7a-bfd3-a21901b0ed84",
+                              "instanceAssignmentPosition": 0,
+                              "compositionItemPosition": 1,
+                              "id": "5cfac435-96a2-48cd-8abf-e44ffc8c5292",
+                              "specification_id": "016d7678-8595-452f-bd1b-f2ab5630a556",
+                              "compositionItem_id": null,
+                              "minimumValue": null,
+                              "minimumScale": null,
+                              "isMinimumBoundaryExclusive": false,
+                              "targetValue": null,
+                              "targetScale": null,
+                              "value": null,
+                              "scale": null,
+                              "maximumValue": null,
+                              "maximumScale": null,
+                              "isMaximumBoundaryExclusive": false,
+                              "unitOfMeasure_code": null,
+                              "role_id": null,
+                              "qualitativeStatement_id": null,
+                              "valueQualifier_id": null,
+                              "propertyInstance_id": "283e300b-23d8-4524-b146-05da5694ba6d",
+                              "valueAsExpression": null,
+                              "comment": null,
+                              "parent_id": null,
+                              "compositionItem": null,
+                              "unitOfMeasure": null,
+                              "role": null,
+                              "qualitativeStatement": null,
+                              "valueQualifier": null,
+                              "compositionItemEnhancementRow": null,
+                              "currentReleasedSpecificationVersions": [
+                                  {
+                                      "specificationVersion_id": "ecb5c09b-d75b-4e48-a3ae-91357e8cc103",
+                                      "property_id": "18ab5cb4-f2cd-4b7a-bfd3-a21901b0ed84",
+                                      "instanceAssignmentPosition": 0,
+                                      "compositionItemPosition": 1,
+                                      "compositionItemSpecificationVersionId": "a396adf7-1005-477e-ade0-a1a62cdb506d",
+                                      "displayId": "SATURATED_FATS",
+                                      "version": "000001",
+                                      "name": "Saturated Fats",
+                                      "businessStatus_id": "0b0bd092-b615-4fcc-86e4-3bba11cd696f",
+                                      "businessStatus": {
+                                          "id": "0b0bd092-b615-4fcc-86e4-3bba11cd696f",
+                                          "displayId": "RELE",
+                                          "description": "Released",
+                                          "statusType": "RELD"
+                                      }
+                                  }
+                              ],
+                              "fixedSpecificationVersion": null
+                          }
+                      ],
+                      "informationPropertyContent": null
+                  },
+                  "plantValidities": [],
+                  "countryValidities": []
+              }
+          ],
+          "productAssignments": [],
+          "plmProductVersionAssignments": [],
+          "defaultPlmProductVersionAssignment": null,
+          "inheritanceSources": []
+      }
+order: 1000

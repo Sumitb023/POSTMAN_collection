@@ -1,0 +1,347 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/CompositionItems?$top=50&$skip=5508&$search=string&$filter=string&$count=false&$orderby=type_id,status_code desc&$select=createdAt,displayId&$expand=restrictedUom,status"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $top
+      value: "50"
+      description: Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)
+    - key: $skip
+      value: "5508"
+      description: Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)
+    - key: $search
+      value: string
+      description: Search items by search phrases, see [Searching](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionsearch)
+    - key: $filter
+      value: string
+      description: Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)
+    - key: $count
+      value: "false"
+      description: Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)
+    - key: $orderby
+      value: type_id,status_code desc
+      description: Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)
+    - key: $select
+      value: createdAt,displayId
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: restrictedUom,status
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "@count": 3746.54698688089,
+        "value": [
+          {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "displayId": "string",
+            "name": "string",
+            "defaultUom": {
+              "code": "str",
+              "name": "string",
+              "description": "string",
+              "texts": [
+                {
+                  "code": "str",
+                  "locale": "string",
+                  "name": "string",
+                  "description": "string"
+                },
+                {
+                  "code": "str",
+                  "locale": "string",
+                  "name": "string",
+                  "description": "string"
+                }
+              ],
+              "texts@count": 7912.470333235936
+            },
+            "defaultUom_code": "str",
+            "status": {
+              "code": "RELEASED",
+              "texts": [
+                {
+                  "code": "RELEASED",
+                  "locale": "string",
+                  "name": "string"
+                },
+                {
+                  "code": "RELEASED",
+                  "locale": "string",
+                  "name": "string"
+                }
+              ],
+              "texts@count": 4365.658321116492
+            },
+            "status_code": "RELEASED",
+            "texts": [
+              {
+                "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "locale": "string",
+                "name": "string"
+              },
+              {
+                "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "locale": "string",
+                "name": "string"
+              }
+            ],
+            "texts@count": 3953.145760760326,
+            "type": {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "displayId": "string",
+              "name": "string",
+              "texts": [
+                {
+                  "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                  "id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "locale": "string",
+                  "name": "string"
+                },
+                {
+                  "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                  "id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "locale": "string",
+                  "name": "string"
+                }
+              ],
+              "texts@count": 4897.492674262867
+            },
+            "type_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "legalDescriptions": [
+              {
+                "value": "<Circular reference to #/components/schemas/ApiCompositionItemConfigurationServiceV1.CompositionItemLegalDescriptions detected>"
+              },
+              {
+                "value": "<Circular reference to #/components/schemas/ApiCompositionItemConfigurationServiceV1.CompositionItemLegalDescriptions detected>"
+              }
+            ],
+            "legalDescriptions@count": 3619.812343253843,
+            "restrictedUom": [
+              {
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "UoM": {
+                  "code": "str",
+                  "name": "string",
+                  "description": "string",
+                  "texts": [
+                    {
+                      "code": "str",
+                      "locale": "string",
+                      "name": "string",
+                      "description": "string"
+                    },
+                    {
+                      "code": "str",
+                      "locale": "string",
+                      "name": "string",
+                      "description": "string"
+                    }
+                  ],
+                  "texts@count": 2004.8080341875452
+                },
+                "UoM_code": "str",
+                "compositionItem": {
+                  "value": "<Circular reference to #/components/schemas/ApiCompositionItemConfigurationServiceV1.CompositionItems detected>"
+                },
+                "compositionItem_id": "01234567-89ab-cdef-0123-456789abcdef"
+              },
+              {
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "UoM": {
+                  "code": "str",
+                  "name": "string",
+                  "description": "string",
+                  "texts": [
+                    {
+                      "code": "str",
+                      "locale": "string",
+                      "name": "string",
+                      "description": "string"
+                    },
+                    {
+                      "code": "str",
+                      "locale": "string",
+                      "name": "string",
+                      "description": "string"
+                    }
+                  ],
+                  "texts@count": 1712.7208950216489
+                },
+                "UoM_code": "str",
+                "compositionItem": {
+                  "value": "<Circular reference to #/components/schemas/ApiCompositionItemConfigurationServiceV1.CompositionItems detected>"
+                },
+                "compositionItem_id": "01234567-89ab-cdef-0123-456789abcdef"
+              }
+            ],
+            "restrictedUom@count": 279.67854252365146,
+            "createdBy": "string",
+            "createdAt": "2017-04-13T15:51:04.0000000Z",
+            "modifiedBy": "string",
+            "modifiedAt": "2017-04-13T15:51:04.0000000Z"
+          },
+          {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "displayId": "string",
+            "name": "string",
+            "defaultUom": {
+              "code": "str",
+              "name": "string",
+              "description": "string",
+              "texts": [
+                {
+                  "code": "str",
+                  "locale": "string",
+                  "name": "string",
+                  "description": "string"
+                },
+                {
+                  "code": "str",
+                  "locale": "string",
+                  "name": "string",
+                  "description": "string"
+                }
+              ],
+              "texts@count": 785.7064917679169
+            },
+            "defaultUom_code": "str",
+            "status": {
+              "code": "RELEASED",
+              "texts": [
+                {
+                  "code": "RELEASED",
+                  "locale": "string",
+                  "name": "string"
+                },
+                {
+                  "code": "RELEASED",
+                  "locale": "string",
+                  "name": "string"
+                }
+              ],
+              "texts@count": 9959.822823150284
+            },
+            "status_code": "RELEASED",
+            "texts": [
+              {
+                "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "locale": "string",
+                "name": "string"
+              },
+              {
+                "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "locale": "string",
+                "name": "string"
+              }
+            ],
+            "texts@count": 9387.290537480418,
+            "type": {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "displayId": "string",
+              "name": "string",
+              "texts": [
+                {
+                  "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                  "id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "locale": "string",
+                  "name": "string"
+                },
+                {
+                  "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                  "id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "locale": "string",
+                  "name": "string"
+                }
+              ],
+              "texts@count": 8359.310912850784
+            },
+            "type_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "legalDescriptions": [
+              {
+                "value": "<Circular reference to #/components/schemas/ApiCompositionItemConfigurationServiceV1.CompositionItemLegalDescriptions detected>"
+              },
+              {
+                "value": "<Circular reference to #/components/schemas/ApiCompositionItemConfigurationServiceV1.CompositionItemLegalDescriptions detected>"
+              }
+            ],
+            "legalDescriptions@count": 423.6297618063867,
+            "restrictedUom": [
+              {
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "UoM": {
+                  "code": "str",
+                  "name": "string",
+                  "description": "string",
+                  "texts": [
+                    {
+                      "code": "str",
+                      "locale": "string",
+                      "name": "string",
+                      "description": "string"
+                    },
+                    {
+                      "code": "str",
+                      "locale": "string",
+                      "name": "string",
+                      "description": "string"
+                    }
+                  ],
+                  "texts@count": 6824.869442544617
+                },
+                "UoM_code": "str",
+                "compositionItem": {
+                  "value": "<Circular reference to #/components/schemas/ApiCompositionItemConfigurationServiceV1.CompositionItems detected>"
+                },
+                "compositionItem_id": "01234567-89ab-cdef-0123-456789abcdef"
+              },
+              {
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "UoM": {
+                  "code": "str",
+                  "name": "string",
+                  "description": "string",
+                  "texts": [
+                    {
+                      "code": "str",
+                      "locale": "string",
+                      "name": "string",
+                      "description": "string"
+                    },
+                    {
+                      "code": "str",
+                      "locale": "string",
+                      "name": "string",
+                      "description": "string"
+                    }
+                  ],
+                  "texts@count": 3110.534395701232
+                },
+                "UoM_code": "str",
+                "compositionItem": {
+                  "value": "<Circular reference to #/components/schemas/ApiCompositionItemConfigurationServiceV1.CompositionItems detected>"
+                },
+                "compositionItem_id": "01234567-89ab-cdef-0123-456789abcdef"
+              }
+            ],
+            "restrictedUom@count": 8916.300210024436,
+            "createdBy": "string",
+            "createdAt": "2017-04-13T15:51:04.0000000Z",
+            "modifiedBy": "string",
+            "modifiedAt": "2017-04-13T15:51:04.0000000Z"
+          }
+        ]
+      }
+order: 1000

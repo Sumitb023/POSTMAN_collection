@@ -1,0 +1,11 @@
+$kind: collection
+description: A property records the details of a specification in numeric or textual format. Depending on different business cases, you can define attribute properties, composition properties, and information properties. This API allows you to get information about the configuration of the properties in your system, as well as about their composition settings and attribute settings.
+variables:
+  baseUrl: https://epd-prd-{{region}}-spc-srv.cfapps.{{region}}.hana.ondemand.com/odata/v4/api/propertyconfiguration/v1
+  id: 01234567-89ab-cdef-0123-456789abcdef
+auth:
+  - id: a30bd42c-608e-40d3-b7de-e83c656355ab
+    type: oauth2
+    name: oauth2 auth
+    credentials:
+      addTokenTo: header

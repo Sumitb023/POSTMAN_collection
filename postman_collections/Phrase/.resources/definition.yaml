@@ -1,0 +1,12 @@
+$kind: collection
+description: A phrase is a business object that standardizes any text that you want to use for your product. In Specification Management, you can use phrases to supply reusable texts to properties containing composition items. You can maintain phrases, phrase versions, and phrase version texts with this API.
+variables:
+  baseUrl: https://epd-prd-{{region}}-spc-srv.cfapps.{{region}}.hana.ondemand.com/odata/v4/api/phrase/v1
+  ID_texts: 01234567-89ab-cdef-0123-456789abcdef
+  id: 01234567-89ab-cdef-0123-456789abcdef
+auth:
+  - id: b99a532f-abd5-4cda-9b00-9482ccbed3d1
+    type: oauth2
+    name: oauth2 auth
+    credentials:
+      addTokenTo: header

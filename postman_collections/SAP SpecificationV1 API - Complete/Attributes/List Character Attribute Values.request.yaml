@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{baseUrl}}/CharacterAttributeValues?$filter=specificationVersion_id eq {{specVersionId}}&$expand=attributeField&$top=50"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $filter: specificationVersion_id eq {{specVersionId}}
+  $expand: attributeField
+  $top: "50"
+order: 5000

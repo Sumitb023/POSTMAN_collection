@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{baseUrl}}/PropertyCompositionItemFixedSpecificationVersions?$filter=specificationVersion_id eq {{specVersionId}}&$expand=businessStatus&$top=20"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $filter: specificationVersion_id eq {{specVersionId}}
+  $expand: businessStatus
+  $top: "20"
+order: 2000

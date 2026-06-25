@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersionProductAssignments?$top=20&$expand=product"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $top: "20"
+  $expand: product
+order: 1000

@@ -1,0 +1,16 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersions"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  - key: $top
+    value: "20"
+    disabled: true
+  - key: $orderby
+    value: createdAt desc
+    disabled: true
+  - key: $filter
+    value: displayId eq 'REPORT TESTING'
+    disabled: true
+order: 1000

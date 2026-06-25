@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersionAlternativeUnitsOfMeasure?$top=20&$expand=targetUnitOfMeasure($expand=dimension)"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $top: "20"
+  $expand: targetUnitOfMeasure($expand=dimension)
+order: 1000

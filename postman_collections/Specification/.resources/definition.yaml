@@ -1,0 +1,20 @@
+$kind: collection
+description: Specifications are the core data objects provided by Specification Management. With these APIs, you can read, create and maintain specification versions, as well as perform actions related to them. You can also read, and maintain the property values of specification versions, their country and plant validities, as well as product assignments.
+variables:
+  baseUrl: https://epd-prd-{{region}}-spc-srv.cfapps.{{region}}.hana.ondemand.com/odata/v4/api/specification/v1
+  specificationVersion_id: 01234567-89ab-cdef-0123-456789abcdef
+  property_id: 01234567-89ab-cdef-0123-456789abcdef
+  instanceAssignmentPosition: "0"
+  attributeRowPosition: "0"
+  attributeField_id: 01234567-89ab-cdef-0123-456789abcdef
+  compositionField_id: 01234567-89ab-cdef-0123-456789abcdef
+  id: 01234567-89ab-cdef-0123-456789abcdef
+  compositionItemPosition: "0"
+  country_code: st
+  plant_id: 01234567-89ab-cdef-0123-456789abcdef
+auth:
+  - id: 44d0183e-5178-48b7-8468-1629d57564e8
+    type: oauth2
+    name: oauth2 auth
+    credentials:
+      addTokenTo: header

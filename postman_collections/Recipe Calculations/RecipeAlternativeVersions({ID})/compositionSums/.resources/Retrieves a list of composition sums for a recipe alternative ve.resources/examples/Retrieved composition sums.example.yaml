@@ -1,0 +1,151 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/RecipeAlternativeVersions({{ID}})/compositionSums?$top=50&$skip=1187&$search=string&$filter=string&$count=true&$orderby=recipeID desc,ID&$select=percentage,recipeAlternative&$expand=*,recipeAlternativeVersion"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $top
+      value: "50"
+      description: Show only the first n items, see [Paging - Top](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptiontop)
+    - key: $skip
+      value: "1187"
+      description: Skip the first n items, see [Paging - Skip](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionskip)
+    - key: $search
+      value: string
+      description: Search items by search phrases, see [Searching](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionsearch)
+    - key: $filter
+      value: string
+      description: Filter items by property values, see [Filtering](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionfilter)
+    - key: $count
+      value: "true"
+      description: Include count of items, see [Count](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptioncount)
+    - key: $orderby
+      value: recipeID desc,ID
+      description: Order items by property values, see [Sorting](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionorderby)
+    - key: $select
+      value: percentage,recipeAlternative
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: "*,recipeAlternativeVersion"
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "@count": 6181.396086417973,
+        "value": [
+          {
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "componentTypeDisplayID": "string",
+            "sumSpecificationVersionID": "01234567-89ab-cdef-0123-456789abcdef",
+            "sumSpecificationDisplayID": "string",
+            "sumSpecificationVersion": "01234567-89ab-cdef-0123-456789abcdef",
+            "sumSpecificationName": "string",
+            "percentage": 5676.720450456,
+            "percentageInPO": 8314.5265279616,
+            "recipeID": "string",
+            "recipeAlternative": "001",
+            "recipeVersion": "000001",
+            "calculationID": "01234567-89ab-cdef-0123-456789abcdef",
+            "recipeAlternativeVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.RecipeAlternativeVersions detected>"
+            },
+            "recipeAlternativeVersion_ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "componentType": {
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "group_ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "displayId": "string",
+              "name": "string"
+            },
+            "componentType_ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "componentType_group_ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "countryValidity": {
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "countryAssignments": [
+                {
+                  "ID": "01234567-89ab-cdef-0123-456789abcdef",
+                  "countryCode": "str",
+                  "validity": {
+                    "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.Validities detected>"
+                  },
+                  "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+                },
+                {
+                  "ID": "01234567-89ab-cdef-0123-456789abcdef",
+                  "countryCode": "str",
+                  "validity": {
+                    "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.Validities detected>"
+                  },
+                  "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+                }
+              ],
+              "countryAssignments@count": 1055.763674186978,
+              "recipeAlternativeVersion": {
+                "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.RecipeAlternativeVersions detected>"
+              },
+              "recipeAlternativeVersion_ID": "01234567-89ab-cdef-0123-456789abcdef"
+            },
+            "countryValidity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+          },
+          {
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "componentTypeDisplayID": "string",
+            "sumSpecificationVersionID": "01234567-89ab-cdef-0123-456789abcdef",
+            "sumSpecificationDisplayID": "string",
+            "sumSpecificationVersion": "01234567-89ab-cdef-0123-456789abcdef",
+            "sumSpecificationName": "string",
+            "percentage": 4481.0951563306,
+            "percentageInPO": 1041.2516518579,
+            "recipeID": "string",
+            "recipeAlternative": "001",
+            "recipeVersion": "000001",
+            "calculationID": "01234567-89ab-cdef-0123-456789abcdef",
+            "recipeAlternativeVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.RecipeAlternativeVersions detected>"
+            },
+            "recipeAlternativeVersion_ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "componentType": {
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "group_ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "displayId": "string",
+              "name": "string"
+            },
+            "componentType_ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "componentType_group_ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "countryValidity": {
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "countryAssignments": [
+                {
+                  "ID": "01234567-89ab-cdef-0123-456789abcdef",
+                  "countryCode": "str",
+                  "validity": {
+                    "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.Validities detected>"
+                  },
+                  "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+                },
+                {
+                  "ID": "01234567-89ab-cdef-0123-456789abcdef",
+                  "countryCode": "str",
+                  "validity": {
+                    "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.Validities detected>"
+                  },
+                  "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+                }
+              ],
+              "countryAssignments@count": 5750.4101060336425,
+              "recipeAlternativeVersion": {
+                "value": "<Circular reference to #/components/schemas/ApiCalculationServiceV1.RecipeAlternativeVersions detected>"
+              },
+              "recipeAlternativeVersion_ID": "01234567-89ab-cdef-0123-456789abcdef"
+            },
+            "countryValidity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        ]
+      }
+order: 1000

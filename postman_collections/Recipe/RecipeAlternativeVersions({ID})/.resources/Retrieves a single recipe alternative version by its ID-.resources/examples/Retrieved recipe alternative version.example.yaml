@@ -1,0 +1,192 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/RecipeAlternativeVersions({{ID}})?$select=productAssignment_id,recipeNote&$expand=*,countryValidities"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $select
+      value: productAssignment_id,recipeNote
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: "*,countryValidities"
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "recipeID": "string",
+        "recipeAlternative": "001",
+        "recipeVersion": "000001",
+        "recipeName": "string",
+        "recipeNote": "string",
+        "recipeTypeDisplayID": "string",
+        "recipeStatusDisplayID": "string",
+        "recipeStatusDescription": "string",
+        "primaryOutputID": "01234567-89ab-cdef-0123-456789abcdef",
+        "primaryOutputDisplayID": "string",
+        "primaryOutputName": "string",
+        "primaryOutputVersion": "string",
+        "productDisplayID": "string",
+        "countryValidities": [
+          {
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "countryAssignments": [
+              {
+                "ID": "01234567-89ab-cdef-0123-456789abcdef",
+                "countryCode": "str",
+                "validity": {
+                  "value": "<Circular reference to #/components/schemas/ApiRecipeServiceV1.Validities detected>"
+                },
+                "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+              },
+              {
+                "ID": "01234567-89ab-cdef-0123-456789abcdef",
+                "countryCode": "str",
+                "validity": {
+                  "value": "<Circular reference to #/components/schemas/ApiRecipeServiceV1.Validities detected>"
+                },
+                "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+              }
+            ],
+            "countryAssignments@count": 2851.443908387702,
+            "recipeAlternativeVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiRecipeServiceV1.RecipeAlternativeVersions detected>"
+            },
+            "recipeAlternativeVersion_ID": "01234567-89ab-cdef-0123-456789abcdef"
+          },
+          {
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "countryAssignments": [
+              {
+                "ID": "01234567-89ab-cdef-0123-456789abcdef",
+                "countryCode": "str",
+                "validity": {
+                  "value": "<Circular reference to #/components/schemas/ApiRecipeServiceV1.Validities detected>"
+                },
+                "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+              },
+              {
+                "ID": "01234567-89ab-cdef-0123-456789abcdef",
+                "countryCode": "str",
+                "validity": {
+                  "value": "<Circular reference to #/components/schemas/ApiRecipeServiceV1.Validities detected>"
+                },
+                "validity_ID": "01234567-89ab-cdef-0123-456789abcdef"
+              }
+            ],
+            "countryAssignments@count": 7942.262383339541,
+            "recipeAlternativeVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiRecipeServiceV1.RecipeAlternativeVersions detected>"
+            },
+            "recipeAlternativeVersion_ID": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        ],
+        "countryValidities@count": 7577.930589878583,
+        "productCategory": {
+          "ID": "01234567-89ab-cdef-0123-456789abcdef",
+          "displayId": "string",
+          "name": "string",
+          "texts": [
+            {
+              "locale": "string",
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string"
+            },
+            {
+              "locale": "string",
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string"
+            }
+          ],
+          "texts@count": 3467.5311690419144
+        },
+        "productCategory_ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "recipeType": {
+          "ID": "01234567-89ab-cdef-0123-456789abcdef",
+          "recipeType": "string",
+          "name": "string",
+          "description": "string",
+          "texts": [
+            {
+              "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+              "locale": "string",
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string",
+              "description": "string"
+            },
+            {
+              "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+              "locale": "string",
+              "ID": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string",
+              "description": "string"
+            }
+          ],
+          "texts@count": 786.1732983599235
+        },
+        "recipeType_ID": "01234567-89ab-cdef-0123-456789abcdef",
+        "formulaItems": [
+          {
+            "value": "<Circular reference to #/components/schemas/ApiRecipeServiceV1.FormulaItems detected>"
+          },
+          {
+            "value": "<Circular reference to #/components/schemas/ApiRecipeServiceV1.FormulaItems detected>"
+          }
+        ],
+        "formulaItems@count": 5733.578257260805,
+        "productAssignment": {
+          "ID": "01234567-89ab-cdef-0123-456789abcdef",
+          "specificationVersionID": "01234567-89ab-cdef-0123-456789abcdef",
+          "product": {
+            "displayId": "string",
+            "description": "string",
+            "texts": [
+              {
+                "locale": "string",
+                "displayId": "string",
+                "description": "string"
+              },
+              {
+                "locale": "string",
+                "displayId": "string",
+                "description": "string"
+              }
+            ],
+            "texts@count": 1341.900051024748
+          },
+          "product_displayId": "string"
+        },
+        "productAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "plant": {
+          "displayId": "stri",
+          "name": "string"
+        },
+        "plant_displayId": "stri",
+        "texts": [
+          {
+            "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+            "locale": "string",
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "recipeName": "string"
+          },
+          {
+            "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+            "locale": "string",
+            "ID": "01234567-89ab-cdef-0123-456789abcdef",
+            "recipeName": "string"
+          }
+        ],
+        "texts@count": 3467.1864857176292,
+        "createdAt": "2017-04-13T15:51:04.0000000Z",
+        "createdBy": "string",
+        "modifiedAt": "2017-04-13T15:51:04.0000000Z",
+        "modifiedBy": "string"
+      }
+order: 1000

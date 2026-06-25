@@ -1,0 +1,18 @@
+$kind: http-request
+name: Returns a single legal description assigned to a composition item.
+description: Composition items can be configured to contain additional legal description texts in a chosen language, relevant to one or more countries or regions. This API returns a single legal description assigned to a composition item. The object key is the technical ID of the assignment.
+url: "{{baseUrl}}/CompositionItemLegalDescriptions({{id}})"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: $select
+    value: id,legalDescription
+    disabled: true
+    description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+  - key: $expand
+    value: compositionItem,*
+    disabled: true
+    description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+examples: ./.resources/Returns a single legal description assigned to a composition ite.resources/examples
+order: 1000

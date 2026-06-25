@@ -1,0 +1,558 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/AttributeSettings({{id}})?$select=property_id,isMultipleRowEnabled&$expand=property,attributeFields"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    - key: $select
+      value: property_id,isMultipleRowEnabled
+      description: Select properties to be returned, see [Select](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionselect)
+    - key: $expand
+      value: property,attributeFields
+      description: The value of $expand query option is a comma-separated list of navigation property names, stream property names, or $value indicating the stream content of a media-entity. The corresponding related entities and stream values will be represented inline, see [Expand](http://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html#sec_SystemQueryOptionexpand)
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "isMultipleRowEnabled": false,
+        "maxNumOfRows": 5527,
+        "attributeFields": [
+          {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "name": "string",
+            "displayId": "string",
+            "sequence": 5706,
+            "keyFigureSetting": {
+              "attributeField": {
+                "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.AttributeFields detected>"
+              },
+              "attributeField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "valueDataType": 1,
+              "isPrecisionDefined": false,
+              "decimalPrecision": 455,
+              "isUoMEnabled": true,
+              "isEnforcedUoM": false,
+              "isMinMaxTargetEnabled": false,
+              "minimumValue": 8517.98598849688,
+              "maximumValue": 1903.060205296211,
+              "minimumValuePrecision": 3788,
+              "maximumValuePrecision": 7143,
+              "isMinimumInclusiveEnabled": false,
+              "isMinimumEnabled": true,
+              "isMaximumInclusiveEnabled": false,
+              "isMaximumEnabled": true,
+              "isTargetEnabled": true,
+              "keyFigureInputFormat": 1,
+              "maximumDecimalPrecision": 3666,
+              "unitOfMeasure": {
+                "code": "str",
+                "name": "string",
+                "descr": "string",
+                "dimension": {
+                  "code": "string",
+                  "name": "string",
+                  "descr": "string"
+                },
+                "dimension_code": "string"
+              },
+              "unitOfMeasure_code": "str",
+              "dimension": {
+                "code": "string",
+                "name": "string",
+                "descr": "string"
+              },
+              "dimension_code": "string"
+            },
+            "characterBasedSetting": {
+              "attributeField": {
+                "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.AttributeFields detected>"
+              },
+              "attributeField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "maximumLength": 5830,
+              "restrictionType": 0,
+              "phraseCollection_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "referencedFieldCode": {
+                "code": "string",
+                "name": "string"
+              },
+              "referencedFieldCode_code": "string"
+            },
+            "dateTimeSetting": {
+              "attributeField": {
+                "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.AttributeFields detected>"
+              },
+              "attributeField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "dateTimeType": 1
+            },
+            "attributeSetting": {
+              "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.AttributeSettings detected>"
+            },
+            "attributeSetting_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "fieldType": {
+              "id": 6274,
+              "name": "string"
+            },
+            "fieldType_id": 1547,
+            "texts": [
+              {
+                "locale": "string",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "name": "string"
+              },
+              {
+                "locale": "string",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "name": "string"
+              }
+            ],
+            "texts@count": 3867.2614951286623
+          },
+          {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "name": "string",
+            "displayId": "string",
+            "sequence": 145,
+            "keyFigureSetting": {
+              "attributeField": {
+                "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.AttributeFields detected>"
+              },
+              "attributeField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "valueDataType": 1,
+              "isPrecisionDefined": false,
+              "decimalPrecision": 1295,
+              "isUoMEnabled": true,
+              "isEnforcedUoM": false,
+              "isMinMaxTargetEnabled": false,
+              "minimumValue": 2390.1373186517185,
+              "maximumValue": 3099.213531775973,
+              "minimumValuePrecision": 8657,
+              "maximumValuePrecision": 7947,
+              "isMinimumInclusiveEnabled": false,
+              "isMinimumEnabled": true,
+              "isMaximumInclusiveEnabled": false,
+              "isMaximumEnabled": true,
+              "isTargetEnabled": true,
+              "keyFigureInputFormat": 1,
+              "maximumDecimalPrecision": 9951,
+              "unitOfMeasure": {
+                "code": "str",
+                "name": "string",
+                "descr": "string",
+                "dimension": {
+                  "code": "string",
+                  "name": "string",
+                  "descr": "string"
+                },
+                "dimension_code": "string"
+              },
+              "unitOfMeasure_code": "str",
+              "dimension": {
+                "code": "string",
+                "name": "string",
+                "descr": "string"
+              },
+              "dimension_code": "string"
+            },
+            "characterBasedSetting": {
+              "attributeField": {
+                "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.AttributeFields detected>"
+              },
+              "attributeField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "maximumLength": 5162,
+              "restrictionType": 0,
+              "phraseCollection_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "referencedFieldCode": {
+                "code": "string",
+                "name": "string"
+              },
+              "referencedFieldCode_code": "string"
+            },
+            "dateTimeSetting": {
+              "attributeField": {
+                "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.AttributeFields detected>"
+              },
+              "attributeField_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "dateTimeType": 1
+            },
+            "attributeSetting": {
+              "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.AttributeSettings detected>"
+            },
+            "attributeSetting_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "fieldType": {
+              "id": 8286,
+              "name": "string"
+            },
+            "fieldType_id": 4080,
+            "texts": [
+              {
+                "locale": "string",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "name": "string"
+              },
+              {
+                "locale": "string",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "name": "string"
+              }
+            ],
+            "texts@count": 6800.957061035992
+          }
+        ],
+        "attributeFields@count": 5488.783879414365,
+        "property": {
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "displayId": "string",
+          "name": "string",
+          "description": "string",
+          "isAttribute": false,
+          "isComposition": false,
+          "isInformation": false,
+          "sourcePropertyId": "string",
+          "createdAt": "2017-04-13T15:51:04.0000000Z",
+          "createdBy": "string",
+          "modifiedAt": "2017-04-13T15:51:04.0000000Z",
+          "modifiedBy": "string",
+          "isNotApplicableAllowed": false,
+          "isNoDataAvailableAllowed": false,
+          "status": {
+            "code": "RELEASED",
+            "name": "string"
+          },
+          "status_code": "RELEASED",
+          "attributeSetting": {
+            "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.AttributeSettings detected>"
+          },
+          "compositionSetting": {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "isValueEnabled": false,
+            "isTargetEnabled": false,
+            "isUoMEnabled": false,
+            "isSourceEnabled": false,
+            "isCommentEnabled": false,
+            "isMethodEnabled": false,
+            "isCoAEnabled": false,
+            "isMinimumEnabled": false,
+            "isMaximumEnabled": false,
+            "isMinInclusiveEnabled": false,
+            "isMaxInclusiveEnabled": false,
+            "referenceQuantityUoMType": 1,
+            "referenceQuantityValue": 7176.458148350957,
+            "valueQualifierGroup_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "qualitativeStatementGroup_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "roleGroup_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "referenceQuantityValuePrecision": 5106,
+            "referenceQuantityValueV2": 7684.773218529299,
+            "compositionConstraint": {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "constraintType": 1,
+              "isSpecificationTypeConstraintDisabled": false,
+              "specificationTypeConstraint": [
+                {
+                  "compositionConstraint": {
+                    "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.CompositionConstraints detected>"
+                  },
+                  "compositionConstraint_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "specificationType_id": "01234567-89ab-cdef-0123-456789abcdef"
+                },
+                {
+                  "compositionConstraint": {
+                    "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.CompositionConstraints detected>"
+                  },
+                  "compositionConstraint_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "specificationType_id": "01234567-89ab-cdef-0123-456789abcdef"
+                }
+              ],
+              "specificationTypeConstraint@count": 8908.068392708667,
+              "compositionItemConstraint": {
+                "compositionConstraint": {
+                  "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.CompositionConstraints detected>"
+                },
+                "compositionConstraint_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "compositionItemType_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "compositionGroup_id": "01234567-89ab-cdef-0123-456789abcdef"
+              },
+              "compositionSetting": {
+                "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.CompositionSettings detected>"
+              },
+              "compositionSetting_id": "01234567-89ab-cdef-0123-456789abcdef"
+            },
+            "referenceQuantityUoM": {
+              "code": "str",
+              "name": "string",
+              "descr": "string",
+              "dimension": {
+                "code": "string",
+                "name": "string",
+                "descr": "string"
+              },
+              "dimension_code": "string"
+            },
+            "referenceQuantityUoM_code": "str",
+            "property": {
+              "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.Properties detected>"
+            },
+            "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "compositionFields": [
+              {
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "name": "string",
+                "displayId": "string",
+                "sequence": 417,
+                "compositionKeyFigureSetting": {
+                  "compositionField": {
+                    "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.CompositionFields detected>"
+                  },
+                  "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "valueDataType": 1,
+                  "isPrecisionDefined": false,
+                  "decimalPrecision": 7192,
+                  "isUoMEnabled": true,
+                  "isEnforcedUoM": false,
+                  "isMinMaxTargetEnabled": false,
+                  "minimumValue": 5137.447010454811,
+                  "maximumValue": 8650.018568759384,
+                  "minimumValuePrecision": 607,
+                  "maximumValuePrecision": 9941,
+                  "isMinimumInclusiveEnabled": false,
+                  "isMinimumEnabled": true,
+                  "isMaximumInclusiveEnabled": false,
+                  "isMaximumEnabled": true,
+                  "isTargetEnabled": true,
+                  "keyFigureInputFormat": 1,
+                  "maximumDecimalPrecision": 1532,
+                  "unitOfMeasure": {
+                    "code": "str",
+                    "name": "string",
+                    "descr": "string",
+                    "dimension": {
+                      "code": "string",
+                      "name": "string",
+                      "descr": "string"
+                    },
+                    "dimension_code": "string"
+                  },
+                  "unitOfMeasure_code": "str",
+                  "dimension": {
+                    "code": "string",
+                    "name": "string",
+                    "descr": "string"
+                  },
+                  "dimension_code": "string"
+                },
+                "compositionCharacterBasedSetting": {
+                  "compositionField": {
+                    "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.CompositionFields detected>"
+                  },
+                  "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "maximumLength": 2143,
+                  "restrictionType": 0,
+                  "phraseCollection_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "referencedFieldCode": {
+                    "code": "string",
+                    "name": "string"
+                  },
+                  "referencedFieldCode_code": "string"
+                },
+                "compositionDateTimeSetting": {
+                  "compositionField": {
+                    "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.CompositionFields detected>"
+                  },
+                  "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "dateTimeType": 1
+                },
+                "compositionSetting": {
+                  "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.CompositionSettings detected>"
+                },
+                "compositionSetting_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "fieldType": {
+                  "id": 4554,
+                  "name": "string"
+                },
+                "fieldType_id": 9384,
+                "texts": [
+                  {
+                    "locale": "string",
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "name": "string"
+                  },
+                  {
+                    "locale": "string",
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "name": "string"
+                  }
+                ],
+                "texts@count": 7661.760999694183
+              },
+              {
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "name": "string",
+                "displayId": "string",
+                "sequence": 271,
+                "compositionKeyFigureSetting": {
+                  "compositionField": {
+                    "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.CompositionFields detected>"
+                  },
+                  "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "valueDataType": 2,
+                  "isPrecisionDefined": false,
+                  "decimalPrecision": 2744,
+                  "isUoMEnabled": true,
+                  "isEnforcedUoM": false,
+                  "isMinMaxTargetEnabled": false,
+                  "minimumValue": 2220.9856959975996,
+                  "maximumValue": 1974.0690973968524,
+                  "minimumValuePrecision": 268,
+                  "maximumValuePrecision": 9546,
+                  "isMinimumInclusiveEnabled": false,
+                  "isMinimumEnabled": true,
+                  "isMaximumInclusiveEnabled": false,
+                  "isMaximumEnabled": true,
+                  "isTargetEnabled": true,
+                  "keyFigureInputFormat": 1,
+                  "maximumDecimalPrecision": 6775,
+                  "unitOfMeasure": {
+                    "code": "str",
+                    "name": "string",
+                    "descr": "string",
+                    "dimension": {
+                      "code": "string",
+                      "name": "string",
+                      "descr": "string"
+                    },
+                    "dimension_code": "string"
+                  },
+                  "unitOfMeasure_code": "str",
+                  "dimension": {
+                    "code": "string",
+                    "name": "string",
+                    "descr": "string"
+                  },
+                  "dimension_code": "string"
+                },
+                "compositionCharacterBasedSetting": {
+                  "compositionField": {
+                    "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.CompositionFields detected>"
+                  },
+                  "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "maximumLength": 7721,
+                  "restrictionType": 0,
+                  "phraseCollection_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "referencedFieldCode": {
+                    "code": "string",
+                    "name": "string"
+                  },
+                  "referencedFieldCode_code": "string"
+                },
+                "compositionDateTimeSetting": {
+                  "compositionField": {
+                    "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.CompositionFields detected>"
+                  },
+                  "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "dateTimeType": 1
+                },
+                "compositionSetting": {
+                  "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.CompositionSettings detected>"
+                },
+                "compositionSetting_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "fieldType": {
+                  "id": 9492,
+                  "name": "string"
+                },
+                "fieldType_id": 4250,
+                "texts": [
+                  {
+                    "locale": "string",
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "name": "string"
+                  },
+                  {
+                    "locale": "string",
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "name": "string"
+                  }
+                ],
+                "texts@count": 8973.213681852334
+              }
+            ],
+            "compositionFields@count": 2043.2554440707206
+          },
+          "texts": [
+            {
+              "locale": "string",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string",
+              "description": "string"
+            },
+            {
+              "locale": "string",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string",
+              "description": "string"
+            }
+          ],
+          "texts@count": 2598.2493844767764,
+          "assignedValidities": [
+            {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "assignedValidity": {
+                "code": "string",
+                "name": "string"
+              },
+              "assignedValidity_code": "string",
+              "assignedProperty": {
+                "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.Properties detected>"
+              },
+              "assignedProperty_id": "01234567-89ab-cdef-0123-456789abcdef"
+            },
+            {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "assignedValidity": {
+                "code": "string",
+                "name": "string"
+              },
+              "assignedValidity_code": "string",
+              "assignedProperty": {
+                "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.Properties detected>"
+              },
+              "assignedProperty_id": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          ],
+          "assignedValidities@count": 3611.6350145608967,
+          "assignedUsageTypes": [
+            {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "assignedUsageType": {
+                "code": "string",
+                "name": "string"
+              },
+              "assignedUsageType_code": "string",
+              "assignedProperty": {
+                "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.Properties detected>"
+              },
+              "assignedProperty_id": "01234567-89ab-cdef-0123-456789abcdef"
+            },
+            {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "assignedUsageType": {
+                "code": "string",
+                "name": "string"
+              },
+              "assignedUsageType_code": "string",
+              "assignedProperty": {
+                "value": "<Circular reference to #/components/schemas/ApiPropertyConfigurationServiceV1.Properties detected>"
+              },
+              "assignedProperty_id": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          ],
+          "assignedUsageTypes@count": 7150.780762457126
+        },
+        "property_id": "01234567-89ab-cdef-0123-456789abcdef"
+      }
+order: 1000

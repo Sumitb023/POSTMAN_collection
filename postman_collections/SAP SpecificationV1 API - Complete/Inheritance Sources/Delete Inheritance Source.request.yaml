@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersionInheritanceSources({{inheritanceSourceId}})"
+method: DELETE
+headers:
+  Accept: "{{accept_header}}"
+order: 5000

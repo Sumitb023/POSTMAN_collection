@@ -1,0 +1,3084 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/SpecificationVersions({{id}})/ApiSpecificationServiceV1.copyToNewSpecification"
+  method: POST
+  headers:
+    Content-Type: application/json
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "displayId": "string",
+        "name": "string"
+      }
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "id": "01234567-89ab-cdef-0123-456789abcdef",
+        "displayId": "string",
+        "thumbnail": {
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "thumbnail": "string",
+          "specificationVersion": {
+            "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+          }
+        },
+        "version": "string",
+        "specification_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "name": "string",
+        "copiedFromVersion": {
+          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+        },
+        "copiedFromVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "createdAt": "2017-04-13T15:51:04.0000000Z",
+        "createdBy": "string",
+        "modifiedAt": "2017-04-13T15:51:04.0000000Z",
+        "modifiedBy": "string",
+        "dataLoadedFromS4SpecificationDisplayId": "string",
+        "reasonForNewVersion": "string",
+        "baseUnitOfMeasure": {
+          "code": "str",
+          "name": "string",
+          "descr": "string",
+          "dimension": {
+            "code": "string",
+            "name": "string",
+            "descr": "string"
+          },
+          "dimension_code": "string"
+        },
+        "baseUnitOfMeasure_code": "str",
+        "alternativeUnitsOfMeasure": [
+          {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "specificationVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+            },
+            "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "targetUnitOfMeasure": {
+              "code": "str",
+              "name": "string",
+              "descr": "string",
+              "dimension": {
+                "code": "string",
+                "name": "string",
+                "descr": "string"
+              },
+              "dimension_code": "string"
+            },
+            "targetUnitOfMeasure_code": "str",
+            "numerator": 66430,
+            "denominator": -73998
+          },
+          {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "specificationVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+            },
+            "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "targetUnitOfMeasure": {
+              "code": "str",
+              "name": "string",
+              "descr": "string",
+              "dimension": {
+                "code": "string",
+                "name": "string",
+                "descr": "string"
+              },
+              "dimension_code": "string"
+            },
+            "targetUnitOfMeasure_code": "str",
+            "numerator": 96107,
+            "denominator": 31526
+          }
+        ],
+        "alternativeUnitsOfMeasure@count": 3537.2040982437156,
+        "businessStatus": {
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "displayId": "string",
+          "description": "string",
+          "statusType": "InWork"
+        },
+        "businessStatus_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "specificationType": {
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "displayId": "string",
+          "name": "string",
+          "statusCode": "RELEASED",
+          "isProductMasterLinkEnabled": false,
+          "isLockedForUsers": false,
+          "isHeaderLockedForUsers": false,
+          "isProductCategoryAssignmentMandatory": false,
+          "isReasonForNewVersionEnabled": false,
+          "isReasonForNewVersionMandatory": false,
+          "isAlternativeUnitsEnabled": false,
+          "isAutomaticNumberingActivated": false,
+          "businessStatusProfile": {
+            "displayId": "string",
+            "objectTypeCode": "SPEC",
+            "description": "string"
+          },
+          "businessStatusProfile_displayId": "string",
+          "businessStatusProfile_objectTypeCode": "SPEC",
+          "texts": [
+            {
+              "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+              "locale": "string",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string"
+            },
+            {
+              "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+              "locale": "string",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string"
+            }
+          ],
+          "texts@count": 4845.948207781516,
+          "allowedProductCategoryAssignments": [
+            {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "specificationType": {
+                "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationTypes detected>"
+              },
+              "specificationType_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "productCategoryNode": {
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "displayId": "string",
+                "name": "string",
+                "texts": [
+                  {
+                    "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                    "locale": "string",
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "name": "string"
+                  },
+                  {
+                    "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                    "locale": "string",
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "name": "string"
+                  }
+                ],
+                "texts@count": 7577.800188696642
+              },
+              "productCategoryNode_id": "01234567-89ab-cdef-0123-456789abcdef"
+            },
+            {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "specificationType": {
+                "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationTypes detected>"
+              },
+              "specificationType_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "productCategoryNode": {
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "displayId": "string",
+                "name": "string",
+                "texts": [
+                  {
+                    "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                    "locale": "string",
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "name": "string"
+                  },
+                  {
+                    "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                    "locale": "string",
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "name": "string"
+                  }
+                ],
+                "texts@count": 7793.470671711432
+              },
+              "productCategoryNode_id": "01234567-89ab-cdef-0123-456789abcdef"
+            }
+          ],
+          "allowedProductCategoryAssignments@count": 699.988834471581
+        },
+        "specificationType_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "productCategoryNode": {
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "displayId": "string",
+          "name": "string",
+          "texts": [
+            {
+              "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+              "locale": "string",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string"
+            },
+            {
+              "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+              "locale": "string",
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string"
+            }
+          ],
+          "texts@count": 3677.187081593535
+        },
+        "productCategoryNode_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "propertyInstanceAssignments": [
+          {
+            "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "instanceAssignmentPosition": 0,
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "specificationVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+            },
+            "propertyInstance": {
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "instanceAssignmentPosition": 0,
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "specificationVersion": {
+                "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+              },
+              "isNotApplicable": false,
+              "isNoDataAvailable": false,
+              "propertyInstanceAssignments": [
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstanceAssignments detected>"
+                },
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstanceAssignments detected>"
+                }
+              ],
+              "propertyInstanceAssignments@count": 6866.4696885813855,
+              "attributePropertyRows": [
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.AttributePropertyRows detected>"
+                },
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.AttributePropertyRows detected>"
+                }
+              ],
+              "attributePropertyRows@count": 2241.75730639233,
+              "propertyCompositionItems": [
+                {
+                  "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "instanceAssignmentPosition": 0,
+                  "compositionItemPosition": 0,
+                  "id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "specificationVersion": {
+                    "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                  },
+                  "specification_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "compositionItem": {
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "name": "string",
+                    "defaultUom": {
+                      "code": "str",
+                      "name": "string",
+                      "descr": "string",
+                      "dimension": {
+                        "code": "string",
+                        "name": "string",
+                        "descr": "string"
+                      },
+                      "dimension_code": "string"
+                    },
+                    "defaultUom_code": "str",
+                    "texts": [
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "name": "string"
+                      },
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "name": "string"
+                      }
+                    ],
+                    "texts@count": 2083.507308664192
+                  },
+                  "compositionItem_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "minimumValue": 1406.1598998660686,
+                  "minimumScale": 4718,
+                  "isMinimumBoundaryExclusive": true,
+                  "targetValue": 2404.07179742112,
+                  "targetScale": 30,
+                  "value": 3036.5815165716795,
+                  "scale": 943,
+                  "maximumValue": 2137.085065372744,
+                  "maximumScale": 5113,
+                  "isMaximumBoundaryExclusive": false,
+                  "unitOfMeasure": {
+                    "code": "str",
+                    "name": "string",
+                    "descr": "string",
+                    "dimension": {
+                      "code": "string",
+                      "name": "string",
+                      "descr": "string"
+                    },
+                    "dimension_code": "string"
+                  },
+                  "unitOfMeasure_code": "str",
+                  "role": {
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "name": "string",
+                    "texts": [
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string",
+                        "description": "string"
+                      },
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string",
+                        "description": "string"
+                      }
+                    ],
+                    "texts@count": 6434.622095134154
+                  },
+                  "role_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "qualitativeStatement": {
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "name": "string",
+                    "texts": [
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string"
+                      },
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string"
+                      }
+                    ],
+                    "texts@count": 9907.769989526689
+                  },
+                  "qualitativeStatement_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "valueQualifier": {
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "name": "string",
+                    "texts": [
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string"
+                      },
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string"
+                      }
+                    ],
+                    "texts@count": 4284.547762582872
+                  },
+                  "valueQualifier_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "propertyInstance_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "propertyInstance": {
+                    "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstances detected>"
+                  },
+                  "compositionItemEnhancementRow": {
+                    "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "instanceAssignmentPosition": 0,
+                    "attributeRowPosition": 0,
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "specificationVersion": {
+                      "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                    },
+                    "propertyInstance_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "propertyInstance": {
+                      "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstances detected>"
+                    },
+                    "propertyCompositionItem_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "propertyCompositionItem": {
+                      "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyCompositionItems detected>"
+                    },
+                    "compositionKeyFigureValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 6205
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": 4166.239449928563,
+                        "minimumValue": 3345.6270376998978,
+                        "targetValue": 7151.7360091275,
+                        "maximumValue": 5268.176004484568,
+                        "scale": 8406,
+                        "minimumScale": 8102,
+                        "targetScale": 9958,
+                        "maximumScale": 7228,
+                        "unitOfMeasure": {
+                          "code": "str",
+                          "name": "string",
+                          "descr": "string",
+                          "dimension": {
+                            "code": "string",
+                            "name": "string",
+                            "descr": "string"
+                          },
+                          "dimension_code": "string"
+                        },
+                        "unitOfMeasure_code": "str",
+                        "isMinimumBoundaryExclusive": true,
+                        "isMaximumBoundaryExclusive": true,
+                        "keyFigureAsExpression": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 3147
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": 4129.924556659079,
+                        "minimumValue": 2397.0303740759196,
+                        "targetValue": 8657.410218226154,
+                        "maximumValue": 8269.684918452163,
+                        "scale": 2203,
+                        "minimumScale": 515,
+                        "targetScale": 2195,
+                        "maximumScale": 5969,
+                        "unitOfMeasure": {
+                          "code": "str",
+                          "name": "string",
+                          "descr": "string",
+                          "dimension": {
+                            "code": "string",
+                            "name": "string",
+                            "descr": "string"
+                          },
+                          "dimension_code": "string"
+                        },
+                        "unitOfMeasure_code": "str",
+                        "isMinimumBoundaryExclusive": false,
+                        "isMaximumBoundaryExclusive": false,
+                        "keyFigureAsExpression": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionKeyFigureValues@count": 5832.216998109131,
+                    "compositionCharacterValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 7081
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 9392
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionCharacterValues@count": 972.5691894710786,
+                    "compositionCountryValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 824
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "country": {
+                          "code": "st",
+                          "name": "string"
+                        },
+                        "country_code": "st",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 8233
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "country": {
+                          "code": "st",
+                          "name": "string"
+                        },
+                        "country_code": "st",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionCountryValues@count": 4871.37083641984,
+                    "compositionPhraseValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 3674
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 5201
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionPhraseValues@count": 9844.031484376384,
+                    "compositionBooleanValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 2462
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": true,
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 7083
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": true,
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionBooleanValues@count": 2628.7313667743974,
+                    "compositionUtcDateTimeValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 8439
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": "2017-04-13T15:51:04.0000000Z",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 5476
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": "2017-04-13T15:51:04.0000000Z",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionUtcDateTimeValues@count": 7537.111352137084,
+                    "compositionUrlValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 790
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "name": "string",
+                        "value": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 4063
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "name": "string",
+                        "value": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionUrlValues@count": 1858.8307361231116
+                  },
+                  "valueAsExpression": "string",
+                  "comment": "string",
+                  "currentReleasedSpecificationVersions": [
+                    {
+                      "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "instanceAssignmentPosition": 0,
+                      "compositionItemPosition": 0,
+                      "specificationVersion": {
+                        "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                      },
+                      "compositionItemSpecificationVersionId": "01234567-89ab-cdef-0123-456789abcdef",
+                      "displayId": "string",
+                      "version": "string",
+                      "name": "string",
+                      "businessStatus": {
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "displayId": "string",
+                        "description": "string",
+                        "statusType": "Rejected"
+                      },
+                      "businessStatus_id": "01234567-89ab-cdef-0123-456789abcdef"
+                    },
+                    {
+                      "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "instanceAssignmentPosition": 0,
+                      "compositionItemPosition": 0,
+                      "specificationVersion": {
+                        "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                      },
+                      "compositionItemSpecificationVersionId": "01234567-89ab-cdef-0123-456789abcdef",
+                      "displayId": "string",
+                      "version": "string",
+                      "name": "string",
+                      "businessStatus": {
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "displayId": "string",
+                        "description": "string",
+                        "statusType": "ForReview"
+                      },
+                      "businessStatus_id": "01234567-89ab-cdef-0123-456789abcdef"
+                    }
+                  ],
+                  "currentReleasedSpecificationVersions@count": 1197.976339432818,
+                  "fixedSpecificationVersion": {
+                    "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "instanceAssignmentPosition": 0,
+                    "compositionItemPosition": 0,
+                    "specification_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "specificationVersion": {
+                      "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                    },
+                    "compositionItemSpecificationVersionId": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "version": "string",
+                    "name": "string",
+                    "businessStatus": {
+                      "id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "displayId": "string",
+                      "description": "string",
+                      "statusType": "Obsolete"
+                    },
+                    "businessStatus_id": "01234567-89ab-cdef-0123-456789abcdef"
+                  }
+                },
+                {
+                  "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "instanceAssignmentPosition": 0,
+                  "compositionItemPosition": 0,
+                  "id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "specificationVersion": {
+                    "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                  },
+                  "specification_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "compositionItem": {
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "name": "string",
+                    "defaultUom": {
+                      "code": "str",
+                      "name": "string",
+                      "descr": "string",
+                      "dimension": {
+                        "code": "string",
+                        "name": "string",
+                        "descr": "string"
+                      },
+                      "dimension_code": "string"
+                    },
+                    "defaultUom_code": "str",
+                    "texts": [
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "name": "string"
+                      },
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "name": "string"
+                      }
+                    ],
+                    "texts@count": 3311.3041823152244
+                  },
+                  "compositionItem_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "minimumValue": 1950.0904706425617,
+                  "minimumScale": 3257,
+                  "isMinimumBoundaryExclusive": false,
+                  "targetValue": 2968.224893095212,
+                  "targetScale": 5693,
+                  "value": 6563.148817497419,
+                  "scale": 7451,
+                  "maximumValue": 8906.536729711586,
+                  "maximumScale": 5419,
+                  "isMaximumBoundaryExclusive": false,
+                  "unitOfMeasure": {
+                    "code": "str",
+                    "name": "string",
+                    "descr": "string",
+                    "dimension": {
+                      "code": "string",
+                      "name": "string",
+                      "descr": "string"
+                    },
+                    "dimension_code": "string"
+                  },
+                  "unitOfMeasure_code": "str",
+                  "role": {
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "name": "string",
+                    "texts": [
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string",
+                        "description": "string"
+                      },
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string",
+                        "description": "string"
+                      }
+                    ],
+                    "texts@count": 6369.488139313871
+                  },
+                  "role_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "qualitativeStatement": {
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "name": "string",
+                    "texts": [
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string"
+                      },
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string"
+                      }
+                    ],
+                    "texts@count": 9238.73848996803
+                  },
+                  "qualitativeStatement_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "valueQualifier": {
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "name": "string",
+                    "texts": [
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string"
+                      },
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string"
+                      }
+                    ],
+                    "texts@count": 3521.993685773378
+                  },
+                  "valueQualifier_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "propertyInstance_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "propertyInstance": {
+                    "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstances detected>"
+                  },
+                  "compositionItemEnhancementRow": {
+                    "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "instanceAssignmentPosition": 0,
+                    "attributeRowPosition": 0,
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "specificationVersion": {
+                      "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                    },
+                    "propertyInstance_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "propertyInstance": {
+                      "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstances detected>"
+                    },
+                    "propertyCompositionItem_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "propertyCompositionItem": {
+                      "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyCompositionItems detected>"
+                    },
+                    "compositionKeyFigureValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 6727
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": 5778.537343831008,
+                        "minimumValue": 511.01926064546666,
+                        "targetValue": 3474.987546099802,
+                        "maximumValue": 9336.175482610099,
+                        "scale": 6275,
+                        "minimumScale": 5992,
+                        "targetScale": 7035,
+                        "maximumScale": 3826,
+                        "unitOfMeasure": {
+                          "code": "str",
+                          "name": "string",
+                          "descr": "string",
+                          "dimension": {
+                            "code": "string",
+                            "name": "string",
+                            "descr": "string"
+                          },
+                          "dimension_code": "string"
+                        },
+                        "unitOfMeasure_code": "str",
+                        "isMinimumBoundaryExclusive": false,
+                        "isMaximumBoundaryExclusive": true,
+                        "keyFigureAsExpression": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 9880
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": 2478.5955739158976,
+                        "minimumValue": 3075.7460883316285,
+                        "targetValue": 6906.52475442415,
+                        "maximumValue": 494.54175783291595,
+                        "scale": 7478,
+                        "minimumScale": 2835,
+                        "targetScale": 6473,
+                        "maximumScale": 7287,
+                        "unitOfMeasure": {
+                          "code": "str",
+                          "name": "string",
+                          "descr": "string",
+                          "dimension": {
+                            "code": "string",
+                            "name": "string",
+                            "descr": "string"
+                          },
+                          "dimension_code": "string"
+                        },
+                        "unitOfMeasure_code": "str",
+                        "isMinimumBoundaryExclusive": false,
+                        "isMaximumBoundaryExclusive": true,
+                        "keyFigureAsExpression": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionKeyFigureValues@count": 3871.7865860181923,
+                    "compositionCharacterValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 9483
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 2313
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionCharacterValues@count": 1314.4417912609663,
+                    "compositionCountryValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 1384
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "country": {
+                          "code": "st",
+                          "name": "string"
+                        },
+                        "country_code": "st",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 5213
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "country": {
+                          "code": "st",
+                          "name": "string"
+                        },
+                        "country_code": "st",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionCountryValues@count": 8817.667264669144,
+                    "compositionPhraseValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 2446
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 1375
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionPhraseValues@count": 5900.765893101554,
+                    "compositionBooleanValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 1104
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": false,
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 1983
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": false,
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionBooleanValues@count": 1550.3646571999352,
+                    "compositionUtcDateTimeValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 2264
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": "2017-04-13T15:51:04.0000000Z",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 8719
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": "2017-04-13T15:51:04.0000000Z",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionUtcDateTimeValues@count": 286.1634771983501,
+                    "compositionUrlValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 623
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "name": "string",
+                        "value": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 5570
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "name": "string",
+                        "value": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionUrlValues@count": 9708.408193023864
+                  },
+                  "valueAsExpression": "string",
+                  "comment": "string",
+                  "currentReleasedSpecificationVersions": [
+                    {
+                      "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "instanceAssignmentPosition": 0,
+                      "compositionItemPosition": 0,
+                      "specificationVersion": {
+                        "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                      },
+                      "compositionItemSpecificationVersionId": "01234567-89ab-cdef-0123-456789abcdef",
+                      "displayId": "string",
+                      "version": "string",
+                      "name": "string",
+                      "businessStatus": {
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "displayId": "string",
+                        "description": "string",
+                        "statusType": "Initial"
+                      },
+                      "businessStatus_id": "01234567-89ab-cdef-0123-456789abcdef"
+                    },
+                    {
+                      "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "instanceAssignmentPosition": 0,
+                      "compositionItemPosition": 0,
+                      "specificationVersion": {
+                        "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                      },
+                      "compositionItemSpecificationVersionId": "01234567-89ab-cdef-0123-456789abcdef",
+                      "displayId": "string",
+                      "version": "string",
+                      "name": "string",
+                      "businessStatus": {
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "displayId": "string",
+                        "description": "string",
+                        "statusType": "ForReview"
+                      },
+                      "businessStatus_id": "01234567-89ab-cdef-0123-456789abcdef"
+                    }
+                  ],
+                  "currentReleasedSpecificationVersions@count": 1195.9031923827179,
+                  "fixedSpecificationVersion": {
+                    "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "instanceAssignmentPosition": 0,
+                    "compositionItemPosition": 0,
+                    "specification_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "specificationVersion": {
+                      "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                    },
+                    "compositionItemSpecificationVersionId": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "version": "string",
+                    "name": "string",
+                    "businessStatus": {
+                      "id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "displayId": "string",
+                      "description": "string",
+                      "statusType": "Initial"
+                    },
+                    "businessStatus_id": "01234567-89ab-cdef-0123-456789abcdef"
+                  }
+                }
+              ],
+              "propertyCompositionItems@count": 9063.815798122783,
+              "informationPropertyContent": {
+                "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "instanceAssignmentPosition": 0,
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "specificationVersion": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                },
+                "propertyInstance_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "propertyInstance": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstances detected>"
+                },
+                "inlineDocumentation": "string"
+              }
+            },
+            "propertyInstance_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "isNotApplicable": false,
+            "isNoDataAvailable": false,
+            "plantValidities": [
+              {
+                "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "instanceAssignmentPosition": 0,
+                "plant_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "specificationVersion": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                },
+                "propertyInstanceAssignment": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstanceAssignments detected>"
+                },
+                "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "sortOrder": 0
+              },
+              {
+                "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "instanceAssignmentPosition": 0,
+                "plant_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "specificationVersion": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                },
+                "propertyInstanceAssignment": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstanceAssignments detected>"
+                },
+                "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "sortOrder": 0
+              }
+            ],
+            "plantValidities@count": 3173.994206481471,
+            "countryValidities": [
+              {
+                "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "instanceAssignmentPosition": 0,
+                "country": {
+                  "code": "st",
+                  "name": "string"
+                },
+                "country_code": "st",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "specificationVersion": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                },
+                "propertyInstanceAssignment": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstanceAssignments detected>"
+                },
+                "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "sortOrder": 0
+              },
+              {
+                "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "instanceAssignmentPosition": 0,
+                "country": {
+                  "code": "st",
+                  "name": "string"
+                },
+                "country_code": "st",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "specificationVersion": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                },
+                "propertyInstanceAssignment": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstanceAssignments detected>"
+                },
+                "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "sortOrder": 0
+              }
+            ],
+            "countryValidities@count": 7779.226767423365
+          },
+          {
+            "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "instanceAssignmentPosition": 0,
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "specificationVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+            },
+            "propertyInstance": {
+              "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+              "instanceAssignmentPosition": 0,
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "specificationVersion": {
+                "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+              },
+              "isNotApplicable": false,
+              "isNoDataAvailable": false,
+              "propertyInstanceAssignments": [
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstanceAssignments detected>"
+                },
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstanceAssignments detected>"
+                }
+              ],
+              "propertyInstanceAssignments@count": 4158.765805265461,
+              "attributePropertyRows": [
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.AttributePropertyRows detected>"
+                },
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.AttributePropertyRows detected>"
+                }
+              ],
+              "attributePropertyRows@count": 5952.3732904768785,
+              "propertyCompositionItems": [
+                {
+                  "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "instanceAssignmentPosition": 0,
+                  "compositionItemPosition": 0,
+                  "id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "specificationVersion": {
+                    "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                  },
+                  "specification_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "compositionItem": {
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "name": "string",
+                    "defaultUom": {
+                      "code": "str",
+                      "name": "string",
+                      "descr": "string",
+                      "dimension": {
+                        "code": "string",
+                        "name": "string",
+                        "descr": "string"
+                      },
+                      "dimension_code": "string"
+                    },
+                    "defaultUom_code": "str",
+                    "texts": [
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "name": "string"
+                      },
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "name": "string"
+                      }
+                    ],
+                    "texts@count": 6665.673513659995
+                  },
+                  "compositionItem_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "minimumValue": 474.4102197537426,
+                  "minimumScale": 3505,
+                  "isMinimumBoundaryExclusive": false,
+                  "targetValue": 8898.850038344603,
+                  "targetScale": 9263,
+                  "value": 884.1416978834005,
+                  "scale": 4917,
+                  "maximumValue": 4554.586564272911,
+                  "maximumScale": 8445,
+                  "isMaximumBoundaryExclusive": true,
+                  "unitOfMeasure": {
+                    "code": "str",
+                    "name": "string",
+                    "descr": "string",
+                    "dimension": {
+                      "code": "string",
+                      "name": "string",
+                      "descr": "string"
+                    },
+                    "dimension_code": "string"
+                  },
+                  "unitOfMeasure_code": "str",
+                  "role": {
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "name": "string",
+                    "texts": [
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string",
+                        "description": "string"
+                      },
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string",
+                        "description": "string"
+                      }
+                    ],
+                    "texts@count": 4135.652493812164
+                  },
+                  "role_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "qualitativeStatement": {
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "name": "string",
+                    "texts": [
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string"
+                      },
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string"
+                      }
+                    ],
+                    "texts@count": 7053.224654757939
+                  },
+                  "qualitativeStatement_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "valueQualifier": {
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "name": "string",
+                    "texts": [
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string"
+                      },
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string"
+                      }
+                    ],
+                    "texts@count": 3498.1192040122587
+                  },
+                  "valueQualifier_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "propertyInstance_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "propertyInstance": {
+                    "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstances detected>"
+                  },
+                  "compositionItemEnhancementRow": {
+                    "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "instanceAssignmentPosition": 0,
+                    "attributeRowPosition": 0,
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "specificationVersion": {
+                      "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                    },
+                    "propertyInstance_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "propertyInstance": {
+                      "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstances detected>"
+                    },
+                    "propertyCompositionItem_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "propertyCompositionItem": {
+                      "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyCompositionItems detected>"
+                    },
+                    "compositionKeyFigureValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 8483
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": 2456.3978905545096,
+                        "minimumValue": 5966.073027336897,
+                        "targetValue": 4409.2195065853775,
+                        "maximumValue": 7677.931640512156,
+                        "scale": 1385,
+                        "minimumScale": 4128,
+                        "targetScale": 2289,
+                        "maximumScale": 2730,
+                        "unitOfMeasure": {
+                          "code": "str",
+                          "name": "string",
+                          "descr": "string",
+                          "dimension": {
+                            "code": "string",
+                            "name": "string",
+                            "descr": "string"
+                          },
+                          "dimension_code": "string"
+                        },
+                        "unitOfMeasure_code": "str",
+                        "isMinimumBoundaryExclusive": false,
+                        "isMaximumBoundaryExclusive": true,
+                        "keyFigureAsExpression": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 5929
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": 7256.574850877376,
+                        "minimumValue": 6936.112662852843,
+                        "targetValue": 2259.570096304714,
+                        "maximumValue": 3558.6629838690246,
+                        "scale": 5831,
+                        "minimumScale": 6240,
+                        "targetScale": 7583,
+                        "maximumScale": 795,
+                        "unitOfMeasure": {
+                          "code": "str",
+                          "name": "string",
+                          "descr": "string",
+                          "dimension": {
+                            "code": "string",
+                            "name": "string",
+                            "descr": "string"
+                          },
+                          "dimension_code": "string"
+                        },
+                        "unitOfMeasure_code": "str",
+                        "isMinimumBoundaryExclusive": false,
+                        "isMaximumBoundaryExclusive": true,
+                        "keyFigureAsExpression": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionKeyFigureValues@count": 4368.642702476296,
+                    "compositionCharacterValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 7942
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 4119
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionCharacterValues@count": 3977.773083013624,
+                    "compositionCountryValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 1512
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "country": {
+                          "code": "st",
+                          "name": "string"
+                        },
+                        "country_code": "st",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 1161
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "country": {
+                          "code": "st",
+                          "name": "string"
+                        },
+                        "country_code": "st",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionCountryValues@count": 8437.8693788388,
+                    "compositionPhraseValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 4318
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 4737
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionPhraseValues@count": 8007.927400582921,
+                    "compositionBooleanValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 9299
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": false,
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 7770
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": true,
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionBooleanValues@count": 35.75854039600146,
+                    "compositionUtcDateTimeValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 4300
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": "2017-04-13T15:51:04.0000000Z",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 1937
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": "2017-04-13T15:51:04.0000000Z",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionUtcDateTimeValues@count": 6557.285031780165,
+                    "compositionUrlValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 4315
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "name": "string",
+                        "value": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 5106
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "name": "string",
+                        "value": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionUrlValues@count": 5521.993805366378
+                  },
+                  "valueAsExpression": "string",
+                  "comment": "string",
+                  "currentReleasedSpecificationVersions": [
+                    {
+                      "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "instanceAssignmentPosition": 0,
+                      "compositionItemPosition": 0,
+                      "specificationVersion": {
+                        "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                      },
+                      "compositionItemSpecificationVersionId": "01234567-89ab-cdef-0123-456789abcdef",
+                      "displayId": "string",
+                      "version": "string",
+                      "name": "string",
+                      "businessStatus": {
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "displayId": "string",
+                        "description": "string",
+                        "statusType": "InWork"
+                      },
+                      "businessStatus_id": "01234567-89ab-cdef-0123-456789abcdef"
+                    },
+                    {
+                      "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "instanceAssignmentPosition": 0,
+                      "compositionItemPosition": 0,
+                      "specificationVersion": {
+                        "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                      },
+                      "compositionItemSpecificationVersionId": "01234567-89ab-cdef-0123-456789abcdef",
+                      "displayId": "string",
+                      "version": "string",
+                      "name": "string",
+                      "businessStatus": {
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "displayId": "string",
+                        "description": "string",
+                        "statusType": "Rejected"
+                      },
+                      "businessStatus_id": "01234567-89ab-cdef-0123-456789abcdef"
+                    }
+                  ],
+                  "currentReleasedSpecificationVersions@count": 7561.776288016302,
+                  "fixedSpecificationVersion": {
+                    "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "instanceAssignmentPosition": 0,
+                    "compositionItemPosition": 0,
+                    "specification_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "specificationVersion": {
+                      "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                    },
+                    "compositionItemSpecificationVersionId": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "version": "string",
+                    "name": "string",
+                    "businessStatus": {
+                      "id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "displayId": "string",
+                      "description": "string",
+                      "statusType": "ForReview"
+                    },
+                    "businessStatus_id": "01234567-89ab-cdef-0123-456789abcdef"
+                  }
+                },
+                {
+                  "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "instanceAssignmentPosition": 0,
+                  "compositionItemPosition": 0,
+                  "id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "specificationVersion": {
+                    "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                  },
+                  "specification_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "compositionItem": {
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "name": "string",
+                    "defaultUom": {
+                      "code": "str",
+                      "name": "string",
+                      "descr": "string",
+                      "dimension": {
+                        "code": "string",
+                        "name": "string",
+                        "descr": "string"
+                      },
+                      "dimension_code": "string"
+                    },
+                    "defaultUom_code": "str",
+                    "texts": [
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "name": "string"
+                      },
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "name": "string"
+                      }
+                    ],
+                    "texts@count": 1894.4602972954117
+                  },
+                  "compositionItem_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "minimumValue": 7729.158995663558,
+                  "minimumScale": 3940,
+                  "isMinimumBoundaryExclusive": true,
+                  "targetValue": 8518.717305678547,
+                  "targetScale": 9218,
+                  "value": 1870.366627927248,
+                  "scale": 8996,
+                  "maximumValue": 6501.90618989703,
+                  "maximumScale": 13,
+                  "isMaximumBoundaryExclusive": false,
+                  "unitOfMeasure": {
+                    "code": "str",
+                    "name": "string",
+                    "descr": "string",
+                    "dimension": {
+                      "code": "string",
+                      "name": "string",
+                      "descr": "string"
+                    },
+                    "dimension_code": "string"
+                  },
+                  "unitOfMeasure_code": "str",
+                  "role": {
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "name": "string",
+                    "texts": [
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string",
+                        "description": "string"
+                      },
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string",
+                        "description": "string"
+                      }
+                    ],
+                    "texts@count": 5118.564134422958
+                  },
+                  "role_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "qualitativeStatement": {
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "name": "string",
+                    "texts": [
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string"
+                      },
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string"
+                      }
+                    ],
+                    "texts@count": 7228.789899548036
+                  },
+                  "qualitativeStatement_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "valueQualifier": {
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "name": "string",
+                    "texts": [
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string"
+                      },
+                      {
+                        "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+                        "locale": "string",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "name": "string"
+                      }
+                    ],
+                    "texts@count": 9107.135046675829
+                  },
+                  "valueQualifier_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "propertyInstance_id": "01234567-89ab-cdef-0123-456789abcdef",
+                  "propertyInstance": {
+                    "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstances detected>"
+                  },
+                  "compositionItemEnhancementRow": {
+                    "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "instanceAssignmentPosition": 0,
+                    "attributeRowPosition": 0,
+                    "id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "specificationVersion": {
+                      "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                    },
+                    "propertyInstance_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "propertyInstance": {
+                      "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstances detected>"
+                    },
+                    "propertyCompositionItem_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "propertyCompositionItem": {
+                      "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyCompositionItems detected>"
+                    },
+                    "compositionKeyFigureValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 9292
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": 4516.532483382207,
+                        "minimumValue": 385.318104172715,
+                        "targetValue": 1455.3722258089097,
+                        "maximumValue": 8111.340335613542,
+                        "scale": 4330,
+                        "minimumScale": 7360,
+                        "targetScale": 3284,
+                        "maximumScale": 3794,
+                        "unitOfMeasure": {
+                          "code": "str",
+                          "name": "string",
+                          "descr": "string",
+                          "dimension": {
+                            "code": "string",
+                            "name": "string",
+                            "descr": "string"
+                          },
+                          "dimension_code": "string"
+                        },
+                        "unitOfMeasure_code": "str",
+                        "isMinimumBoundaryExclusive": false,
+                        "isMaximumBoundaryExclusive": true,
+                        "keyFigureAsExpression": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 8827
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": 3147.5695946943706,
+                        "minimumValue": 5764.104824800825,
+                        "targetValue": 5152.564090599089,
+                        "maximumValue": 6350.200017131086,
+                        "scale": 1915,
+                        "minimumScale": 4923,
+                        "targetScale": 4369,
+                        "maximumScale": 7206,
+                        "unitOfMeasure": {
+                          "code": "str",
+                          "name": "string",
+                          "descr": "string",
+                          "dimension": {
+                            "code": "string",
+                            "name": "string",
+                            "descr": "string"
+                          },
+                          "dimension_code": "string"
+                        },
+                        "unitOfMeasure_code": "str",
+                        "isMinimumBoundaryExclusive": true,
+                        "isMaximumBoundaryExclusive": false,
+                        "keyFigureAsExpression": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionKeyFigureValues@count": 6123.802447576928,
+                    "compositionCharacterValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 1099
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 6501
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionCharacterValues@count": 7796.32396194111,
+                    "compositionCountryValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 7560
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "country": {
+                          "code": "st",
+                          "name": "string"
+                        },
+                        "country_code": "st",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 3555
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "country": {
+                          "code": "st",
+                          "name": "string"
+                        },
+                        "country_code": "st",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionCountryValues@count": 9904.579844068747,
+                    "compositionPhraseValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 2734
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 876
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionPhraseValues@count": 3849.771045243132,
+                    "compositionBooleanValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 5278
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": false,
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 656
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": true,
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionBooleanValues@count": 2883.728228052701,
+                    "compositionUtcDateTimeValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 33
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": "2017-04-13T15:51:04.0000000Z",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 2485
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "value": "2017-04-13T15:51:04.0000000Z",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionUtcDateTimeValues@count": 5966.876616044712,
+                    "compositionUrlValues": [
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 1153
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "name": "string",
+                        "value": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      },
+                      {
+                        "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "instanceAssignmentPosition": 0,
+                        "attributeRowPosition": 0,
+                        "compositionField": {
+                          "id": "01234567-89ab-cdef-0123-456789abcdef",
+                          "name": "string",
+                          "displayId": "string",
+                          "sequence": 3924
+                        },
+                        "compositionField_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "specificationVersion": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                        },
+                        "name": "string",
+                        "value": "string",
+                        "attributePropertyRow_id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "attributePropertyRow": {
+                          "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.CompositionItemEnhancementRows detected>"
+                        }
+                      }
+                    ],
+                    "compositionUrlValues@count": 596.6459649137945
+                  },
+                  "valueAsExpression": "string",
+                  "comment": "string",
+                  "currentReleasedSpecificationVersions": [
+                    {
+                      "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "instanceAssignmentPosition": 0,
+                      "compositionItemPosition": 0,
+                      "specificationVersion": {
+                        "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                      },
+                      "compositionItemSpecificationVersionId": "01234567-89ab-cdef-0123-456789abcdef",
+                      "displayId": "string",
+                      "version": "string",
+                      "name": "string",
+                      "businessStatus": {
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "displayId": "string",
+                        "description": "string",
+                        "statusType": "Released"
+                      },
+                      "businessStatus_id": "01234567-89ab-cdef-0123-456789abcdef"
+                    },
+                    {
+                      "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "instanceAssignmentPosition": 0,
+                      "compositionItemPosition": 0,
+                      "specificationVersion": {
+                        "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                      },
+                      "compositionItemSpecificationVersionId": "01234567-89ab-cdef-0123-456789abcdef",
+                      "displayId": "string",
+                      "version": "string",
+                      "name": "string",
+                      "businessStatus": {
+                        "id": "01234567-89ab-cdef-0123-456789abcdef",
+                        "displayId": "string",
+                        "description": "string",
+                        "statusType": "InWork"
+                      },
+                      "businessStatus_id": "01234567-89ab-cdef-0123-456789abcdef"
+                    }
+                  ],
+                  "currentReleasedSpecificationVersions@count": 8993.721443796487,
+                  "fixedSpecificationVersion": {
+                    "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "instanceAssignmentPosition": 0,
+                    "compositionItemPosition": 0,
+                    "specification_id": "01234567-89ab-cdef-0123-456789abcdef",
+                    "specificationVersion": {
+                      "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                    },
+                    "compositionItemSpecificationVersionId": "01234567-89ab-cdef-0123-456789abcdef",
+                    "displayId": "string",
+                    "version": "string",
+                    "name": "string",
+                    "businessStatus": {
+                      "id": "01234567-89ab-cdef-0123-456789abcdef",
+                      "displayId": "string",
+                      "description": "string",
+                      "statusType": "Initial"
+                    },
+                    "businessStatus_id": "01234567-89ab-cdef-0123-456789abcdef"
+                  }
+                }
+              ],
+              "propertyCompositionItems@count": 7260.386394746743,
+              "informationPropertyContent": {
+                "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "instanceAssignmentPosition": 0,
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "specificationVersion": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                },
+                "propertyInstance_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "propertyInstance": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstances detected>"
+                },
+                "inlineDocumentation": "string"
+              }
+            },
+            "propertyInstance_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "isNotApplicable": false,
+            "isNoDataAvailable": false,
+            "plantValidities": [
+              {
+                "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "instanceAssignmentPosition": 0,
+                "plant_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "specificationVersion": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                },
+                "propertyInstanceAssignment": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstanceAssignments detected>"
+                },
+                "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "sortOrder": 0
+              },
+              {
+                "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "instanceAssignmentPosition": 0,
+                "plant_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "specificationVersion": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                },
+                "propertyInstanceAssignment": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstanceAssignments detected>"
+                },
+                "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "sortOrder": 0
+              }
+            ],
+            "plantValidities@count": 2978.3869223318284,
+            "countryValidities": [
+              {
+                "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "instanceAssignmentPosition": 0,
+                "country": {
+                  "code": "st",
+                  "name": "string"
+                },
+                "country_code": "st",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "specificationVersion": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                },
+                "propertyInstanceAssignment": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstanceAssignments detected>"
+                },
+                "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "sortOrder": 0
+              },
+              {
+                "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "property_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "instanceAssignmentPosition": 0,
+                "country": {
+                  "code": "st",
+                  "name": "string"
+                },
+                "country_code": "st",
+                "id": "01234567-89ab-cdef-0123-456789abcdef",
+                "specificationVersion": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+                },
+                "propertyInstanceAssignment": {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.PropertyInstanceAssignments detected>"
+                },
+                "propertyInstanceAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+                "sortOrder": 0
+              }
+            ],
+            "countryValidities@count": 8373.38927572811
+          }
+        ],
+        "propertyInstanceAssignments@count": 4777.181900536343,
+        "productAssignments": [
+          {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "product": {
+              "displayId": "string",
+              "description": "string",
+              "specificationVersionProductAssignments": [
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersionProductAssignments detected>"
+                },
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersionProductAssignments detected>"
+                }
+              ],
+              "specificationVersionProductAssignments@count": 4646.842111078652,
+              "texts": [
+                {
+                  "locale": "string",
+                  "displayId": "string",
+                  "description": "string"
+                },
+                {
+                  "locale": "string",
+                  "displayId": "string",
+                  "description": "string"
+                }
+              ],
+              "texts@count": 764.6603574773702
+            },
+            "product_displayId": "string",
+            "specificationVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+            },
+            "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef"
+          },
+          {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "product": {
+              "displayId": "string",
+              "description": "string",
+              "specificationVersionProductAssignments": [
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersionProductAssignments detected>"
+                },
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersionProductAssignments detected>"
+                }
+              ],
+              "specificationVersionProductAssignments@count": 5854.59430463457,
+              "texts": [
+                {
+                  "locale": "string",
+                  "displayId": "string",
+                  "description": "string"
+                },
+                {
+                  "locale": "string",
+                  "displayId": "string",
+                  "description": "string"
+                }
+              ],
+              "texts@count": 8973.995417508619
+            },
+            "product_displayId": "string",
+            "specificationVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+            },
+            "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        ],
+        "productAssignments@count": 6125.948801072266,
+        "plmProductVersionAssignments": [
+          {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "specificationVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+            },
+            "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "plmProductVersion": {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "displayId": "string",
+              "version": "stri",
+              "minorVersion": 336,
+              "specificationVersionPLMProductVersionAssignments": [
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersionPLMProductVersionAssignment detected>"
+                },
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersionPLMProductVersionAssignment detected>"
+                }
+              ],
+              "specificationVersionPLMProductVersionAssignments@count": 4346.652635911327
+            },
+            "plmProductVersion_id": "01234567-89ab-cdef-0123-456789abcdef"
+          },
+          {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "specificationVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+            },
+            "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "plmProductVersion": {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "displayId": "string",
+              "version": "stri",
+              "minorVersion": 7136,
+              "specificationVersionPLMProductVersionAssignments": [
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersionPLMProductVersionAssignment detected>"
+                },
+                {
+                  "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersionPLMProductVersionAssignment detected>"
+                }
+              ],
+              "specificationVersionPLMProductVersionAssignments@count": 9916.627690689571
+            },
+            "plmProductVersion_id": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        ],
+        "plmProductVersionAssignments@count": 3349.853997730523,
+        "defaultPlmProductVersionAssignment": {
+          "id": "01234567-89ab-cdef-0123-456789abcdef",
+          "specificationVersion": {
+            "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+          },
+          "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+          "plmProductVersion": {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "displayId": "string",
+            "version": "stri",
+            "minorVersion": 2313,
+            "specificationVersionPLMProductVersionAssignments": [
+              {
+                "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersionPLMProductVersionAssignment detected>"
+              },
+              {
+                "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersionPLMProductVersionAssignment detected>"
+              }
+            ],
+            "specificationVersionPLMProductVersionAssignments@count": 8294.153016976046
+          },
+          "plmProductVersion_id": "01234567-89ab-cdef-0123-456789abcdef"
+        },
+        "defaultPlmProductVersionAssignment_id": "01234567-89ab-cdef-0123-456789abcdef",
+        "inheritanceSources": [
+          {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "specificationVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+            },
+            "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "sourceSpecificationVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+            },
+            "sourceSpecificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "inheritanceTemplate": {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string",
+              "displayId": "string"
+            },
+            "inheritanceTemplate_id": "01234567-89ab-cdef-0123-456789abcdef"
+          },
+          {
+            "id": "01234567-89ab-cdef-0123-456789abcdef",
+            "specificationVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+            },
+            "specificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "sourceSpecificationVersion": {
+              "value": "<Circular reference to #/components/schemas/ApiSpecificationServiceV1.SpecificationVersions detected>"
+            },
+            "sourceSpecificationVersion_id": "01234567-89ab-cdef-0123-456789abcdef",
+            "inheritanceTemplate": {
+              "id": "01234567-89ab-cdef-0123-456789abcdef",
+              "name": "string",
+              "displayId": "string"
+            },
+            "inheritanceTemplate_id": "01234567-89ab-cdef-0123-456789abcdef"
+          }
+        ],
+        "inheritanceSources@count": 5981.182159800881
+      }
+order: 1000

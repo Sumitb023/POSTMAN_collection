@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/CompositionItemEnhancementRows(specificationVersion_id={{specVersionId}},property_id={{propertyId}},instanceAssignmentPosition={{instanceAssignmentPosition}},attributeRowPosition={{attributeRowPosition}})?$expand=compositionKeyFigureValues($expand=compositionField,unitOfMeasure,currency),compositionCharacterValues($expand=compositionField),compositionBooleanValues($expand=compositionField),compositionUtcDateTimeValues($expand=compositionField),compositionUrlValues($expand=compositionField),compositionPhraseValues($expand=compositionField),compositionCountryValues($expand=compositionField,country),compositionUnitOfMeasureValues($expand=compositionField,unitOfMeasure)"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $expand: compositionKeyFigureValues($expand=compositionField,unitOfMeasure,currency),compositionCharacterValues($expand=compositionField),compositionBooleanValues($expand=compositionField),compositionUtcDateTimeValues($expand=compositionField),compositionUrlValues($expand=compositionField),compositionPhraseValues($expand=compositionField),compositionCountryValues($expand=compositionField,country),compositionUnitOfMeasureValues($expand=compositionField,unitOfMeasure)
+order: 4000

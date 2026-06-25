@@ -1,0 +1,36 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/$batch"
+  method: POST
+  headers:
+    Content-Type: multipart/mixed;boundary=request-separator
+    Accept: multipart/mixed
+  body:
+    type: text
+    content: |-
+      --request-separator
+      Content-Type: application/http
+      Content-Transfer-Encoding: binary
+
+      GET FieldTypes HTTP/1.1
+      Accept: application/json
+
+
+      --request-separator--
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: multipart/mixed
+  body:
+    type: text
+    content: |-
+      --response-separator
+      Content-Type: application/http
+
+      HTTP/1.1 200 OK
+      Content-Type: application/json
+
+      {...}
+      --response-separator--
+order: 1000

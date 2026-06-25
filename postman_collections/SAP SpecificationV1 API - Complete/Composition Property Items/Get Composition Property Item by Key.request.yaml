@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/PropertyCompositionItems(specificationVersion_id={{specVersionId}})"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+order: 2000

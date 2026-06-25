@@ -1,0 +1,51 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/RecipeAlternativeVersions({{ID}})/ApiRecipeServiceV1.newAlternative"
+  method: POST
+  headers:
+    Content-Type: application/json
+    Accept: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "recipeName": "string",
+        "recipeNote": "string",
+        "recipeType_ID": "string",
+        "recipeTypeDisplayID": "string",
+        "primaryOutputID": "string",
+        "primaryOutputDisplayID": "string",
+        "primaryOutputName": "string",
+        "primaryOutputVersion": "string",
+        "productDisplayID": "string",
+        "productAssignmentID": "string"
+      }
+response:
+  statusCode: 400
+  statusText: Bad Request
+  headers:
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "error": {
+          "code": "string",
+          "message": "string",
+          "target": "string",
+          "details": [
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            },
+            {
+              "code": "string",
+              "message": "string",
+              "target": "string"
+            }
+          ],
+          "innererror": {}
+        }
+      }
+order: 2000

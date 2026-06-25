@@ -1,0 +1,34 @@
+$kind: http-request
+description: Updates a phrase version.
+url: "{{baseUrl}}/PhraseVersions({{id}})"
+method: PATCH
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: |-
+    {
+      "displayId": "string",
+      "code": "string",
+      "groupName": "string",
+      "note": "string",
+      "sourceLanguage_code": "string",
+      "phrase_id": "01234567-89ab-cdef-0123-456789abcdef",
+      "texts": [
+        {
+          "locale": "string",
+          "text": "string",
+          "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+          "id": "01234567-89ab-cdef-0123-456789abcdef"
+        },
+        {
+          "locale": "string",
+          "text": "string",
+          "ID_texts": "01234567-89ab-cdef-0123-456789abcdef",
+          "id": "01234567-89ab-cdef-0123-456789abcdef"
+        }
+      ]
+    }
+examples: ./.resources/Updates a phrase version.resources/examples
+order: 6000

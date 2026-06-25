@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{baseUrl}}/SpecificationVersions?$filter=contains(name,'search-term')&$top=20"
+method: GET
+headers:
+  Accept: "{{accept_header}}"
+queryParams:
+  $filter: contains(name,'search-term')
+  $top: "20"
+order: 7000

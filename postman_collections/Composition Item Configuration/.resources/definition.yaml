@@ -1,0 +1,11 @@
+$kind: collection
+description: A composition is a list of ingredients or constituents used to describe what a mixture is made up of. A composition appears in specifications as a type of property. Composition items are the individual constituents of a composition. This API allows you to get information about the configuration of composition items.
+variables:
+  baseUrl: https://epd-prd-{{region}}-spc-srv.cfapps.{{region}}.hana.ondemand.com/odata/v4/api/compositionitemconfiguration/v1
+  id: 01234567-89ab-cdef-0123-456789abcdef
+auth:
+  - id: 252cdae7-d535-4a60-83c7-b6b45790d8ee
+    type: oauth2
+    name: oauth2 auth
+    credentials:
+      addTokenTo: header
